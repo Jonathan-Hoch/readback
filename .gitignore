@@ -1,0 +1,14 @@
+# Nothing from the private development repo belongs here until release.
+*.pdf
+*.ris
+*.xlsx
+__pycache__/
+*.py[cod]
+.venv/
+.env
+*.log
+chroma*/
+study/
+
+# Local only -- describes what is deliberately withheld. Never publish.
+NOTES.md
