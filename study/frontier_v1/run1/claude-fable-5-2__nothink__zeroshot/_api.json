@@ -1,0 +1,12 @@
+{
+ "provenance": "RECORDED at run time",
+ "cell": "claude-fable-5-2__nothink__zeroshot",
+ "replicate": 1,
+ "api_provider": "anthropic",
+ "model_requested": "claude-fable-5-2",
+ "model_resolved": "claude-fable-5-2",
+ "model_created_at": null,
+ "llm_library": "anthropic-sdk 2.3.0",
+ "sampling": "none -- the Messages API exposes no temperature, top_p, top_k or seed (verified 2026-10-26). Determinism in this tier is measured, not configured.",
+ "snapshot_pin": "alias only -- the 5.5 aliases resolve to themselves, so there is no dated snapshot id to pin. created_at above is the best available."
+}

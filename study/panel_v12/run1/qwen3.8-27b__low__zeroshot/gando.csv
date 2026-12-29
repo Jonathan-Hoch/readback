@@ -1,0 +1,8 @@
+model,think,temperature,seed,replicate,ollama_version,num_ctx,manuscript,pair_id,claim_id,co_cited_n,section,citation,resolved_citation,claim_type,verdict,in_corpus,out_of_scope,matched_source,n_chunks,latency_s,prefill_s,decode_s,gen_tokens,think_chars,done_reason,prompt_tokens,parsed
+qwen3.8:27b,low,0.0,0,1,,32768,Gando-2018,int005.1,int005,1,introduction,5,Mitsumata 2012,empirical finding,Fully substantiated,True,False,Mitsumata-2012-r5,6,207.59,136.45,68.79,563,2113,stop,4267,True
+qwen3.8:27b,low,0.0,0,1,,32768,Gando-2018,int006.1,int006,4,introduction,6,Blair 1984,empirical finding,Fully substantiated,True,False,Blair-1984-r6,6,229.2,152.41,76.01,649,2017,stop,4693,True
+qwen3.8:27b,low,0.0,0,1,,32768,Gando-2018,int006.2,int006,4,introduction,7,Sawada 1993,empirical finding,Fully substantiated,True,False,Sawada-1993-r7,6,191.57,143.08,47.93,416,1506,stop,4429,True
+qwen3.8:27b,low,0.0,0,1,,32768,Gando-2018,int006.4,int006,4,introduction,9,Carnethon 2003,empirical finding,Fully substantiated,True,False,Carnethon-2003-r9,6,284.65,216.03,67.98,526,1681,stop,6524,True
+qwen3.8:27b,low,0.0,0,1,,32768,Gando-2018,dis021.1,dis021,2,discussion,4,Wang 2008,statistic,Unsubstantiated,True,False,Wang-2008-r4,1,89.02,39.1,48.89,407,1496,stop,1242,True
+qwen3.8:27b,low,0.0,0,1,,32768,Gando-2018,dis021.2,dis021,2,discussion,24,Kupper 2005,statistic,Partially substantiated,True,False,Kupper-2005-r24,6,305.12,148.88,155.66,1284,4382,stop,4589,True
+qwen3.8:27b,low,0.0,0,1,,32768,Gando-2018,dis030.1,dis030,1,discussion,35,Meyer 2017,empirical finding,Fully substantiated,True,False,Meyer-2017-r35,6,231.29,124.81,105.4,875,3234,stop,3891,True

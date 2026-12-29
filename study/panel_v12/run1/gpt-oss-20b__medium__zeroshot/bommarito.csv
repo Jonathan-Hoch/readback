@@ -1,0 +1,10 @@
+model,think,temperature,seed,replicate,ollama_version,num_ctx,manuscript,pair_id,claim_id,co_cited_n,section,citation,resolved_citation,claim_type,verdict,in_corpus,out_of_scope,matched_source,n_chunks,latency_s,prefill_s,decode_s,gen_tokens,think_chars,done_reason,prompt_tokens,parsed
+gpt-oss:20b,medium,0.0,0,1,,32768,Bommarito-2024,int014.1,int014,1,introduction,27,Fullick 2009,empirical finding,Partially substantiated,True,False,Fullick-2009-r27,6,95.95,29.29,66.11,1023,3427,stop,3913,True
+gpt-oss:20b,medium,0.0,0,1,,32768,Bommarito-2024,met020.1,met020,1,methods,31,Buysse 1989,methods,Fully substantiated,True,False,Buysse-1989-r31,6,63.54,34.16,29.02,444,1631,stop,4512,True
+gpt-oss:20b,medium,0.0,0,1,,32768,Bommarito-2024,dis045.1,dis045,1,discussion,53,Smolensky 2017,empirical finding,Partially substantiated,True,False,Smolensky-2017-r53,6,103.01,40.13,62.46,936,3607,stop,5213,True
+gpt-oss:20b,medium,0.0,0,1,,32768,Bommarito-2024,dis049.1,dis049,6,discussion,17,Ben-Dov 2007,empirical finding,Fully substantiated,True,False,Ben-Dov-2007-r17,6,58.19,34.12,23.68,365,1400,stop,4509,True
+gpt-oss:20b,medium,0.0,0,1,,32768,Bommarito-2024,dis049.2,dis049,6,discussion,18,Dolan 2005,empirical finding,Fully substantiated,True,False,Dolan-2005-r18,6,87.66,38.86,48.41,729,2254,stop,5087,True
+gpt-oss:20b,medium,0.0,0,1,,32768,Bommarito-2024,dis049.3,dis049,6,discussion,19,Fagard 2005,empirical finding,Partially substantiated,True,False,Fagard-2005-r19,6,72.4,33.9,38.11,585,2289,stop,4469,True
+gpt-oss:20b,medium,0.0,0,1,,32768,Bommarito-2024,dis049.4,dis049,6,discussion,20,Sega 2005,empirical finding,Unsubstantiated,True,False,Sega-2005-r20,6,75.22,32.59,42.25,648,2708,stop,4352,True
+gpt-oss:20b,medium,0.0,0,1,,32768,Bommarito-2024,dis049.5,dis049,6,discussion,21,Staessen 1999,empirical finding,Fully substantiated,True,False,Staessen-1999-r21,6,87.3,50.84,36.11,528,1601,stop,6518,True
+gpt-oss:20b,medium,0.0,0,1,,32768,Bommarito-2024,dis049.6,dis049,6,discussion,22,Yang 2019,empirical finding,Partially substantiated,True,False,Yang-2019-r22,6,143.93,47.33,96.2,1398,6221,stop,6101,True

@@ -1,0 +1,49 @@
+model,think,temperature,seed,replicate,ollama_version,num_ctx,manuscript,pair_id,claim_id,co_cited_n,section,citation,resolved_citation,claim_type,verdict,in_corpus,out_of_scope,matched_source,n_chunks,latency_s,prefill_s,decode_s,gen_tokens,think_chars,done_reason,prompt_tokens,parsed
+mistral-small:24b,False,0.0,0,1,,32768,Ainslie-2012,met001.1,met001,1,methods,33,Lucas 2011,methods,Unsubstantiated,True,False,Lucas-2011-r33,6,228.34,195.18,18.31,81,0,stop,7352,True
+mistral-small:24b,False,0.0,0,1,,32768,Ainslie-2012,met002.1,met002,4,methods,12,Fan 2010,methods,Unsubstantiated,True,False,Fan-2010-r12,6,193.79,174.77,18.36,82,0,stop,6790,True
+mistral-small:24b,False,0.0,0,1,,32768,Ainslie-2012,met002.4,met002,4,methods,33,Lucas 2011,empirical finding,Unsubstantiated,True,False,Lucas-2011-r33,6,189.25,173.31,15.62,70,0,stop,6744,True
+mistral-small:24b,False,0.0,0,1,,32768,Ainslie-2012,met003.1,met003,3,methods,17,Giller 1990,empirical finding,Partially substantiated,True,False,Giller-1990-r17,6,170.73,148.44,22.0,100,0,stop,5866,True
+mistral-small:24b,False,0.0,0,1,,32768,Ainslie-2012,met003.2,met003,3,methods,51,Zhang 1998,empirical finding,Partially substantiated,True,False,Zhang-1998-r51,6,184.14,159.08,24.75,111,0,stop,6250,True
+mistral-small:24b,False,0.0,0,1,,32768,Ainslie-2012,met005.1,met005,2,methods,12,Fan 2010,methods,Fully substantiated,True,False,Fan-2010-r12,6,232.46,195.49,36.57,159,0,stop,7474,True
+mistral-small:24b,False,0.0,0,1,,32768,Ainslie-2012,met006.1,met006,2,methods,12,Fan 2010,methods,Fully substantiated,True,False,Fan-2010-r12,6,226.98,202.53,24.03,105,0,stop,7700,True
+mistral-small:24b,False,0.0,0,1,,32768,Ainslie-2012,met007.1,met007,1,methods,14,Fan 2011,methods,Fully substantiated,True,False,Fan-2011-r14,6,186.29,161.76,24.11,110,0,stop,6322,True
+mistral-small:24b,False,0.0,0,1,,32768,Ainslie-2012,met008.1,met008,1,methods,48,Xie 2005,methods,Fully substantiated,True,False,Xie-2005-r48,6,190.73,160.21,30.17,135,0,stop,6284,True
+mistral-small:24b,False,0.0,0,1,,32768,Ainslie-2012,met010.1,met010,1,methods,2,Ainslie 2008,statistic,Fully substantiated,True,False,Ainslie-2008-r2,6,151.22,131.51,19.33,89,0,stop,5277,True
+mistral-small:24b,False,0.0,0,1,,32768,Ainslie-2012,dis012.1,dis012,1,discussion,33,Lucas 2011,empirical finding,Fully substantiated,True,False,Lucas-2011-r33,6,196.82,173.09,23.41,104,0,stop,6740,True
+mistral-small:24b,False,0.0,0,1,,32768,Ainslie-2012,dis013.1,dis013,1,discussion,46,Wilson 2011,empirical finding,Unsubstantiated,True,False,Wilson-2011-r46,6,226.17,186.23,39.57,174,0,stop,7212,True
+mistral-small:24b,False,0.0,0,1,,32768,Ainslie-2012,dis015.1,dis015,2,discussion,10,Cassaglia 2009,mechanism,Fully substantiated,True,False,Cassaglia-2009-r10,6,173.98,144.29,29.17,132,0,stop,5758,True
+mistral-small:24b,False,0.0,0,1,,32768,Ainslie-2012,dis015.2,dis015,2,discussion,44,Tzeng 2011,mechanism,Fully substantiated,True,False,Tzeng-2011-r44,6,157.61,137.06,20.03,91,0,stop,5533,True
+mistral-small:24b,False,0.0,0,1,,32768,Ainslie-2012,dis016.1,dis016,3,discussion,6,Ainslie,mechanism,Unsubstantiated,True,False,Ainslie-2010-r6,5,138.66,121.23,17.09,79,0,stop,4934,True
+mistral-small:24b,False,0.0,0,1,,32768,Ainslie-2012,dis016.2,dis016,3,discussion,10,Cassaglia 2009,empirical finding,Fully substantiated,True,False,Cassaglia-2009-r10,6,186.19,159.82,25.86,116,0,stop,6320,True
+mistral-small:24b,False,0.0,0,1,,32768,Ainslie-2012,dis016.3,dis016,3,discussion,44,Tzeng 2011,empirical finding,Unsubstantiated,True,False,Tzeng-2011-r44,6,165.25,147.52,17.4,79,0,stop,5905,True
+mistral-small:24b,False,0.0,0,1,,32768,Ainslie-2012,dis017.1,dis017,1,discussion,39,Rudas 1999,empirical finding,Unsubstantiated,True,False,Rudas-1999-r39,6,198.72,178.49,19.89,88,0,stop,6955,True
+mistral-small:24b,False,0.0,0,1,,32768,Ainslie-2012,dis018.1,dis018,1,discussion,10,Cassaglia 2009,empirical finding,Unsubstantiated,True,False,Cassaglia-2009-r10,6,173.76,156.03,17.38,78,0,stop,6179,True
+mistral-small:24b,False,0.0,0,1,,32768,Ainslie-2012,dis021.1,dis021,1,discussion,16,Fitch 1975,mechanism,Partially substantiated,True,False,Fitch-1975-r16,6,187.36,137.76,49.23,223,0,stop,5503,True
+mistral-small:24b,False,0.0,0,1,,32768,Ainslie-2012,dis023.1,dis023,1,discussion,33,Lucas 2011,empirical finding,Fully substantiated,True,False,Lucas-2011-r33,6,182.46,151.69,30.29,136,0,stop,6044,True
+mistral-small:24b,False,0.0,0,1,,32768,Ainslie-2012,dis024.1,dis024,1,discussion,19,Hansen 2003,empirical finding,Fully substantiated,True,False,Hansen-2003-r19,6,202.88,181.97,20.45,90,0,stop,7091,True
+mistral-small:24b,False,0.0,0,1,,32768,Ainslie-2012,dis025.1,dis025,2,discussion,21,Hartwich 2010,mechanism,Partially substantiated,True,False,Hartwich-2010-r21,6,207.69,147.37,59.8,268,0,stop,5883,True
+mistral-small:24b,False,0.0,0,1,,32768,Ainslie-2012,dis025.2,dis025,2,discussion,35,Ogoh 2008,mechanism,Partially substantiated,True,False,Ogoh-2008-r35,6,187.47,156.97,29.99,134,0,stop,6242,True
+mistral-small:24b,False,0.0,0,1,,32768,Ainslie-2012,dis026.2,dis026,3,discussion,17,Giller 1990,empirical finding,Unsubstantiated,True,False,Giller-1990-r17,6,151.25,132.2,18.72,86,0,stop,5344,True
+mistral-small:24b,False,0.0,0,1,,32768,Ainslie-2012,dis026.3,dis026,3,discussion,51,Zhang 1998,empirical finding,Unsubstantiated,True,False,Zhang-1998-r51,6,176.45,157.25,18.85,85,0,stop,6253,True
+mistral-small:24b,False,0.0,0,1,,32768,Ainslie-2012,dis027.1,dis027,5,discussion,5,Ainslie 2008,empirical finding,Unsubstantiated,True,False,Ainslie-2008-r5,6,237.16,212.43,24.33,104,0,stop,8101,True
+mistral-small:24b,False,0.0,0,1,,32768,Ainslie-2012,dis027.2,dis027,5,discussion,8,Bailey 2009,empirical finding,Unsubstantiated,True,False,Bailey-2009-r8,6,204.69,186.05,18.23,80,0,stop,7214,True
+mistral-small:24b,False,0.0,0,1,,32768,Ainslie-2012,dis027.3,dis027,5,discussion,25,Iwasaki 2011,empirical finding,Fully substantiated,True,False,Iwasaki-2011-r25,6,208.35,160.89,46.95,208,0,stop,6348,True
+mistral-small:24b,False,0.0,0,1,,32768,Ainslie-2012,dis027.5,dis027,5,discussion,42,Subudhi 2010,empirical finding,Unsubstantiated,True,False,Subudhi-2010-r42,6,218.18,197.48,20.24,88,0,stop,7610,True
+mistral-small:24b,False,0.0,0,1,,32768,Ainslie-2012,dis028.1,dis028,1,discussion,25,Iwasaki 2011,empirical finding,Fully substantiated,True,False,Iwasaki-2011-r25,6,166.59,142.58,23.52,107,0,stop,5685,True
+mistral-small:24b,False,0.0,0,1,,32768,Ainslie-2012,dis029.1,dis029,2,discussion,8,Bailey 2009,mechanism,Unsubstantiated,True,False,Bailey-2009-r8,6,186.39,163.47,22.59,101,0,stop,6455,True
+mistral-small:24b,False,0.0,0,1,,32768,Ainslie-2012,dis029.2,dis029,2,discussion,42,Subudhi 2010,empirical finding,Fully substantiated,True,False,Subudhi-2010-r42,6,225.12,202.27,22.48,98,0,stop,7786,True
+mistral-small:24b,False,0.0,0,1,,32768,Ainslie-2012,dis031.1,dis031,1,discussion,18,Hamner 0,mechanism,Partially substantiated,True,False,Hamner-2010-r18,6,166.09,143.71,21.97,100,0,stop,5760,True
+mistral-small:24b,False,0.0,0,1,,32768,Ainslie-2012,dis032.1,dis032,1,discussion,50,Zhang 2009,mechanism,Fully substantiated,True,False,Zhang-2009-r50,6,191.66,170.25,21.01,93,0,stop,6687,True
+mistral-small:24b,False,0.0,0,1,,32768,Ainslie-2012,dis033.1,dis033,1,discussion,50,Zhang 2009,mechanism,Partially substantiated,True,False,Zhang-2009-r50,6,160.07,132.79,26.89,122,0,stop,5351,True
+mistral-small:24b,False,0.0,0,1,,32768,Ainslie-2012,dis034.1,dis034,1,discussion,43,Tzeng 2011,empirical finding,Unsubstantiated,True,False,Tzeng-2011-r43,6,186.11,167.59,18.15,81,0,stop,6589,True
+mistral-small:24b,False,0.0,0,1,,32768,Ainslie-2012,dis036.1,dis036,3,discussion,1,Ainslie 2005,empirical finding,Unsubstantiated,True,False,Ainslie-2005-r1,6,172.9,155.0,17.47,79,0,stop,6156,True
+mistral-small:24b,False,0.0,0,1,,32768,Ainslie-2012,dis036.2,dis036,3,discussion,29,LeMarbre 2003,empirical finding,Unsubstantiated,True,False,LeMarbre-2003-r29,6,176.98,155.59,21.05,95,0,stop,6197,True
+mistral-small:24b,False,0.0,0,1,,32768,Ainslie-2012,dis036.3,dis036,3,discussion,49,Zhang 2011,empirical finding,Fully substantiated,True,False,Zhang-2011-r49,6,192.09,165.67,26.08,116,0,stop,6532,True
+mistral-small:24b,False,0.0,0,1,,32768,Ainslie-2012,dis039.1,dis039,2,discussion,33,Lucas 2011,empirical finding,Unsubstantiated,True,False,Lucas-2011-r33,6,184.38,160.42,23.61,105,0,stop,6343,True
+mistral-small:24b,False,0.0,0,1,,32768,Ainslie-2012,dis039.2,dis039,2,discussion,42,Subudhi 2010,empirical finding,Unsubstantiated,True,False,Subudhi-2010-r42,6,177.48,156.8,20.27,94,0,stop,6210,True
+mistral-small:24b,False,0.0,0,1,,32768,Ainslie-2012,dis040.1,dis040,3,discussion,27,Koehler 1982,mechanism,Unsubstantiated,True,False,Koehler-1982-r27,6,186.81,163.16,23.3,104,0,stop,6413,True
+mistral-small:24b,False,0.0,0,1,,32768,Ainslie-2012,dis040.2,dis040,3,discussion,28,Kontos 1977,mechanism,Unsubstantiated,True,False,Kontos-1977-r28,6,121.21,101.55,19.29,91,0,stop,4240,True
+mistral-small:24b,False,0.0,0,1,,32768,Ainslie-2012,dis040.3,dis040,3,discussion,30,Levasseur 1979,mechanism,Unsubstantiated,True,False,Levasseur-1979-r30,6,134.74,114.19,20.23,94,0,stop,4704,True
+mistral-small:24b,False,0.0,0,1,,32768,Ainslie-2012,dis041.1,dis041,1,discussion,40,Severinghaus 1966,mechanism,Partially substantiated,True,False,Severinghaus-1966-r40,6,225.72,175.63,49.75,219,0,stop,6865,True
+mistral-small:24b,False,0.0,0,1,,32768,Ainslie-2012,dis042.1,dis042,1,discussion,20,Harper 1965,mechanism,Fully substantiated,True,False,Harper-1965-r20,6,192.39,146.79,45.16,203,0,stop,5860,True
+mistral-small:24b,False,0.0,0,1,,32768,Ainslie-2012,dis045.1,dis045,1,discussion,32,Liu 2007,empirical finding,Fully substantiated,True,False,Liu-2007-r32,6,183.0,161.16,21.51,96,0,stop,6357,True

@@ -1,0 +1,4 @@
+model,think,temperature,seed,replicate,ollama_version,num_ctx,manuscript,pair_id,claim_id,co_cited_n,section,citation,resolved_citation,claim_type,verdict,in_corpus,out_of_scope,matched_source,n_chunks,latency_s,prefill_s,decode_s,gen_tokens,think_chars,think_tokens,thinking_level,done_reason,refusal_category,answered_by,served_by_fallback,prompt_tokens,parsed
+mistral-small:24b,False,0.0,0,1,,32768,Miyai-2002,met013.1,met013,1,methods,18,Devereux 1977,methods,Fully substantiated,True,False,Devereux-1977-r18,6,34.3,16.25,17.62,218,0,,,stop,,,,5222,True
+mistral-small:24b,False,0.0,0,1,,32768,Miyai-2002,dis017.1,dis017,1,discussion,20,Julius 1994,mechanism,Fully substantiated,True,False,Julius-1994-r20,6,27.17,15.3,11.64,142,0,,,stop,,,,4933,True
+mistral-small:24b,False,0.0,0,1,,32768,Miyai-2002,dis030.1,dis030,1,discussion,30,Devereux 1999,empirical finding,Fully substantiated,True,False,Devereux-1999-r30,6,22.85,15.5,7.04,87,0,,,stop,,,,5013,True

@@ -1,0 +1,49 @@
+--- Example 1 ---
+CLAIM: "Heat waves can cause mass morbidity and mortality in older adults and other vulnerable populations."
+Cited source: Fouillet 2006
+EXCERPTS: "…affected subjects aged 75 years and over (+11,731 deaths); very marked excesses were nonetheless observed in all age groups from 35 to 74 years (+2,930 deaths). Moderate but significant excess mortality also occurred among male infants aged less than 1 year. If the elderly are a particularly vulnerable population, the belief that they only are at risk of heat-related death would thus be erroneous."
+CLAIM_TYPE: empirical finding
+VERDICT: Fully substantiated
+REASON: none
+EVIDENCE: "affected subjects aged 75 years and over (+11,731 deaths)… excesses were nonetheless observed in all age groups from 35 to 74 years"
+EXPLANATION: The source affirmatively reports large heat-wave excess mortality concentrated in the elderly but extending to other age groups and infants — the claim's substance (mass mortality in older adults and other vulnerable populations) is directly stated.
+
+--- Example 2 ---
+CLAIM: "Fluctuations in female sex hormones during the menstrual cycle do not impact thermoregulatory control."
+Cited source: Foster 2020
+EXCERPTS: "…there were no significant differences in Tc, skin temperature, or body heat content… no differences in Tc or Tsk when women exercised at the follicular or luteal phase… In summary, menstrual phase has a marginal impact on the heat stress response and is unlikely to dictate independently whether an individual is vulnerable to heat stress."
+CLAIM_TYPE: empirical finding
+VERDICT: Partially substantiated
+REASON: none
+EVIDENCE: "menstrual phase has a marginal impact on the heat stress response"
+EXPLANATION: The source backs the claim's main point (menstrual phase has little effect on thermoregulation) but states a marginal impact rather than none, so the claim's absolute "do not impact" is a minor overstatement — the main point survives the gap.
+
+--- Example 3 ---
+CLAIM: "ICD classifications provide only an estimated cause of death, as most heat-related fatalities occur outside of hospital settings without autopsy confirmation."
+Cited source: Fouillet 2006
+EXCERPTS: "…mortality was quantified using excess mortality (O−E)… '95% fluctuation intervals' were defined as intervals in which there was a 95% probability of observing the daily numbers of deaths… Fluctuation intervals are therefore prediction intervals."
+CLAIM_TYPE: empirical finding
+VERDICT: Unsubstantiated
+REASON: missing
+EVIDENCE: none found
+EXPLANATION: The excerpt is on the right topic (heat-wave mortality estimation) but says nothing about ICD classification limits, out-of-hospital deaths, or absent autopsy confirmation — the specific content the claim asserts is not present.
+
+--- Example 4 ---
+CLAIM: "Such information can help guide the development of targeted preventative strategies and be incorporated into next-generation thermophysiological models."
+Cited source: Corral-Acero 2020
+EXCERPTS: "…Any model is a simplified representation of reality… the digital twin needs guidelines, gold-standards, and benchmark tests. Scientific organizations and regulatory bodies have released guidelines that can be used to establish the level of rigour needed for computational modelling."
+CLAIM_TYPE: mechanism
+VERDICT: Unsubstantiated
+REASON: unrelated
+EVIDENCE: none found
+EXPLANATION: The cited source concerns validation rigor for cardiac digital-twin models in general; it does not address heat-preventative strategies or thermophysiological models, so it is off-topic for the claim.
+
+--- Example 5 ---
+CLAIM: "Findings of a decreased GLSS with heating in younger individuals are consistent with studies using a water-perfused suit."
+Cited source: Lucas 2015
+EXCERPTS: "Hyperthermia increased global longitudinal systolic strain (GLSS) in the older adults while remaining unchanged in the young."
+CLAIM_TYPE: empirical finding
+VERDICT: Unsubstantiated
+REASON: contradictory
+EVIDENCE: "Hyperthermia increased global longitudinal systolic strain (GLSS) in the older adults while remaining unchanged in the young"
+EXPLANATION: The claim asserts a decreased GLSS in the young that is consistent with this study, but the source reports GLSS remained unchanged in the young — the claimed direction conflicts with the source, so it cannot be "consistent" with it.

@@ -1,0 +1,15 @@
+model,think,temperature,seed,replicate,ollama_version,num_ctx,manuscript,pair_id,claim_id,co_cited_n,section,citation,resolved_citation,claim_type,verdict,in_corpus,out_of_scope,matched_source,n_chunks,latency_s,prefill_s,decode_s,gen_tokens,think_chars,done_reason,prompt_tokens,parsed
+gpt-oss:120b,low,0.0,0,2,,32768,Yousufuddin-2023,met004.1,met004,1,methods,16,Adams 1993,methods,Fully substantiated,True,False,Adams-1993-r16,6,715.05,454.5,259.28,269,673,stop,4591,True
+gpt-oss:120b,low,0.0,0,2,,32768,Yousufuddin-2023,met006.1,met006,1,methods,18,Pickering 2005,methods,Unsubstantiated,True,False,Pickering-2005-r18,6,699.92,429.46,269.41,339,1302,stop,4224,True
+gpt-oss:120b,low,0.0,0,2,,32768,Yousufuddin-2023,res020.2,res020,2,results,9,Stevens 2016,empirical finding,Fully substantiated,True,False,Stevens-2016-r9,6,624.05,370.76,251.78,281,827,stop,3709,True
+gpt-oss:120b,low,0.0,0,2,,32768,Yousufuddin-2023,res022.1,res022,2,results,11,Manning 2015,empirical finding,Fully substantiated,True,False,Manning-2015-r11,6,697.8,439.59,257.16,293,593,stop,4417,True
+gpt-oss:120b,low,0.0,0,2,,32768,Yousufuddin-2023,dis027.2,dis027,12,discussion,9,Stevens 2016,empirical finding,Unsubstantiated,True,False,Stevens-2016-r9,6,686.41,528.84,156.42,176,449,stop,5436,True
+gpt-oss:120b,low,0.0,0,2,,32768,Yousufuddin-2023,dis027.3,dis027,12,discussion,28,Weder 2011,empirical finding,Unsubstantiated,True,False,Weder-2011-r28,6,594.38,462.92,130.38,135,299,stop,4758,True
+gpt-oss:120b,low,0.0,0,2,,32768,Yousufuddin-2023,dis027.4,dis027,12,discussion,37,Ohkuma 2017,empirical finding,Unsubstantiated,True,False,Ohkuma-2017-r37,6,685.8,542.94,141.75,151,298,stop,5543,True
+gpt-oss:120b,low,0.0,0,2,,32768,Yousufuddin-2023,dis027.5,dis027,12,discussion,11,Manning 2015,empirical finding,Unsubstantiated,True,False,Manning-2015-r11,6,696.97,540.52,151.65,164,394,stop,5279,True
+gpt-oss:120b,low,0.0,0,2,,32768,Yousufuddin-2023,dis027.6,dis027,12,discussion,38,Gao 2014,empirical finding,Fully substantiated,True,False,Gao-2014-r38,6,673.51,424.1,248.17,252,738,stop,4116,True
+gpt-oss:120b,low,0.0,0,2,,32768,Yousufuddin-2023,dis027.8,dis027,12,discussion,40,Mancia 2012,empirical finding,Fully substantiated,True,False,Mancia-2012-r40,6,767.77,433.94,332.72,359,1140,stop,3971,True
+gpt-oss:120b,low,0.0,0,2,,32768,Yousufuddin-2023,dis027.9,dis027,12,discussion,41,Arashi 2015,empirical finding,Fully substantiated,True,False,Arashi-2015-r41,6,755.45,479.75,273.75,324,917,stop,4584,True
+gpt-oss:120b,low,0.0,0,2,,32768,Yousufuddin-2023,dis027.10,dis027,12,discussion,42,Schutte 2012,empirical finding,Fully substantiated,True,False,Schutte-2012-r42,6,700.76,464.49,235.15,221,586,stop,4580,True
+gpt-oss:120b,low,0.0,0,2,,32768,Yousufuddin-2023,dis027.11,dis027,12,discussion,43,Pierdomenico 2006,empirical finding,Fully substantiated,True,False,Pierdomenico-2006-r43,6,1023.88,637.76,385.04,343,992,stop,5091,True
+gpt-oss:120b,low,0.0,0,2,,32768,Yousufuddin-2023,dis027.12,dis027,12,discussion,44,Hansen 2010,empirical finding,Fully substantiated,True,False,Hansen-2010-r44,6,658.37,486.5,170.7,178,454,stop,5079,True

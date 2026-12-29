@@ -1,0 +1,10 @@
+model,think,temperature,seed,replicate,ollama_version,num_ctx,manuscript,pair_id,claim_id,co_cited_n,section,citation,resolved_citation,claim_type,verdict,in_corpus,out_of_scope,matched_source,n_chunks,latency_s,prefill_s,decode_s,gen_tokens,think_chars,done_reason,prompt_tokens,parsed
+gpt-oss:20b,high,0.0,0,1,,32768,Bommarito-2024,int014.1,int014,1,introduction,27,Fullick 2009,empirical finding,Partially substantiated,True,False,Fullick-2009-r27,6,137.53,31.67,105.22,1595,6013,stop,3913,True
+gpt-oss:20b,high,0.0,0,1,,32768,Bommarito-2024,met020.1,met020,1,methods,31,Buysse 1989,methods,Fully substantiated,True,False,Buysse-1989-r31,6,89.87,36.89,52.54,796,3387,stop,4512,True
+gpt-oss:20b,high,0.0,0,1,,32768,Bommarito-2024,dis045.1,dis045,1,discussion,53,Smolensky 2017,empirical finding,Partially substantiated,True,False,Smolensky-2017-r53,6,832.44,43.18,788.8,10289,47024,stop,5213,True
+gpt-oss:20b,high,0.0,0,1,,32768,Bommarito-2024,dis049.1,dis049,6,discussion,17,Ben-Dov 2007,empirical finding,Fully substantiated,True,False,Ben-Dov-2007-r17,6,272.69,37.01,235.12,3422,16372,stop,4509,True
+gpt-oss:20b,high,0.0,0,1,,32768,Bommarito-2024,dis049.2,dis049,6,discussion,18,Dolan 2005,,Unparsed,True,False,Dolan-2005-r18,6,1391.51,42.12,1348.98,16384,78053,length,5087,False
+gpt-oss:20b,high,0.0,0,1,,32768,Bommarito-2024,dis049.3,dis049,6,discussion,19,Fagard 2005,empirical finding,Partially substantiated,True,False,Fagard-2005-r19,6,196.82,36.65,159.65,2361,12642,stop,4469,True
+gpt-oss:20b,high,0.0,0,1,,32768,Bommarito-2024,dis049.4,dis049,6,discussion,20,Sega 2005,empirical finding,Unsubstantiated,True,False,Sega-2005-r20,6,244.42,35.5,208.48,3073,14265,stop,4352,True
+gpt-oss:20b,high,0.0,0,1,,32768,Bommarito-2024,dis049.5,dis049,6,discussion,21,Staessen 1999,empirical finding,Fully substantiated,True,False,Staessen-1999-r21,6,454.88,55.14,399.2,5365,22365,stop,6518,True
+gpt-oss:20b,high,0.0,0,1,,32768,Bommarito-2024,dis049.6,dis049,6,discussion,22,Yang 2019,,Unparsed,True,False,Yang-2019-r22,6,1436.66,51.41,1384.73,16384,80073,length,6101,False

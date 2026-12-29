@@ -1,0 +1,10 @@
+model,think,temperature,seed,replicate,ollama_version,num_ctx,manuscript,pair_id,claim_id,co_cited_n,section,citation,resolved_citation,claim_type,verdict,in_corpus,out_of_scope,matched_source,n_chunks,latency_s,prefill_s,decode_s,gen_tokens,think_chars,done_reason,prompt_tokens,parsed
+claude-opus-5-5,True,,,1,,,Bommarito-2024,int014.1,int014,1,introduction,27,Fullick 2009,statistic,Partially substantiated,True,False,Fullick-2009-r27,6,8.32,,6.31,532,239,end_turn,7610,True
+claude-opus-5-5,True,,,1,,,Bommarito-2024,met020.1,met020,1,methods,31,Buysse 1989,methods,Fully substantiated,True,False,Buysse-1989-r31,6,3.16,,3.16,175,0,end_turn,8568,True
+claude-opus-5-5,True,,,1,,,Bommarito-2024,dis045.1,dis045,1,discussion,53,Smolensky 2017,empirical finding,Partially substantiated,True,False,Smolensky-2017-r53,6,5.71,,5.71,500,590,end_turn,10391,True
+claude-opus-5-5,True,,,1,,,Bommarito-2024,dis049.1,dis049,6,discussion,17,Ben-Dov 2007,empirical finding,Fully substantiated,True,False,Ben-Dov-2007-r17,6,4.97,,4.97,430,341,end_turn,8804,True
+claude-opus-5-5,True,,,1,,,Bommarito-2024,dis049.2,dis049,6,discussion,18,Dolan 2005,empirical finding,Partially substantiated,True,False,Dolan-2005-r18,6,6.07,,6.07,568,253,end_turn,9363,True
+claude-opus-5-5,True,,,1,,,Bommarito-2024,dis049.3,dis049,6,discussion,19,Fagard 2005,empirical finding,Partially substantiated,True,False,Fagard-2005-r19,6,4.53,,4.53,344,274,end_turn,8306,True
+claude-opus-5-5,True,,,1,,,Bommarito-2024,dis049.4,dis049,6,discussion,20,Sega 2005,empirical finding,Unsubstantiated,True,False,Sega-2005-r20,6,3.49,,3.49,224,0,end_turn,8193,True
+claude-opus-5-5,True,,,1,,,Bommarito-2024,dis049.5,dis049,6,discussion,21,Staessen 1999,empirical finding,Partially substantiated,True,False,Staessen-1999-r21,6,7.88,,7.87,800,827,end_turn,11598,True
+claude-opus-5-5,True,,,1,,,Bommarito-2024,dis049.6,dis049,6,discussion,22,Yang 2019,empirical finding,Fully substantiated,True,False,Yang-2019-r22,6,6.3,,6.3,546,332,end_turn,10940,True

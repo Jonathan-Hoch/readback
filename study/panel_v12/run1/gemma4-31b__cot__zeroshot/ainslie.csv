@@ -1,0 +1,49 @@
+model,think,temperature,seed,replicate,ollama_version,num_ctx,manuscript,pair_id,claim_id,co_cited_n,section,citation,resolved_citation,claim_type,verdict,in_corpus,out_of_scope,matched_source,n_chunks,latency_s,prefill_s,decode_s,gen_tokens,think_chars,done_reason,prompt_tokens,parsed
+gemma4:31b,False,0.0,0,1,,32768,Ainslie-2012,met001.1,met001,1,methods,33,Lucas 2011,,Fully substantiated,True,False,Lucas-2011-r33,6,318.52,212.53,105.0,332,0,stop,6072,True
+gemma4:31b,False,0.0,0,1,,32768,Ainslie-2012,met002.1,met002,4,methods,12,Fan 2010,,Unsubstantiated,True,False,Fan-2010-r12,6,251.46,192.68,58.01,187,0,stop,5523,True
+gemma4:31b,False,0.0,0,1,,32768,Ainslie-2012,met002.4,met002,4,methods,33,Lucas 2011,,Fully substantiated,True,False,Lucas-2011-r33,6,274.43,191.47,82.03,263,0,stop,5495,True
+gemma4:31b,False,0.0,0,1,,32768,Ainslie-2012,met003.1,met003,3,methods,17,Giller 1990,,Partially substantiated,True,False,Giller-1990-r17,6,226.71,158.4,67.45,222,0,stop,4602,True
+gemma4:31b,False,0.0,0,1,,32768,Ainslie-2012,met003.2,met003,3,methods,51,Zhang 1998,,Fully substantiated,True,False,Zhang-1998-r51,6,275.45,173.34,101.3,328,0,stop,4994,True
+gemma4:31b,False,0.0,0,1,,32768,Ainslie-2012,met005.1,met005,2,methods,12,Fan 2010,,Fully substantiated,True,False,Fan-2010-r12,6,303.88,215.82,87.3,277,0,stop,6135,True
+gemma4:31b,False,0.0,0,1,,32768,Ainslie-2012,met006.1,met006,2,methods,12,Fan 2010,,Fully substantiated,True,False,Fan-2010-r12,6,301.57,223.02,77.76,246,0,stop,6338,True
+gemma4:31b,False,0.0,0,1,,32768,Ainslie-2012,met007.1,met007,1,methods,14,Fan 2011,,Fully substantiated,True,False,Fan-2011-r14,6,282.85,176.77,105.06,340,0,stop,5091,True
+gemma4:31b,False,0.0,0,1,,32768,Ainslie-2012,met008.1,met008,1,methods,48,Xie 2005,,Fully substantiated,True,False,Xie-2005-r48,6,249.2,173.68,74.61,243,0,stop,5017,True
+gemma4:31b,False,0.0,0,1,,32768,Ainslie-2012,met010.1,met010,1,methods,2,Ainslie 2008,,Fully substantiated,True,False,Ainslie-2008-r2,6,201.77,138.74,62.08,207,0,stop,4041,True
+gemma4:31b,False,0.0,0,1,,32768,Ainslie-2012,dis012.1,dis012,1,discussion,33,Lucas 2011,,Fully substantiated,True,False,Lucas-2011-r33,6,265.59,190.07,74.78,241,0,stop,5447,True
+gemma4:31b,False,0.0,0,1,,32768,Ainslie-2012,dis013.1,dis013,1,discussion,46,Wilson 2011,,Fully substantiated,True,False,Wilson-2011-r46,6,291.91,212.35,78.79,251,0,stop,6054,True
+gemma4:31b,False,0.0,0,1,,32768,Ainslie-2012,dis015.1,dis015,2,discussion,10,Cassaglia 2009,,Fully substantiated,True,False,Cassaglia-2009-r10,6,238.06,156.86,80.39,264,0,stop,4545,True
+gemma4:31b,False,0.0,0,1,,32768,Ainslie-2012,dis015.2,dis015,2,discussion,44,Tzeng 2011,,Fully substantiated,True,False,Tzeng-2011-r44,6,223.91,150.1,73.04,242,0,stop,4356,True
+gemma4:31b,False,0.0,0,1,,32768,Ainslie-2012,dis016.1,dis016,3,discussion,6,Ainslie,,Fully substantiated,True,False,Ainslie-2010-r6,5,214.99,125.58,88.62,295,0,stop,3692,True
+gemma4:31b,False,0.0,0,1,,32768,Ainslie-2012,dis016.2,dis016,3,discussion,10,Cassaglia 2009,,Fully substantiated,True,False,Cassaglia-2009-r10,6,259.71,175.39,83.57,271,0,stop,5063,True
+gemma4:31b,False,0.0,0,1,,32768,Ainslie-2012,dis016.3,dis016,3,discussion,44,Tzeng 2011,,Unsubstantiated,True,False,Tzeng-2011-r44,6,224.59,163.55,60.28,197,0,stop,4740,True
+gemma4:31b,False,0.0,0,1,,32768,Ainslie-2012,dis017.1,dis017,1,discussion,39,Rudas 1999,,Fully substantiated,True,False,Rudas-1999-r39,6,277.02,195.61,80.48,258,0,stop,5601,True
+gemma4:31b,False,0.0,0,1,,32768,Ainslie-2012,dis018.1,dis018,1,discussion,10,Cassaglia 2009,,Partially substantiated,True,False,Cassaglia-2009-r10,6,259.88,171.07,88.03,287,0,stop,4938,True
+gemma4:31b,False,0.0,0,1,,32768,Ainslie-2012,dis021.1,dis021,1,discussion,16,Fitch 1975,,Partially substantiated,True,False,Fitch-1975-r16,6,248.05,147.03,100.19,331,0,stop,4276,True
+gemma4:31b,False,0.0,0,1,,32768,Ainslie-2012,dis023.1,dis023,1,discussion,33,Lucas 2011,,Fully substantiated,True,False,Lucas-2011-r33,6,231.61,165.88,64.96,213,0,stop,4791,True
+gemma4:31b,False,0.0,0,1,,32768,Ainslie-2012,dis024.1,dis024,1,discussion,19,Hansen 2003,,Fully substantiated,True,False,Hansen-2003-r19,6,271.53,207.78,62.98,202,0,stop,5925,True
+gemma4:31b,False,0.0,0,1,,32768,Ainslie-2012,dis025.1,dis025,2,discussion,21,Hartwich 2010,,Fully substantiated,True,False,Hartwich-2010-r21,6,266.76,160.45,105.55,346,0,stop,4656,True
+gemma4:31b,False,0.0,0,1,,32768,Ainslie-2012,dis025.2,dis025,2,discussion,35,Ogoh 2008,,Fully substantiated,True,False,Ogoh-2008-r35,6,241.64,176.18,64.69,210,0,stop,5089,True
+gemma4:31b,False,0.0,0,1,,32768,Ainslie-2012,dis026.2,dis026,3,discussion,17,Giller 1990,,Partially substantiated,True,False,Giller-1990-r17,6,211.21,139.91,70.5,235,0,stop,4097,True
+gemma4:31b,False,0.0,0,1,,32768,Ainslie-2012,dis026.3,dis026,3,discussion,51,Zhang 1998,,Fully substantiated,True,False,Zhang-1998-r51,6,255.24,173.19,81.28,265,0,stop,4997,True
+gemma4:31b,False,0.0,0,1,,32768,Ainslie-2012,dis027.1,dis027,5,discussion,5,Ainslie 2008,,Partially substantiated,True,False,Ainslie-2008-r5,6,330.26,243.64,85.87,266,0,stop,6885,True
+gemma4:31b,False,0.0,0,1,,32768,Ainslie-2012,dis027.2,dis027,5,discussion,8,Bailey 2009,,Partially substantiated,True,False,Bailey-2009-r8,6,292.19,207.07,84.32,270,0,stop,5906,True
+gemma4:31b,False,0.0,0,1,,32768,Ainslie-2012,dis027.3,dis027,5,discussion,25,Iwasaki 2011,,Fully substantiated,True,False,Iwasaki-2011-r25,6,279.14,178.01,100.29,325,0,stop,5132,True
+gemma4:31b,False,0.0,0,1,,32768,Ainslie-2012,dis027.5,dis027,5,discussion,42,Subudhi 2010,,Fully substantiated,True,False,Subudhi-2010-r42,6,328.12,226.74,100.52,317,0,stop,6435,True
+gemma4:31b,False,0.0,0,1,,32768,Ainslie-2012,dis028.1,dis028,1,discussion,25,Iwasaki 2011,,Fully substantiated,True,False,Iwasaki-2011-r25,6,215.38,152.92,61.69,204,0,stop,4451,True
+gemma4:31b,False,0.0,0,1,,32768,Ainslie-2012,dis029.1,dis029,2,discussion,8,Bailey 2009,,Unsubstantiated,True,False,Bailey-2009-r8,6,262.95,178.29,83.88,272,0,stop,5152,True
+gemma4:31b,False,0.0,0,1,,32768,Ainslie-2012,dis029.2,dis029,2,discussion,42,Subudhi 2010,,Fully substantiated,True,False,Subudhi-2010-r42,6,297.61,232.2,64.54,202,0,stop,6586,True
+gemma4:31b,False,0.0,0,1,,32768,Ainslie-2012,dis031.1,dis031,1,discussion,18,Hamner 0,,Partially substantiated,True,False,Hamner-2010-r18,6,224.93,158.25,65.87,216,0,stop,4602,True
+gemma4:31b,False,0.0,0,1,,32768,Ainslie-2012,dis032.1,dis032,1,discussion,50,Zhang 2009,,Fully substantiated,True,False,Zhang-2009-r50,6,287.57,190.04,96.69,311,0,stop,5457,True
+gemma4:31b,False,0.0,0,1,,32768,Ainslie-2012,dis033.1,dis033,1,discussion,50,Zhang 2009,,Fully substantiated,True,False,Zhang-2009-r50,6,225.02,142.23,81.94,273,0,stop,4145,True
+gemma4:31b,False,0.0,0,1,,32768,Ainslie-2012,dis034.1,dis034,1,discussion,43,Tzeng 2011,,Unsubstantiated,True,False,Tzeng-2011-r43,6,233.4,185.25,47.31,153,0,stop,5323,True
+gemma4:31b,False,0.0,0,1,,32768,Ainslie-2012,dis036.1,dis036,3,discussion,1,Ainslie 2005,,Fully substantiated,True,False,Ainslie-2005-r1,6,262.52,169.06,92.56,301,0,stop,4898,True
+gemma4:31b,False,0.0,0,1,,32768,Ainslie-2012,dis036.2,dis036,3,discussion,29,LeMarbre 2003,,Unsubstantiated,True,False,LeMarbre-2003-r29,6,250.93,175.44,74.62,243,0,stop,5073,True
+gemma4:31b,False,0.0,0,1,,32768,Ainslie-2012,dis036.3,dis036,3,discussion,49,Zhang 2011,,Fully substantiated,True,False,Zhang-2011-r49,6,262.45,184.23,77.43,250,0,stop,5301,True
+gemma4:31b,False,0.0,0,1,,32768,Ainslie-2012,dis039.1,dis039,2,discussion,33,Lucas 2011,,Partially substantiated,True,False,Lucas-2011-r33,6,299.91,176.44,122.69,397,0,stop,5087,True
+gemma4:31b,False,0.0,0,1,,32768,Ainslie-2012,dis039.2,dis039,2,discussion,42,Subudhi 2010,,Partially substantiated,True,False,Subudhi-2010-r42,6,284.4,174.34,109.28,355,0,stop,5038,True
+gemma4:31b,False,0.0,0,1,,32768,Ainslie-2012,dis040.1,dis040,3,discussion,27,Koehler 1982,,Fully substantiated,True,False,Koehler-1982-r27,6,255.21,178.66,75.78,246,0,stop,5154,True
+gemma4:31b,False,0.0,0,1,,32768,Ainslie-2012,dis040.2,dis040,3,discussion,28,Kontos 1977,,Partially substantiated,True,False,Kontos-1977-r28,6,201.12,103.02,97.27,327,0,stop,3054,True
+gemma4:31b,False,0.0,0,1,,32768,Ainslie-2012,dis040.3,dis040,3,discussion,30,Levasseur 1979,,Fully substantiated,True,False,Levasseur-1979-r30,6,203.38,120.84,81.78,273,0,stop,3559,True
+gemma4:31b,False,0.0,0,1,,32768,Ainslie-2012,dis041.1,dis041,1,discussion,40,Severinghaus 1966,,Fully substantiated,True,False,Severinghaus-1966-r40,6,312.79,195.95,115.84,371,0,stop,5623,True
+gemma4:31b,False,0.0,0,1,,32768,Ainslie-2012,dis042.1,dis042,1,discussion,20,Harper 1965,,Fully substantiated,True,False,Harper-1965-r20,6,250.3,160.82,88.49,289,0,stop,4672,True
+gemma4:31b,False,0.0,0,1,,32768,Ainslie-2012,dis045.1,dis045,1,discussion,32,Liu 2007,,Fully substantiated,True,False,Liu-2007-r32,6,231.44,176.81,53.48,174,0,stop,5087,True

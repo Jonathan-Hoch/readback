@@ -1,0 +1,10 @@
+model,think,temperature,seed,replicate,ollama_version,num_ctx,manuscript,pair_id,claim_id,co_cited_n,section,citation,resolved_citation,claim_type,verdict,in_corpus,out_of_scope,matched_source,n_chunks,latency_s,prefill_s,decode_s,gen_tokens,think_chars,done_reason,prompt_tokens,parsed
+gemma4:31b,False,0.0,0,1,,32768,Bommarito-2024,int014.1,int014,1,introduction,27,Fullick 2009,,Partially substantiated,True,False,Fullick-2009-r27,6,270.26,147.39,121.96,403,0,stop,4265,True
+gemma4:31b,False,0.0,0,1,,32768,Bommarito-2024,met020.1,met020,1,methods,31,Buysse 1989,,Fully substantiated,True,False,Buysse-1989-r31,6,233.95,166.48,66.54,218,0,stop,4787,True
+gemma4:31b,False,0.0,0,1,,32768,Bommarito-2024,dis045.1,dis045,1,discussion,53,Smolensky 2017,,Partially substantiated,True,False,Smolensky-2017-r53,6,282.21,186.63,94.82,306,0,stop,5344,True
+gemma4:31b,False,0.0,0,1,,32768,Bommarito-2024,dis049.1,dis049,6,discussion,17,Ben-Dov 2007,,Fully substantiated,True,False,Ben-Dov-2007-r17,6,224.25,165.51,57.85,190,0,stop,4759,True
+gemma4:31b,False,0.0,0,1,,32768,Bommarito-2024,dis049.2,dis049,6,discussion,18,Dolan 2005,,Fully substantiated,True,False,Dolan-2005-r18,6,268.99,194.99,73.2,235,0,stop,5565,True
+gemma4:31b,False,0.0,0,1,,32768,Bommarito-2024,dis049.3,dis049,6,discussion,19,Fagard 2005,,Partially substantiated,True,False,Fagard-2005-r19,6,236.59,166.55,69.18,236,0,stop,4779,True
+gemma4:31b,False,0.0,0,1,,32768,Bommarito-2024,dis049.4,dis049,6,discussion,20,Sega 2005,,Unsubstantiated,True,False,Sega-2005-r20,6,225.43,156.78,67.7,234,0,stop,4526,True
+gemma4:31b,False,0.0,0,1,,32768,Bommarito-2024,dis049.5,dis049,6,discussion,21,Staessen 1999,,Fully substantiated,True,False,Staessen-1999-r21,6,329.23,252.66,75.57,240,0,stop,7078,True
+gemma4:31b,False,0.0,0,1,,32768,Bommarito-2024,dis049.6,dis049,6,discussion,22,Yang 2019,,Fully substantiated,True,False,Yang-2019-r22,6,314.13,233.35,79.92,263,0,stop,6575,True

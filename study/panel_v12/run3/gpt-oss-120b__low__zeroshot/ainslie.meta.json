@@ -1,0 +1,37 @@
+{
+  "run_id": "ainslie.meta",
+  "timestamp_utc": "2026-12-14T15:21:03+00:00",
+  "git_commit": "3fbab7b",
+  "ollama_version": "ollama version is 0.32.12",
+  "llm_library": "default",
+  "model": "gpt-oss:120b",
+  "embed_model": "nomic-embed-text",
+  "think": "low",
+  "replicate": 3,
+  "scheme": "lancet3",
+  "prompt_version": "lancet3-zeroshot-v0.2",
+  "temperature": 0.0,
+  "seed": 0,
+  "num_ctx": 32768,
+  "num_predict": 16384,
+  "request_timeout_s": 5400,
+  "ctx_observed_max_prompt_tokens": 6359,
+  "reranker": "BAAI/bge-reranker-base",
+  "claims": 32,
+  "citations": 48,
+  "checked": 48,
+  "not_in_corpus": 0,
+  "verdict_counts": {
+    "Fully substantiated": 28,
+    "Unsubstantiated": 14,
+    "Partially substantiated": 6
+  },
+  "wall_seconds": 4435.5,
+  "resumed_pairs": 0,
+  "mean_latency_s": 88.63,
+  "total_gen_tokens": 13733,
+  "retrieval": {
+    "verify_n_results": 20,
+    "verify_mmr_k": 6
+  }
+}

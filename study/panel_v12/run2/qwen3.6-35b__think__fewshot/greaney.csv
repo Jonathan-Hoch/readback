@@ -1,0 +1,29 @@
+model,think,temperature,seed,replicate,ollama_version,num_ctx,manuscript,pair_id,claim_id,co_cited_n,section,citation,resolved_citation,claim_type,verdict,in_corpus,out_of_scope,matched_source,n_chunks,latency_s,prefill_s,decode_s,gen_tokens,think_chars,done_reason,prompt_tokens,parsed
+qwen3.6:35b,True,0.0,0,2,,32768,Greaney-2019,int003.1,int003,1,introduction,3,Mathers 2006,empirical finding,Fully substantiated,True,False,Mathers-2006-r3,6,128.96,35.95,92.46,1735,6707,stop,5757,True
+qwen3.6:35b,True,0.0,0,2,,32768,Greaney-2019,int015.1,int015,3,introduction,17,Brooks 2018,mechanism,Fully substantiated,True,False,Brooks-2018-r17,6,135.93,39.14,96.39,1832,8969,stop,6159,True
+qwen3.6:35b,True,0.0,0,2,,32768,Greaney-2019,int015.2,int015,3,introduction,19,Stanley 2014,mechanism,Fully substantiated,True,False,Stanley-2014-r19,6,108.24,36.68,71.19,1347,6230,stop,5868,True
+qwen3.6:35b,True,0.0,0,2,,32768,Greaney-2019,int017.1,int017,3,introduction,31,Chrapko 2006,empirical finding,Partially substantiated,True,False,Chrapko-2006-r31,6,177.02,37.89,138.73,2533,10885,stop,6072,True
+qwen3.6:35b,True,0.0,0,2,,32768,Greaney-2019,int017.3,int017,3,introduction,33,Pizzi 2009,empirical finding,Fully substantiated,True,False,Pizzi-2009-r33,6,138.52,34.23,103.88,1964,8185,stop,5497,True
+qwen3.6:35b,True,0.0,0,2,,32768,Greaney-2019,met018.1,met018,1,methods,34,Greaney 2017,methods,Fully substantiated,True,False,Greaney-2017-r34,6,110.6,37.53,72.68,1379,5210,stop,6005,True
+qwen3.6:35b,True,0.0,0,2,,32768,Greaney-2019,met020.1,met020,2,methods,34,Greaney 2017,empirical finding,Fully substantiated,True,False,Greaney-2017-r34,6,137.99,36.77,100.84,1889,7359,stop,5894,True
+qwen3.6:35b,True,0.0,0,2,,32768,Greaney-2019,met020.2,met020,2,methods,39,Johnson 1986,empirical finding,Unsubstantiated,True,False,Johnson-1986-r39,6,124.08,37.24,86.43,1650,6935,stop,5954,True
+qwen3.6:35b,True,0.0,0,2,,32768,Greaney-2019,dis050.1,dis050,5,discussion,17,Brooks 2018,mechanism,Fully substantiated,True,False,Brooks-2018-r17,6,174.06,40.36,133.36,2474,11109,stop,6371,True
+qwen3.6:35b,True,0.0,0,2,,32768,Greaney-2019,dis050.2,dis050,5,discussion,18,d’Audiffret 2010,mechanism,Unsubstantiated,True,False,dAudiffret-2010-r18,6,139.4,34.87,104.17,2110,8763,stop,5621,True
+qwen3.6:35b,True,0.0,0,2,,32768,Greaney-2019,dis050.3,dis050,5,discussion,19,Stanley 2014,mechanism,Unsubstantiated,True,False,Stanley-2014-r19,6,169.06,37.29,131.45,2619,11682,stop,6032,True
+qwen3.6:35b,True,0.0,0,2,,32768,Greaney-2019,dis050.4,dis050,5,discussion,45,Brooks 2018,mechanism,Unsubstantiated,True,False,Brooks-2018-r45,6,123.95,36.19,87.38,1766,7401,stop,5885,True
+qwen3.6:35b,True,0.0,0,2,,32768,Greaney-2019,dis050.5,dis050,5,discussion,46,Matchkov 2015,mechanism,Unsubstantiated,True,False,Matchkov-2015-r46,6,161.87,36.18,125.33,2510,11164,stop,5873,True
+qwen3.6:35b,True,0.0,0,2,,32768,Greaney-2019,dis051.1,dis051,3,discussion,17,Brooks 2018,empirical finding,Unsubstantiated,True,False,Brooks-2018-r17,6,104.76,32.39,72.04,1484,5970,stop,5308,True
+qwen3.6:35b,True,0.0,0,2,,32768,Greaney-2019,dis051.2,dis051,3,discussion,19,Stanley 2014,empirical finding,Fully substantiated,True,False,Stanley-2014-r19,6,131.17,40.32,90.52,1807,7603,stop,6476,True
+qwen3.6:35b,True,0.0,0,2,,32768,Greaney-2019,dis051.3,dis051,3,discussion,45,Brooks 2018,empirical finding,Unsubstantiated,True,False,Brooks-2018-r45,6,157.44,36.92,120.17,2418,9920,stop,5974,True
+qwen3.6:35b,True,0.0,0,2,,32768,Greaney-2019,dis054.1,dis054,1,discussion,47,Green 2014,empirical finding,Fully substantiated,True,False,Green-2014-r47,6,143.91,36.61,106.9,2151,8521,stop,5909,True
+qwen3.6:35b,True,0.0,0,2,,32768,Greaney-2019,dis057.1,dis057,1,discussion,18,d’Audiffret 2010,empirical finding,Fully substantiated,True,False,dAudiffret-2010-r18,6,106.24,36.95,68.91,1398,5545,stop,5984,True
+qwen3.6:35b,True,0.0,0,2,,32768,Greaney-2019,dis062.1,dis062,1,discussion,53,Parthasarathy 2010,empirical finding,Unsubstantiated,True,False,Parthasarathy-2010-r53,5,122.2,25.74,96.13,2016,8244,stop,4283,True
+qwen3.6:35b,True,0.0,0,2,,32768,Greaney-2019,dis065.1,dis065,1,discussion,54,Oelze 2000,mechanism,Fully substantiated,True,False,Oelze-2000-r54,6,240.71,42.07,198.3,3648,15377,stop,6739,True
+qwen3.6:35b,True,0.0,0,2,,32768,Greaney-2019,dis067.1,dis067,1,discussion,56,Wright 2011,empirical finding,Fully substantiated,True,False,Wright-2011-r56,6,133.14,41.14,91.52,1807,7593,stop,6553,True
+qwen3.6:35b,True,0.0,0,2,,32768,Greaney-2019,dis076.1,dis076,3,discussion,17,Brooks 2018,empirical finding,Fully substantiated,True,False,Brooks-2018-r17,6,75.95,37.6,37.96,771,3082,stop,6085,True
+qwen3.6:35b,True,0.0,0,2,,32768,Greaney-2019,dis076.2,dis076,3,discussion,19,Stanley 2014,empirical finding,Fully substantiated,True,False,Stanley-2014-r19,6,132.49,32.5,99.68,2027,9778,stop,5311,True
+qwen3.6:35b,True,0.0,0,2,,32768,Greaney-2019,dis076.3,dis076,3,discussion,45,Brooks 2018,empirical finding,Fully substantiated,True,False,Brooks-2018-r45,6,191.13,36.2,154.59,3066,14490,stop,5882,True
+qwen3.6:35b,True,0.0,0,2,,32768,Greaney-2019,dis083.1,dis083,4,discussion,31,Chrapko 2006,empirical finding,Unsubstantiated,True,False,Chrapko-2006-r31,6,182.92,38.97,143.61,2827,12513,stop,6274,True
+qwen3.6:35b,True,0.0,0,2,,32768,Greaney-2019,dis083.3,dis083,4,discussion,33,Pizzi 2009,empirical finding,Fully substantiated,True,False,Pizzi-2009-r33,6,175.24,38.0,136.87,2716,11801,stop,6154,True
+qwen3.6:35b,True,0.0,0,2,,32768,Greaney-2019,dis083.4,dis083,4,discussion,46,Matchkov 2015,empirical finding,Unsubstantiated,True,False,Matchkov-2015-r46,6,139.16,35.89,102.92,2079,9050,stop,5829,True
+qwen3.6:35b,True,0.0,0,2,,32768,Greaney-2019,dis084.1,dis084,1,discussion,6,Musselman 1998,empirical finding,Unsubstantiated,True,False,Musselman-1998-r6,6,172.56,44.07,128.11,2338,10067,stop,7027,True

@@ -1,0 +1,29 @@
+model,think,temperature,seed,replicate,ollama_version,num_ctx,manuscript,pair_id,claim_id,co_cited_n,section,citation,resolved_citation,claim_type,verdict,in_corpus,out_of_scope,matched_source,n_chunks,latency_s,prefill_s,decode_s,gen_tokens,think_chars,done_reason,prompt_tokens,parsed
+muse-glimmer:30b,False,0.0,0,2,,32768,Greaney-2019,int003.1,int003,1,introduction,3,Mathers 2006,empirical finding,Fully substantiated,True,False,Mathers-2006-r3,6,231.04,127.66,102.06,420,0,stop,4384,True
+muse-glimmer:30b,False,0.0,0,2,,32768,Greaney-2019,int015.1,int015,3,introduction,17,Brooks 2018,mechanism,Unsubstantiated,True,False,Brooks-2018-r17,6,262.17,140.14,121.12,496,0,stop,4787,True
+muse-glimmer:30b,False,0.0,0,2,,32768,Greaney-2019,int015.2,int015,3,introduction,19,Stanley 2014,mechanism,Fully substantiated,True,False,Stanley-2014-r19,6,244.4,131.8,111.91,461,0,stop,4526,True
+muse-glimmer:30b,False,0.0,0,2,,32768,Greaney-2019,int017.1,int017,3,introduction,31,Chrapko 2006,empirical finding,Partially substantiated,True,False,Chrapko-2006-r31,6,319.99,139.42,179.94,764,0,stop,4811,True
+muse-glimmer:30b,False,0.0,0,2,,32768,Greaney-2019,int017.3,int017,3,introduction,33,Pizzi 2009,empirical finding,Fully substantiated,True,False,Pizzi-2009-r33,6,260.36,122.38,137.2,565,0,stop,4210,True
+muse-glimmer:30b,False,0.0,0,2,,32768,Greaney-2019,met018.1,met018,1,methods,34,Greaney 2017,methods,Fully substantiated,True,False,Greaney-2017-r34,6,260.98,138.12,122.26,498,0,stop,4701,True
+muse-glimmer:30b,False,0.0,0,2,,32768,Greaney-2019,met020.1,met020,2,methods,34,Greaney 2017,methods,Fully substantiated,True,False,Greaney-2017-r34,6,261.17,135.11,125.63,516,0,stop,4618,True
+muse-glimmer:30b,False,0.0,0,2,,32768,Greaney-2019,met020.2,met020,2,methods,39,Johnson 1986,empirical finding,Unsubstantiated,True,False,Johnson-1986-r39,6,207.28,134.9,71.86,295,0,stop,4617,True
+muse-glimmer:30b,False,0.0,0,2,,32768,Greaney-2019,dis050.1,dis050,5,discussion,17,Brooks 2018,mechanism,Unsubstantiated,True,False,Brooks-2018-r17,6,351.52,144.01,206.93,888,0,stop,4913,True
+muse-glimmer:30b,False,0.0,0,2,,32768,Greaney-2019,dis050.2,dis050,5,discussion,18,d’Audiffret 2010,mechanism,Unsubstantiated,True,False,dAudiffret-2010-r18,6,217.85,125.74,90.93,387,0,stop,4399,True
+muse-glimmer:30b,False,0.0,0,2,,32768,Greaney-2019,dis050.3,dis050,5,discussion,19,Stanley 2014,mechanism,Unsubstantiated,True,False,Stanley-2014-r19,6,282.36,135.97,145.74,619,0,stop,4669,True
+muse-glimmer:30b,False,0.0,0,2,,32768,Greaney-2019,dis050.4,dis050,5,discussion,45,Brooks 2018,mechanism,Unsubstantiated,True,False,Brooks-2018-r45,6,252.02,134.4,117.05,480,0,stop,4615,True
+muse-glimmer:30b,False,0.0,0,2,,32768,Greaney-2019,dis050.5,dis050,5,discussion,46,Matchkov 2015,mechanism,Unsubstantiated,True,False,Matchkov-2015-r46,6,230.64,134.19,95.38,400,0,stop,4640,True
+muse-glimmer:30b,False,0.0,0,2,,32768,Greaney-2019,dis051.1,dis051,3,discussion,17,Brooks 2018,empirical finding,Unsubstantiated,True,False,Brooks-2018-r17,6,184.92,112.99,70.88,306,0,stop,4005,True
+muse-glimmer:30b,False,0.0,0,2,,32768,Greaney-2019,dis051.2,dis051,3,discussion,19,Stanley 2014,mechanism,Partially substantiated,True,False,Stanley-2014-r19,6,366.94,144.62,221.84,957,0,stop,5111,True
+muse-glimmer:30b,False,0.0,0,2,,32768,Greaney-2019,dis051.3,dis051,3,discussion,45,Brooks 2018,empirical finding,Unsubstantiated,True,False,Brooks-2018-r45,6,205.06,131.02,73.31,320,0,stop,4658,True
+muse-glimmer:30b,False,0.0,0,2,,32768,Greaney-2019,dis054.1,dis054,1,discussion,47,Green 2014,statistic,Partially substantiated,True,False,Green-2014-r47,6,309.72,135.72,172.48,746,0,stop,4679,True
+muse-glimmer:30b,False,0.0,0,2,,32768,Greaney-2019,dis057.1,dis057,1,discussion,18,d’Audiffret 2010,empirical finding,Fully substantiated,True,False,dAudiffret-2010-r18,6,257.89,136.64,119.23,521,0,stop,4781,True
+muse-glimmer:30b,False,0.0,0,2,,32768,Greaney-2019,dis062.1,dis062,1,discussion,53,Parthasarathy 2010,empirical finding,Unsubstantiated,True,False,Parthasarathy-2010-r53,5,151.47,89.13,60.64,277,0,stop,3114,True
+muse-glimmer:30b,False,0.0,0,2,,32768,Greaney-2019,dis065.1,dis065,1,discussion,54,Oelze 2000,mechanism,Partially substantiated,True,False,Oelze-2000-r54,6,333.88,155.36,176.57,758,0,stop,5334,True
+muse-glimmer:30b,False,0.0,0,2,,32768,Greaney-2019,dis067.1,dis067,1,discussion,56,Wright 2011,empirical finding,Unsubstantiated,True,False,Wright-2011-r56,6,299.35,145.07,153.35,656,0,stop,5037,True
+muse-glimmer:30b,False,0.0,0,2,,32768,Greaney-2019,dis076.1,dis076,3,discussion,17,Brooks 2018,empirical finding,Fully substantiated,True,False,Brooks-2018-r17,6,205.37,132.47,72.25,310,0,stop,4648,True
+muse-glimmer:30b,False,0.0,0,2,,32768,Greaney-2019,dis076.2,dis076,3,discussion,19,Stanley 2014,empirical finding,Fully substantiated,True,False,Stanley-2014-r19,6,216.99,114.6,101.75,438,0,stop,4021,True
+muse-glimmer:30b,False,0.0,0,2,,32768,Greaney-2019,dis076.3,dis076,3,discussion,45,Brooks 2018,empirical finding,Partially substantiated,True,False,Brooks-2018-r45,6,286.84,132.09,154.14,661,0,stop,4624,True
+muse-glimmer:30b,False,0.0,0,2,,32768,Greaney-2019,dis083.1,dis083,4,discussion,31,Chrapko 2006,empirical finding,Unsubstantiated,True,False,Chrapko-2006-r31,6,339.99,141.87,197.44,841,0,stop,4958,True
+muse-glimmer:30b,False,0.0,0,2,,32768,Greaney-2019,dis083.3,dis083,4,discussion,33,Pizzi 2009,empirical finding,Unsubstantiated,True,False,Pizzi-2009-r33,6,268.03,137.34,130.05,558,0,stop,4817,True
+muse-glimmer:30b,False,0.0,0,2,,32768,Greaney-2019,dis083.4,dis083,4,discussion,46,Matchkov 2015,empirical finding,Unsubstantiated,True,False,Matchkov-2015-r46,6,231.55,131.9,99.03,426,0,stop,4631,True
+muse-glimmer:30b,False,0.0,0,2,,32768,Greaney-2019,dis084.1,dis084,1,discussion,6,Musselman 1998,empirical finding,Partially substantiated,True,False,Musselman-1998-r6,6,357.95,160.78,196.44,839,0,stop,5568,True

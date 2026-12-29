@@ -1,0 +1,7 @@
+# Reproducing the paper's numbers and figures from the released data (reproduce.py, tests)
+numpy==2.4.4
+pandas==3.0.3
+matplotlib==3.10.9
+scikit-learn==1.9.0
+statsmodels==0.14.6
+pytest==9.0.3

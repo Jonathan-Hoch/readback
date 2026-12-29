@@ -1,0 +1,15 @@
+model,think,temperature,seed,replicate,ollama_version,num_ctx,manuscript,pair_id,claim_id,co_cited_n,section,citation,resolved_citation,claim_type,verdict,in_corpus,out_of_scope,matched_source,n_chunks,latency_s,prefill_s,decode_s,gen_tokens,think_chars,done_reason,prompt_tokens,parsed
+gemma4:31b,False,0.0,0,1,,32768,Yousufuddin-2023,met004.1,met004,1,methods,16,Adams 1993,methods,Fully substantiated,True,False,Adams-1993-r16,6,271.52,195.45,75.0,245,0,stop,5604,True
+gemma4:31b,False,0.0,0,1,,32768,Yousufuddin-2023,met006.1,met006,1,methods,18,Pickering 2005,methods,Fully substantiated,True,False,Pickering-2005-r18,6,272.99,186.79,85.41,280,0,stop,5371,True
+gemma4:31b,False,0.0,0,1,,32768,Yousufuddin-2023,res020.2,res020,2,results,9,Stevens 2016,empirical finding,Fully substantiated,True,False,Stevens-2016-r9,6,260.15,170.46,88.9,293,0,stop,4929,True
+gemma4:31b,False,0.0,0,1,,32768,Yousufuddin-2023,res022.1,res022,2,results,11,Manning 2015,empirical finding,Fully substantiated,True,False,Manning-2015-r11,6,296.27,198.12,97.38,314,0,stop,5678,True
+gemma4:31b,False,0.0,0,1,,32768,Yousufuddin-2023,dis027.2,dis027,12,discussion,9,Stevens 2016,,Partially substantiated,True,False,Stevens-2016-r9,6,339.32,246.4,92.13,285,0,stop,6943,True
+gemma4:31b,False,0.0,0,1,,32768,Yousufuddin-2023,dis027.3,dis027,12,discussion,28,Weder 2011,empirical finding,Unsubstantiated,True,False,Weder-2011-r28,6,269.05,212.24,55.99,179,0,stop,6052,True
+gemma4:31b,False,0.0,0,1,,32768,Yousufuddin-2023,dis027.4,dis027,12,discussion,37,Ohkuma 2017,empirical finding,Unsubstantiated,True,False,Ohkuma-2017-r37,6,366.18,250.89,114.47,352,0,stop,7055,True
+gemma4:31b,False,0.0,0,1,,32768,Yousufuddin-2023,dis027.5,dis027,12,discussion,11,Manning 2015,empirical finding,Fully substantiated,True,False,Manning-2015-r11,6,326.69,239.39,86.48,270,0,stop,6767,True
+gemma4:31b,False,0.0,0,1,,32768,Yousufuddin-2023,dis027.6,dis027,12,discussion,38,Gao 2014,empirical finding,Fully substantiated,True,False,Gao-2014-r38,6,276.07,191.17,83.98,270,0,stop,5501,True
+gemma4:31b,False,0.0,0,1,,32768,Yousufuddin-2023,dis027.8,dis027,12,discussion,40,Mancia 2012,,Fully substantiated,True,False,Mancia-2012-r40,6,266.24,178.42,86.9,282,0,stop,5145,True
+gemma4:31b,False,0.0,0,1,,32768,Yousufuddin-2023,dis027.9,dis027,12,discussion,41,Arashi 2015,empirical finding,Fully substantiated,True,False,Arashi-2015-r41,6,307.55,208.39,98.22,313,0,stop,5956,True
+gemma4:31b,False,0.0,0,1,,32768,Yousufuddin-2023,dis027.10,dis027,12,discussion,42,Schutte 2012,empirical finding,Fully substantiated,True,False,Schutte-2012-r42,6,280.45,204.82,74.86,240,0,stop,5841,True
+gemma4:31b,False,0.0,0,1,,32768,Yousufuddin-2023,dis027.11,dis027,12,discussion,43,Pierdomenico 2006,empirical finding,Fully substantiated,True,False,Pierdomenico-2006-r43,6,300.3,228.02,71.45,224,0,stop,6455,True
+gemma4:31b,False,0.0,0,1,,32768,Yousufuddin-2023,dis027.12,dis027,12,discussion,44,Hansen 2010,empirical finding,Fully substantiated,True,False,Hansen-2010-r44,6,304.71,229.42,74.49,234,0,stop,6508,True

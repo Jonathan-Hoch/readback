@@ -1,0 +1,49 @@
+model,think,temperature,seed,replicate,ollama_version,num_ctx,manuscript,pair_id,claim_id,co_cited_n,section,citation,resolved_citation,claim_type,verdict,in_corpus,out_of_scope,matched_source,n_chunks,latency_s,prefill_s,decode_s,gen_tokens,think_chars,done_reason,prompt_tokens,parsed
+llama3.1:8b,False,0.0,0,1,,32768,Ainslie-2012,met001.1,met001,1,methods,33,Lucas 2011,empirical finding,Unsubstantiated,True,False,Lucas-2011-r33,6,74.98,61.88,6.75,73,0,stop,6842,True
+llama3.1:8b,False,0.0,0,1,,32768,Ainslie-2012,met002.1,met002,4,methods,12,Fan 2010,empirical finding,Unsubstantiated,True,False,Fan-2010-r12,6,61.53,55.64,5.62,63,0,stop,6275,True
+llama3.1:8b,False,0.0,0,1,,32768,Ainslie-2012,met002.4,met002,4,methods,33,Lucas 2011,empirical finding,Unsubstantiated,True,False,Lucas-2011-r33,6,63.34,56.78,6.3,70,0,stop,6354,True
+llama3.1:8b,False,0.0,0,1,,32768,Ainslie-2012,met003.1,met003,3,methods,17,Giller 1990,empirical finding,Unsubstantiated,True,False,Giller-1990-r17,6,61.46,48.05,13.09,149,0,stop,5536,True
+llama3.1:8b,False,0.0,0,1,,32768,Ainslie-2012,met003.2,met003,3,methods,51,Zhang 1998,empirical finding,Unsubstantiated,True,False,Zhang-1998-r51,6,64.4,51.38,12.7,144,0,stop,5902,True
+llama3.1:8b,False,0.0,0,1,,32768,Ainslie-2012,met005.1,met005,2,methods,12,Fan 2010,empirical finding,Unsubstantiated,True,False,Fan-2010-r12,6,69.82,63.17,6.36,69,0,stop,6927,True
+llama3.1:8b,False,0.0,0,1,,32768,Ainslie-2012,met006.1,met006,2,methods,12,Fan 2010,methods,Unsubstantiated,True,False,Fan-2010-r12,6,78.92,65.76,12.84,136,0,stop,7162,True
+llama3.1:8b,False,0.0,0,1,,32768,Ainslie-2012,met007.1,met007,1,methods,14,Fan 2011,empirical finding,Unsubstantiated,True,False,Fan-2011-r14,6,60.41,52.39,7.67,87,0,stop,5960,True
+llama3.1:8b,False,0.0,0,1,,32768,Ainslie-2012,met008.1,met008,1,methods,48,Xie 2005,empirical finding,Fully substantiated,True,False,Xie-2005-r48,6,69.09,53.44,15.28,170,0,stop,6047,True
+llama3.1:8b,False,0.0,0,1,,32768,Ainslie-2012,met010.1,met010,1,methods,2,Ainslie 2008,empirical finding,Partially substantiated,True,False,Ainslie-2008-r2,6,49.63,41.41,7.88,94,0,stop,4892,True
+llama3.1:8b,False,0.0,0,1,,32768,Ainslie-2012,dis012.1,dis012,1,discussion,33,Lucas 2011,empirical finding,Partially substantiated,True,False,Lucas-2011-r33,6,76.34,56.8,19.24,210,0,stop,6367,True
+llama3.1:8b,False,0.0,0,1,,32768,Ainslie-2012,dis013.1,dis013,1,discussion,46,Wilson 2011,empirical finding,Unsubstantiated,True,False,Wilson-2011-r46,6,70.32,56.01,13.95,153,0,stop,6283,True
+llama3.1:8b,False,0.0,0,1,,32768,Ainslie-2012,dis015.1,dis015,2,discussion,10,Cassaglia 2009,empirical finding,Partially substantiated,True,False,Cassaglia-2009-r10,6,62.51,47.19,14.99,172,0,stop,5456,True
+llama3.1:8b,False,0.0,0,1,,32768,Ainslie-2012,dis015.2,dis015,2,discussion,44,Tzeng 2011,empirical finding,Partially substantiated,True,False,Tzeng-2011-r44,6,58.25,45.6,12.32,142,0,stop,5335,True
+llama3.1:8b,False,0.0,0,1,,32768,Ainslie-2012,dis016.1,dis016,3,discussion,6,Ainslie,empirical finding,Partially substantiated,True,False,Ainslie-2010-r6,5,47.69,39.68,7.56,90,0,stop,4702,True
+llama3.1:8b,False,0.0,0,1,,32768,Ainslie-2012,dis016.2,dis016,3,discussion,10,Cassaglia 2009,empirical finding,Partially substantiated,True,False,Cassaglia-2009-r10,6,72.33,53.12,18.78,209,0,stop,6006,True
+llama3.1:8b,False,0.0,0,1,,32768,Ainslie-2012,dis016.3,dis016,3,discussion,44,Tzeng 2011,empirical finding,Partially substantiated,True,False,Tzeng-2011-r44,6,62.71,49.98,12.26,138,0,stop,5693,True
+llama3.1:8b,False,0.0,0,1,,32768,Ainslie-2012,dis017.1,dis017,1,discussion,39,Rudas 1999,empirical finding,Unsubstantiated,True,False,Rudas-1999-r39,6,70.61,58.7,11.57,126,0,stop,6543,True
+llama3.1:8b,False,0.0,0,1,,32768,Ainslie-2012,dis018.1,dis018,1,discussion,10,Cassaglia 2009,empirical finding,Partially substantiated,True,False,Cassaglia-2009-r10,6,62.09,50.98,10.62,120,0,stop,5815,True
+llama3.1:8b,False,0.0,0,1,,32768,Ainslie-2012,dis021.1,dis021,1,discussion,16,Fitch 1975,empirical finding,Unsubstantiated,True,False,Fitch-1975-r16,6,63.5,45.72,17.38,200,0,stop,5294,True
+llama3.1:8b,False,0.0,0,1,,32768,Ainslie-2012,dis023.1,dis023,1,discussion,33,Lucas 2011,empirical finding,Partially substantiated,True,False,Lucas-2011-r33,6,61.16,49.88,10.91,124,0,stop,5704,True
+llama3.1:8b,False,0.0,0,1,,32768,Ainslie-2012,dis024.1,dis024,1,discussion,19,Hansen 2003,empirical finding,Unsubstantiated,True,False,Hansen-2003-r19,6,67.54,58.67,8.5,93,0,stop,6501,True
+llama3.1:8b,False,0.0,0,1,,32768,Ainslie-2012,dis025.1,dis025,2,discussion,21,Hartwich 2010,empirical finding,Partially substantiated,True,False,Hartwich-2010-r21,6,68.01,47.69,19.97,227,0,stop,5502,True
+llama3.1:8b,False,0.0,0,1,,32768,Ainslie-2012,dis025.2,dis025,2,discussion,35,Ogoh 2008,empirical finding,Unsubstantiated,True,False,Ogoh-2008-r35,6,61.27,52.35,8.61,96,0,stop,5958,True
+llama3.1:8b,False,0.0,0,1,,32768,Ainslie-2012,dis026.2,dis026,3,discussion,17,Giller 1990,empirical finding,Unsubstantiated,True,False,Giller-1990-r17,6,57.93,42.81,14.8,173,0,stop,5026,True
+llama3.1:8b,False,0.0,0,1,,32768,Ainslie-2012,dis026.3,dis026,3,discussion,51,Zhang 1998,empirical finding,Unsubstantiated,True,False,Zhang-1998-r51,6,72.9,51.52,20.98,234,0,stop,5905,True
+llama3.1:8b,False,0.0,0,1,,32768,Ainslie-2012,dis027.1,dis027,5,discussion,5,Ainslie 2008,empirical finding,Unsubstantiated,True,False,Ainslie-2008-r5,6,82.09,70.12,11.59,121,0,stop,7453,True
+llama3.1:8b,False,0.0,0,1,,32768,Ainslie-2012,dis027.2,dis027,5,discussion,8,Bailey 2009,empirical finding,Unsubstantiated,True,False,Bailey-2009-r8,6,68.99,61.11,7.42,80,0,stop,6721,True
+llama3.1:8b,False,0.0,0,1,,32768,Ainslie-2012,dis027.3,dis027,5,discussion,25,Iwasaki 2011,empirical finding,Partially substantiated,True,False,Iwasaki-2011-r25,6,64.58,53.13,11.0,123,0,stop,6060,True
+llama3.1:8b,False,0.0,0,1,,32768,Ainslie-2012,dis027.5,dis027,5,discussion,42,Subudhi 2010,empirical finding,Unsubstantiated,True,False,Subudhi-2010-r42,6,72.35,62.82,9.11,98,0,stop,6948,True
+llama3.1:8b,False,0.0,0,1,,32768,Ainslie-2012,dis028.1,dis028,1,discussion,25,Iwasaki 2011,empirical finding,Partially substantiated,True,False,Iwasaki-2011-r25,6,57.03,46.55,10.08,116,0,stop,5402,True
+llama3.1:8b,False,0.0,0,1,,32768,Ainslie-2012,dis029.1,dis029,2,discussion,8,Bailey 2009,empirical finding,Unsubstantiated,True,False,Bailey-2009-r8,6,63.86,53.25,10.23,114,0,stop,6032,True
+llama3.1:8b,False,0.0,0,1,,32768,Ainslie-2012,dis029.2,dis029,2,discussion,42,Subudhi 2010,empirical finding,Partially substantiated,True,False,Subudhi-2010-r42,6,80.19,65.27,14.57,155,0,stop,7136,True
+llama3.1:8b,False,0.0,0,1,,32768,Ainslie-2012,dis031.1,dis031,1,discussion,18,Hamner 0,empirical finding,Partially substantiated,True,False,Hamner-2010-r18,6,59.08,47.39,11.36,130,0,stop,5480,True
+llama3.1:8b,False,0.0,0,1,,32768,Ainslie-2012,dis032.1,dis032,1,discussion,50,Zhang 2009,empirical finding,Partially substantiated,True,False,Zhang-2009-r50,6,67.09,56.54,10.26,113,0,stop,6332,True
+llama3.1:8b,False,0.0,0,1,,32768,Ainslie-2012,dis033.1,dis033,1,discussion,50,Zhang 2009,empirical finding,Partially substantiated,True,False,Zhang-2009-r50,6,53.27,42.98,9.81,115,0,stop,5042,True
+llama3.1:8b,False,0.0,0,1,,32768,Ainslie-2012,dis034.1,dis034,1,discussion,43,Tzeng 2011,empirical finding,Unsubstantiated,True,False,Tzeng-2011-r43,6,64.17,54.08,9.68,108,0,stop,6117,True
+llama3.1:8b,False,0.0,0,1,,32768,Ainslie-2012,dis036.1,dis036,3,discussion,1,Ainslie 2005,empirical finding,Partially substantiated,True,False,Ainslie-2005-r1,6,65.02,51.0,13.56,153,0,stop,5800,True
+llama3.1:8b,False,0.0,0,1,,32768,Ainslie-2012,dis036.2,dis036,3,discussion,29,LeMarbre 2003,empirical finding,Partially substantiated,True,False,LeMarbre-2003-r29,6,67.62,50.4,16.87,190,0,stop,5776,True
+llama3.1:8b,False,0.0,0,1,,32768,Ainslie-2012,dis036.3,dis036,3,discussion,49,Zhang 2011,empirical finding,Partially substantiated,True,False,Zhang-2011-r49,6,69.3,55.5,13.41,148,0,stop,6202,True
+llama3.1:8b,False,0.0,0,1,,32768,Ainslie-2012,dis039.1,dis039,2,discussion,33,Lucas 2011,empirical finding,Partially substantiated,True,False,Lucas-2011-r33,6,65.89,53.62,11.86,131,0,stop,5968,True
+llama3.1:8b,False,0.0,0,1,,32768,Ainslie-2012,dis039.2,dis039,2,discussion,42,Subudhi 2010,empirical finding,Unsubstantiated,True,False,Subudhi-2010-r42,6,65.05,50.81,13.79,155,0,stop,5816,True
+llama3.1:8b,False,0.0,0,1,,32768,Ainslie-2012,dis040.1,dis040,3,discussion,27,Koehler 1982,empirical finding,Partially substantiated,True,False,Koehler-1982-r27,6,62.84,52.52,10.04,113,0,stop,5957,True
+llama3.1:8b,False,0.0,0,1,,32768,Ainslie-2012,dis040.2,dis040,3,discussion,28,Kontos 1977,empirical finding,Unsubstantiated,True,False,Kontos-1977-r28,6,43.27,32.78,10.16,124,0,stop,4018,True
+llama3.1:8b,False,0.0,0,1,,32768,Ainslie-2012,dis040.3,dis040,3,discussion,30,Levasseur 1979,empirical finding,Unsubstantiated,True,False,Levasseur-1979-r30,6,48.26,37.35,10.57,127,0,stop,4493,True
+llama3.1:8b,False,0.0,0,1,,32768,Ainslie-2012,dis041.1,dis041,1,discussion,40,Severinghaus 1966,empirical finding,Partially substantiated,True,False,Severinghaus-1966-r40,6,76.25,56.7,19.2,210,0,stop,6339,True
+llama3.1:8b,False,0.0,0,1,,32768,Ainslie-2012,dis042.1,dis042,1,discussion,20,Harper 1965,empirical finding,Partially substantiated,True,False,Harper-1965-r20,6,56.83,47.44,8.97,103,0,stop,5452,True
+llama3.1:8b,False,0.0,0,1,,32768,Ainslie-2012,dis045.1,dis045,1,discussion,32,Liu 2007,empirical finding,Partially substantiated,True,False,Liu-2007-r32,6,66.88,53.81,12.67,141,0,stop,6065,True

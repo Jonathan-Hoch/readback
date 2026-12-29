@@ -1,0 +1,10 @@
+model,think,temperature,seed,replicate,ollama_version,num_ctx,manuscript,pair_id,claim_id,co_cited_n,section,citation,resolved_citation,claim_type,verdict,in_corpus,out_of_scope,matched_source,n_chunks,latency_s,prefill_s,decode_s,gen_tokens,think_chars,done_reason,prompt_tokens,parsed
+gpt-oss:120b,medium,0.0,0,1,,32768,Bommarito-2024,int014.1,int014,1,introduction,27,Fullick 2009,statistic,Partially substantiated,True,False,Fullick-2009-r27,6,455.4,175.82,278.28,897,2845,stop,3913,True
+gpt-oss:120b,medium,0.0,0,1,,32768,Bommarito-2024,met020.1,met020,1,methods,31,Buysse 1989,methods,Fully substantiated,True,False,Buysse-1989-r31,6,328.93,190.19,137.34,415,1495,stop,4512,True
+gpt-oss:120b,medium,0.0,0,1,,32768,Bommarito-2024,dis045.1,dis045,1,discussion,53,Smolensky 2017,empirical finding,Partially substantiated,True,False,Smolensky-2017-r53,6,444.68,201.18,242.39,846,3510,stop,5213,True
+gpt-oss:120b,medium,0.0,0,1,,32768,Bommarito-2024,dis049.1,dis049,6,discussion,17,Ben-Dov 2007,empirical finding,Fully substantiated,True,False,Ben-Dov-2007-r17,6,316.17,179.5,135.48,444,1860,stop,4509,True
+gpt-oss:120b,medium,0.0,0,1,,32768,Bommarito-2024,dis049.2,dis049,6,discussion,18,Dolan 2005,empirical finding,Fully substantiated,True,False,Dolan-2005-r18,6,368.03,189.75,177.17,581,2257,stop,5087,True
+gpt-oss:120b,medium,0.0,0,1,,32768,Bommarito-2024,dis049.3,dis049,6,discussion,19,Fagard 2005,empirical finding,Partially substantiated,True,False,Fagard-2005-r19,6,403.22,204.7,197.29,639,2424,stop,4469,True
+gpt-oss:120b,medium,0.0,0,1,,32768,Bommarito-2024,dis049.4,dis049,6,discussion,20,Sega 2005,empirical finding,Unsubstantiated,True,False,Sega-2005-r20,6,393.25,195.43,196.82,732,3144,stop,4352,True
+gpt-oss:120b,medium,0.0,0,1,,32768,Bommarito-2024,dis049.5,dis049,6,discussion,21,Staessen 1999,empirical finding,Fully substantiated,True,False,Staessen-1999-r21,6,462.55,269.05,192.3,600,2097,stop,6518,True
+gpt-oss:120b,medium,0.0,0,1,,32768,Bommarito-2024,dis049.6,dis049,6,discussion,22,Yang 2019,empirical finding,Fully substantiated,True,False,Yang-2019-r22,6,410.48,222.85,186.35,778,3404,stop,6101,True

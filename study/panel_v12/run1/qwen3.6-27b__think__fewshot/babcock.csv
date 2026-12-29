@@ -1,0 +1,9 @@
+model,think,temperature,seed,replicate,ollama_version,num_ctx,manuscript,pair_id,claim_id,co_cited_n,section,citation,resolved_citation,claim_type,verdict,in_corpus,out_of_scope,matched_source,n_chunks,latency_s,prefill_s,decode_s,gen_tokens,think_chars,done_reason,prompt_tokens,parsed
+qwen3.6:27b,True,0.0,0,1,,32768,Babcock-2024,int008.1,int008,1,introduction,8,Dawson 2018,empirical finding,Fully substantiated,True,False,Dawson-2018-r8,6,672.14,143.23,528.04,2204,9781,stop,5177,True
+qwen3.6:27b,True,0.0,0,1,,32768,Babcock-2024,int009.1,int009,3,introduction,8,Dawson 2018,empirical finding,Fully substantiated,True,False,Dawson-2018-r8,6,562.44,148.03,413.95,1733,7914,stop,5215,True
+qwen3.6:27b,True,0.0,0,1,,32768,Babcock-2024,int009.2,int009,3,introduction,9,Wegmann 2018,empirical finding,Fully substantiated,True,False,Wegmann-2018-r9,6,454.69,161.41,292.77,1193,5010,stop,5783,True
+qwen3.6:27b,True,0.0,0,1,,32768,Babcock-2024,int009.3,int009,3,introduction,10,Luttrell 2015,empirical finding,Fully substantiated,True,False,Luttrell-2015-r10,6,533.04,175.08,357.29,1471,6209,stop,6207,True
+qwen3.6:27b,True,0.0,0,1,,32768,Babcock-2024,met017.1,met017,1,methods,23,Grosicki 2023,methods,Fully substantiated,True,False,Grosicki-2023-r23,6,588.58,209.21,378.85,1555,5990,stop,7274,True
+qwen3.6:27b,True,0.0,0,1,,32768,Babcock-2024,met019.1,met019,3,methods,25,Sharman 2006,methods,Fully substantiated,True,False,Sharman-2006-r25,6,520.0,161.13,358.22,1490,6358,stop,5777,True
+qwen3.6:27b,True,0.0,0,1,,32768,Babcock-2024,met019.2,met019,3,methods,26,Pauca 2001,methods,Fully substantiated,True,False,Pauca-2001-r26,6,678.87,174.45,503.75,2082,9313,stop,6209,True
+qwen3.6:27b,True,0.0,0,1,,32768,Babcock-2024,met019.3,met019,3,methods,27,Holland 2008,methods,Fully substantiated,True,False,Holland-2008-r27,6,557.45,132.07,424.6,1733,7270,stop,4756,True

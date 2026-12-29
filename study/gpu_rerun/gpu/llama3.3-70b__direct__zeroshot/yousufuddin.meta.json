@@ -1,0 +1,37 @@
+{
+  "run_id": "yousufuddin.meta",
+  "timestamp_utc": "2026-12-25T02:09:16+00:00",
+  "git_commit": "179bd0a",
+  "ollama_version": "ollama version is 0.40.21",
+  "llm_library": "default",
+  "model": "llama3.3:70b",
+  "embed_model": "nomic-embed-text",
+  "think": false,
+  "replicate": 1,
+  "scheme": "lancet3",
+  "prompt_version": "lancet3-zeroshot-v0.2",
+  "temperature": 0.0,
+  "seed": 0,
+  "num_ctx": 32768,
+  "num_predict": 16384,
+  "request_timeout_s": 5400,
+  "ctx_observed_max_prompt_tokens": 5519,
+  "reranker": "BAAI/bge-reranker-base",
+  "claims": 5,
+  "citations": 14,
+  "checked": 14,
+  "not_in_corpus": 0,
+  "verdict_counts": {
+    "Fully substantiated": 6,
+    "Partially substantiated": 7,
+    "Unsubstantiated": 1
+  },
+  "wall_seconds": 1116.6,
+  "resumed_pairs": 0,
+  "mean_latency_s": 78.12,
+  "total_gen_tokens": 1956,
+  "retrieval": {
+    "verify_n_results": 20,
+    "verify_mmr_k": 6
+  }
+}

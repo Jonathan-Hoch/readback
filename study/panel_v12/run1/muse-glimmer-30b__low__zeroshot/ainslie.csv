@@ -1,0 +1,49 @@
+model,think,temperature,seed,replicate,ollama_version,num_ctx,manuscript,pair_id,claim_id,co_cited_n,section,citation,resolved_citation,claim_type,verdict,in_corpus,out_of_scope,matched_source,n_chunks,latency_s,prefill_s,decode_s,gen_tokens,think_chars,done_reason,prompt_tokens,parsed
+muse-glimmer:30b,low,0.0,0,1,,32768,Ainslie-2012,met001.1,met001,1,methods,33,Lucas 2011,methods,Unsubstantiated,True,False,Lucas-2011-r33,6,249.55,161.0,87.97,372,1104,stop,5706,True
+muse-glimmer:30b,low,0.0,0,1,,32768,Ainslie-2012,met002.1,met002,4,methods,12,Fan 2010,empirical finding,Unsubstantiated,True,False,Fan-2010-r12,6,207.4,143.37,63.6,266,937,stop,5154,True
+muse-glimmer:30b,low,0.0,0,1,,32768,Ainslie-2012,met002.4,met002,4,methods,33,Lucas 2011,empirical finding,Unsubstantiated,True,False,Lucas-2011-r33,6,205.71,150.21,55.08,226,811,stop,5235,True
+muse-glimmer:30b,low,0.0,0,1,,32768,Ainslie-2012,met003.1,met003,3,methods,17,Giller 1990,empirical finding,Partially substantiated,True,False,Giller-1990-r17,6,259.62,128.04,131.14,538,1970,stop,4493,True
+muse-glimmer:30b,low,0.0,0,1,,32768,Ainslie-2012,met003.2,met003,3,methods,51,Zhang 1998,empirical finding,Fully substantiated,True,False,Zhang-1998-r51,6,259.2,135.39,123.4,513,2179,stop,4764,True
+muse-glimmer:30b,low,0.0,0,1,,32768,Ainslie-2012,met005.1,met005,2,methods,12,Fan 2010,methods,Fully substantiated,True,False,Fan-2010-r12,6,275.79,162.36,113.04,480,1694,stop,5720,True
+muse-glimmer:30b,low,0.0,0,1,,32768,Ainslie-2012,met006.1,met006,2,methods,12,Fan 2010,methods,Fully substantiated,True,False,Fan-2010-r12,6,257.31,170.2,86.56,354,885,stop,5911,True
+muse-glimmer:30b,low,0.0,0,1,,32768,Ainslie-2012,met007.1,met007,1,methods,14,Fan 2011,methods,Unsubstantiated,True,False,Fan-2011-r14,6,259.19,134.22,124.57,554,1867,stop,4845,True
+muse-glimmer:30b,low,0.0,0,1,,32768,Ainslie-2012,met008.1,met008,1,methods,48,Xie 2005,methods,Fully substantiated,True,False,Xie-2005-r48,6,230.77,135.89,94.4,422,1168,stop,4902,True
+muse-glimmer:30b,low,0.0,0,1,,32768,Ainslie-2012,met010.1,met010,1,methods,2,Ainslie 2008,statistic,Fully substantiated,True,False,Ainslie-2008-r2,6,152.43,104.06,47.87,208,447,stop,3786,True
+muse-glimmer:30b,low,0.0,0,1,,32768,Ainslie-2012,dis012.1,dis012,1,discussion,33,Lucas 2011,empirical finding,Fully substantiated,True,False,Lucas-2011-r33,6,238.58,145.77,92.39,400,1215,stop,5248,True
+muse-glimmer:30b,low,0.0,0,1,,32768,Ainslie-2012,dis013.1,dis013,1,discussion,46,Wilson 2011,empirical finding,Fully substantiated,True,False,Wilson-2011-r46,6,226.36,144.63,81.33,352,737,stop,5245,True
+muse-glimmer:30b,low,0.0,0,1,,32768,Ainslie-2012,dis015.1,dis015,2,discussion,10,Cassaglia 2009,mechanism,Partially substantiated,True,False,Cassaglia-2009-r10,6,250.49,120.5,129.52,562,2259,stop,4404,True
+muse-glimmer:30b,low,0.0,0,1,,32768,Ainslie-2012,dis015.2,dis015,2,discussion,44,Tzeng 2011,mechanism,Fully substantiated,True,False,Tzeng-2011-r44,6,204.73,116.14,88.11,384,1219,stop,4240,True
+muse-glimmer:30b,low,0.0,0,1,,32768,Ainslie-2012,dis016.1,dis016,3,discussion,6,Ainslie,empirical finding,Unsubstantiated,True,False,Ainslie-2010-r6,5,222.28,98.16,123.77,538,2332,stop,3616,True
+muse-glimmer:30b,low,0.0,0,1,,32768,Ainslie-2012,dis016.2,dis016,3,discussion,10,Cassaglia 2009,empirical finding,Fully substantiated,True,False,Cassaglia-2009-r10,6,225.61,135.72,89.41,388,1350,stop,4935,True
+muse-glimmer:30b,low,0.0,0,1,,32768,Ainslie-2012,dis016.3,dis016,3,discussion,44,Tzeng 2011,empirical finding,Unsubstantiated,True,False,Tzeng-2011-r44,6,167.81,125.82,41.54,181,450,stop,4588,True
+muse-glimmer:30b,low,0.0,0,1,,32768,Ainslie-2012,dis017.1,dis017,1,discussion,39,Rudas 1999,empirical finding,Unsubstantiated,True,False,Rudas-1999-r39,6,230.37,146.85,83.04,359,1367,stop,5291,True
+muse-glimmer:30b,low,0.0,0,1,,32768,Ainslie-2012,dis018.1,dis018,1,discussion,10,Cassaglia 2009,empirical finding,Partially substantiated,True,False,Cassaglia-2009-r10,6,240.62,131.35,108.88,472,1517,stop,4767,True
+muse-glimmer:30b,low,0.0,0,1,,32768,Ainslie-2012,dis021.1,dis021,1,discussion,16,Fitch 1975,mechanism,Partially substantiated,True,False,Fitch-1975-r16,6,239.49,115.05,123.99,539,2002,stop,4207,True
+muse-glimmer:30b,low,0.0,0,1,,32768,Ainslie-2012,dis023.1,dis023,1,discussion,33,Lucas 2011,empirical finding,Fully substantiated,True,False,Lucas-2011-r33,6,202.57,126.11,76.07,331,1103,stop,4617,True
+muse-glimmer:30b,low,0.0,0,1,,32768,Ainslie-2012,dis024.1,dis024,1,discussion,19,Hansen 2003,empirical finding,Fully substantiated,True,False,Hansen-2003-r19,6,207.98,151.03,56.58,245,642,stop,5486,True
+muse-glimmer:30b,low,0.0,0,1,,32768,Ainslie-2012,dis025.1,dis025,2,discussion,21,Hartwich 2010,empirical finding,Fully substantiated,True,False,Hartwich-2010-r21,6,246.41,120.93,125.09,541,1399,stop,4409,True
+muse-glimmer:30b,low,0.0,0,1,,32768,Ainslie-2012,dis025.2,dis025,2,discussion,35,Ogoh 2008,empirical finding,Fully substantiated,True,False,Ogoh-2008-r35,6,215.92,133.97,81.48,354,1282,stop,4880,True
+muse-glimmer:30b,low,0.0,0,1,,32768,Ainslie-2012,dis026.2,dis026,3,discussion,17,Giller 1990,empirical finding,Partially substantiated,True,False,Giller-1990-r17,6,210.7,109.28,100.94,436,1636,stop,4005,True
+muse-glimmer:30b,low,0.0,0,1,,32768,Ainslie-2012,dis026.3,dis026,3,discussion,51,Zhang 1998,empirical finding,Partially substantiated,True,False,Zhang-1998-r51,6,184.88,131.46,52.89,233,559,stop,4767,True
+muse-glimmer:30b,low,0.0,0,1,,32768,Ainslie-2012,dis027.1,dis027,5,discussion,5,Ainslie 2008,empirical finding,Unsubstantiated,True,False,Ainslie-2008-r5,6,283.15,174.15,108.67,475,1832,stop,6281,True
+muse-glimmer:30b,low,0.0,0,1,,32768,Ainslie-2012,dis027.2,dis027,5,discussion,8,Bailey 2009,empirical finding,Unsubstantiated,True,False,Bailey-2009-r8,6,261.27,154.02,106.74,454,1739,stop,5572,True
+muse-glimmer:30b,low,0.0,0,1,,32768,Ainslie-2012,dis027.3,dis027,5,discussion,25,Iwasaki 2011,empirical finding,Partially substantiated,True,False,Iwasaki-2011-r25,6,268.48,137.09,131.02,564,1999,stop,4970,True
+muse-glimmer:30b,low,0.0,0,1,,32768,Ainslie-2012,dis027.5,dis027,5,discussion,42,Subudhi 2010,empirical finding,Unsubstantiated,True,False,Subudhi-2010-r42,6,273.4,163.89,109.1,459,1890,stop,5911,True
+muse-glimmer:30b,low,0.0,0,1,,32768,Ainslie-2012,dis028.1,dis028,1,discussion,25,Iwasaki 2011,empirical finding,Fully substantiated,True,False,Iwasaki-2011-r25,6,219.96,119.1,100.45,426,1687,stop,4331,True
+muse-glimmer:30b,low,0.0,0,1,,32768,Ainslie-2012,dis029.1,dis029,2,discussion,8,Bailey 2009,empirical finding,Unsubstantiated,True,False,Bailey-2009-r8,6,249.65,134.85,114.38,504,1919,stop,4907,True
+muse-glimmer:30b,low,0.0,0,1,,32768,Ainslie-2012,dis029.2,dis029,2,discussion,42,Subudhi 2010,empirical finding,Fully substantiated,True,False,Subudhi-2010-r42,6,214.7,169.0,45.33,189,418,stop,6078,True
+muse-glimmer:30b,low,0.0,0,1,,32768,Ainslie-2012,dis031.1,dis031,1,discussion,18,Hamner 0,mechanism,Partially substantiated,True,False,Hamner-2010-r18,6,227.22,121.56,105.28,460,1789,stop,4439,True
+muse-glimmer:30b,low,0.0,0,1,,32768,Ainslie-2012,dis032.1,dis032,1,discussion,50,Zhang 2009,mechanism,Partially substantiated,True,False,Zhang-2009-r50,6,270.31,140.35,129.59,596,2356,stop,5178,True
+muse-glimmer:30b,low,0.0,0,1,,32768,Ainslie-2012,dis033.1,dis033,1,discussion,50,Zhang 2009,mechanism,Unsubstantiated,True,False,Zhang-2009-r50,6,212.78,104.7,107.73,494,1551,stop,3943,True
+muse-glimmer:30b,low,0.0,0,1,,32768,Ainslie-2012,dis034.1,dis034,1,discussion,43,Tzeng 2011,empirical finding,Unsubstantiated,True,False,Tzeng-2011-r43,6,188.95,134.22,54.38,250,768,stop,4970,True
+muse-glimmer:30b,low,0.0,0,1,,32768,Ainslie-2012,dis036.1,dis036,3,discussion,1,Ainslie 2005,empirical finding,Unsubstantiated,True,False,Ainslie-2005-r1,6,263.08,126.84,135.84,626,2692,stop,4675,True
+muse-glimmer:30b,low,0.0,0,1,,32768,Ainslie-2012,dis036.2,dis036,3,discussion,29,LeMarbre 2003,empirical finding,Partially substantiated,True,False,LeMarbre-2003-r29,6,299.33,128.72,170.17,738,2460,stop,4734,True
+muse-glimmer:30b,low,0.0,0,1,,32768,Ainslie-2012,dis036.3,dis036,3,discussion,49,Zhang 2011,empirical finding,Fully substantiated,True,False,Zhang-2011-r49,6,247.59,141.38,105.85,451,1544,stop,5088,True
+muse-glimmer:30b,low,0.0,0,1,,32768,Ainslie-2012,dis039.1,dis039,2,discussion,33,Lucas 2011,empirical finding,Unsubstantiated,True,False,Lucas-2011-r33,6,273.72,133.79,139.52,613,1971,stop,4868,True
+muse-glimmer:30b,low,0.0,0,1,,32768,Ainslie-2012,dis039.2,dis039,2,discussion,42,Subudhi 2010,empirical finding,Unsubstantiated,True,False,Subudhi-2010-r42,6,209.99,130.79,78.78,344,1021,stop,4764,True
+muse-glimmer:30b,low,0.0,0,1,,32768,Ainslie-2012,dis040.1,dis040,3,discussion,27,Koehler 1982,empirical finding,Partially substantiated,True,False,Koehler-1982-r27,6,301.65,135.63,165.61,737,2425,stop,4898,True
+muse-glimmer:30b,low,0.0,0,1,,32768,Ainslie-2012,dis040.2,dis040,3,discussion,28,Kontos 1977,mechanism,Unsubstantiated,True,False,Kontos-1977-r28,6,169.55,80.13,89.05,418,1310,stop,3027,True
+muse-glimmer:30b,low,0.0,0,1,,32768,Ainslie-2012,dis040.3,dis040,3,discussion,30,Levasseur 1979,mechanism,Unsubstantiated,True,False,Levasseur-1979-r30,6,201.53,92.74,108.42,509,1682,stop,3473,True
+muse-glimmer:30b,low,0.0,0,1,,32768,Ainslie-2012,dis041.1,dis041,1,discussion,40,Severinghaus 1966,empirical finding,Partially substantiated,True,False,Severinghaus-1966-r40,6,329.05,144.05,184.57,852,2427,stop,5336,True
+muse-glimmer:30b,low,0.0,0,1,,32768,Ainslie-2012,dis042.1,dis042,1,discussion,20,Harper 1965,mechanism,Partially substantiated,True,False,Harper-1965-r20,6,235.8,120.01,115.31,541,1978,stop,4475,True
+muse-glimmer:30b,low,0.0,0,1,,32768,Ainslie-2012,dis045.1,dis045,1,discussion,32,Liu 2007,empirical finding,Fully substantiated,True,False,Liu-2007-r32,6,191.13,134.29,56.44,259,699,stop,4917,True

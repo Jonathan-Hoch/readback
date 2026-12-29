@@ -1,0 +1,38 @@
+{
+  "run_id": "gando.meta",
+  "timestamp_utc": "2026-12-17T02:25:01+00:00",
+  "git_commit": "179bd0a",
+  "ollama_version": "",
+  "llm_library": "openai-sdk 3.71.0",
+  "api_provider": "openai",
+  "api_model_resolved": "gpt-6-luna",
+  "model": "gpt-6-luna",
+  "embed_model": "nomic-embed-text",
+  "think": false,
+  "replicate": 1,
+  "scheme": "lancet3",
+  "prompt_version": "lancet3-fewshot-v0.2",
+  "temperature": null,
+  "seed": null,
+  "num_ctx": null,
+  "num_predict": 16384,
+  "request_timeout_s": 5400,
+  "ctx_observed_max_prompt_tokens": 6866,
+  "reranker": "BAAI/bge-reranker-base",
+  "claims": 4,
+  "citations": 7,
+  "checked": 7,
+  "not_in_corpus": 0,
+  "verdict_counts": {
+    "Fully substantiated": 6,
+    "Unsubstantiated": 1
+  },
+  "wall_seconds": 17.7,
+  "resumed_pairs": 0,
+  "mean_latency_s": 1.19,
+  "total_gen_tokens": 650,
+  "retrieval": {
+    "verify_n_results": 20,
+    "verify_mmr_k": 6
+  }
+}

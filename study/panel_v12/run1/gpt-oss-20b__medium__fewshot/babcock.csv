@@ -1,0 +1,9 @@
+model,think,temperature,seed,replicate,ollama_version,num_ctx,manuscript,pair_id,claim_id,co_cited_n,section,citation,resolved_citation,claim_type,verdict,in_corpus,out_of_scope,matched_source,n_chunks,latency_s,prefill_s,decode_s,gen_tokens,think_chars,done_reason,prompt_tokens,parsed
+gpt-oss:20b,medium,0.0,0,1,,32768,Babcock-2024,int008.1,int008,1,introduction,8,Dawson 2018,empirical finding,Fully substantiated,True,False,Dawson-2018-r8,6,78.84,38.32,39.92,623,2817,stop,4995,True
+gpt-oss:20b,medium,0.0,0,1,,32768,Babcock-2024,int009.1,int009,3,introduction,8,Dawson 2018,empirical finding,Fully substantiated,True,False,Dawson-2018-r8,6,64.61,38.51,25.68,402,1385,stop,5024,True
+gpt-oss:20b,medium,0.0,0,1,,32768,Babcock-2024,int009.2,int009,3,introduction,9,Wegmann 2018,empirical finding,Fully substantiated,True,False,Wegmann-2018-r9,6,66.16,41.95,23.77,370,1087,stop,5433,True
+gpt-oss:20b,medium,0.0,0,1,,32768,Babcock-2024,int009.3,int009,3,introduction,10,Luttrell 2015,empirical finding,Fully substantiated,True,False,Luttrell-2015-r10,6,71.57,46.45,24.67,381,1359,stop,5906,True
+gpt-oss:20b,medium,0.0,0,1,,32768,Babcock-2024,met017.1,met017,1,methods,23,Grosicki 2023,methods,Fully substantiated,True,False,Grosicki-2023-r23,6,74.62,52.75,21.47,324,829,stop,6670,True
+gpt-oss:20b,medium,0.0,0,1,,32768,Babcock-2024,met019.1,met019,3,methods,25,Sharman 2006,methods,Fully substantiated,True,False,Sharman-2006-r25,6,81.24,42.59,38.22,591,2456,stop,5527,True
+gpt-oss:20b,medium,0.0,0,1,,32768,Babcock-2024,met019.2,met019,3,methods,26,Pauca 2001,methods,Fully substantiated,True,False,Pauca-2001-r26,6,100.53,46.38,53.69,788,3337,stop,5949,True
+gpt-oss:20b,medium,0.0,0,1,,32768,Babcock-2024,met019.3,met019,3,methods,27,Holland 2008,methods,Fully substantiated,True,False,Holland-2008-r27,6,162.71,33.8,128.53,1932,9002,stop,4462,True

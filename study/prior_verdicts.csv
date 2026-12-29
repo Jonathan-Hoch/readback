@@ -1,0 +1,13 @@
+rater_key,item,verdict
+rater1,16,Partially substantiated
+rater1,16,Unsubstantiated
+rater2,3,Partially substantiated
+rater2,5,Fully substantiated
+rater2,6,Fully substantiated
+rater2,8,Fully substantiated
+rater2,23,Fully substantiated
+rater2,31,Fully substantiated
+rater2,36,Unsubstantiated
+rater2,39,Unsubstantiated
+rater2,54,Fully substantiated
+rater2,72,Partially substantiated

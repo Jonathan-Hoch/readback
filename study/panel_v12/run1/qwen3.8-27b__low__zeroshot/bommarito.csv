@@ -1,0 +1,10 @@
+model,think,temperature,seed,replicate,ollama_version,num_ctx,manuscript,pair_id,claim_id,co_cited_n,section,citation,resolved_citation,claim_type,verdict,in_corpus,out_of_scope,matched_source,n_chunks,latency_s,prefill_s,decode_s,gen_tokens,think_chars,done_reason,prompt_tokens,parsed
+qwen3.8:27b,low,0.0,0,1,,32768,Bommarito-2024,int014.1,int014,1,introduction,27,Fullick 2009,empirical finding,Partially substantiated,True,False,Fullick-2009-r27,6,296.36,131.71,163.48,1455,4883,stop,4177,True
+qwen3.8:27b,low,0.0,0,1,,32768,Bommarito-2024,met020.1,met020,1,methods,31,Buysse 1989,methods,Fully substantiated,True,False,Buysse-1989-r31,6,250.18,151.34,98.14,810,2878,stop,4773,True
+qwen3.8:27b,low,0.0,0,1,,32768,Bommarito-2024,dis045.1,dis045,1,discussion,53,Smolensky 2017,empirical finding,Partially substantiated,True,False,Smolensky-2017-r53,6,313.66,177.57,134.25,1079,4354,stop,5568,True
+qwen3.8:27b,low,0.0,0,1,,32768,Bommarito-2024,dis049.1,dis049,6,discussion,17,Ben-Dov 2007,empirical finding,Fully substantiated,True,False,Ben-Dov-2007-r17,6,209.65,150.73,58.28,526,2107,stop,4771,True
+qwen3.8:27b,low,0.0,0,1,,32768,Bommarito-2024,dis049.2,dis049,6,discussion,18,Dolan 2005,empirical finding,Fully substantiated,True,False,Dolan-2005-r18,6,305.8,179.3,125.92,1001,3781,stop,5590,True
+qwen3.8:27b,low,0.0,0,1,,32768,Bommarito-2024,dis049.3,dis049,6,discussion,19,Fagard 2005,empirical finding,Partially substantiated,True,False,Fagard-2005-r19,6,275.83,152.2,122.9,1053,4476,stop,4801,True
+qwen3.8:27b,low,0.0,0,1,,32768,Bommarito-2024,dis049.4,dis049,6,discussion,20,Sega 2005,empirical finding,Unsubstantiated,True,False,Sega-2005-r20,6,198.64,144.49,53.1,500,1617,stop,4529,True
+qwen3.8:27b,low,0.0,0,1,,32768,Bommarito-2024,dis049.5,dis049,6,discussion,21,Staessen 1999,empirical finding,Fully substantiated,True,False,Staessen-1999-r21,6,358.91,233.68,124.33,1006,3551,stop,7177,True
+qwen3.8:27b,low,0.0,0,1,,32768,Bommarito-2024,dis049.6,dis049,6,discussion,22,Yang 2019,empirical finding,Fully substantiated,True,False,Yang-2019-r22,6,348.92,217.54,130.21,1069,4484,stop,6653,True

@@ -1,0 +1,10 @@
+model,think,temperature,seed,replicate,ollama_version,num_ctx,manuscript,pair_id,claim_id,co_cited_n,section,citation,resolved_citation,claim_type,verdict,in_corpus,out_of_scope,matched_source,n_chunks,latency_s,prefill_s,decode_s,gen_tokens,think_chars,done_reason,refusal_category,answered_by,served_by_fallback,prompt_tokens,parsed
+gpt-oss:120b,low,0.0,0,3,,32768,Bommarito-2024,int014.1,int014,1,introduction,27,Fullick 2009,statistic,Partially substantiated,True,False,Fullick-2009-r27,6,76.9,46.51,29.7,355,701,stop,,,,3913,True
+gpt-oss:120b,low,0.0,0,3,,32768,Bommarito-2024,met020.1,met020,1,methods,31,Buysse 1989,methods,Fully substantiated,True,False,Buysse-1989-r31,6,73.8,54.63,18.24,208,557,stop,,,,4512,True
+gpt-oss:120b,low,0.0,0,3,,32768,Bommarito-2024,dis045.1,dis045,1,discussion,53,Smolensky 2017,empirical finding,Partially substantiated,True,False,Smolensky-2017-r53,6,92.01,64.42,27.03,298,875,stop,,,,5213,True
+gpt-oss:120b,low,0.0,0,3,,32768,Bommarito-2024,dis049.1,dis049,6,discussion,17,Ben-Dov 2007,empirical finding,Fully substantiated,True,False,Ben-Dov-2007-r17,6,70.04,55.39,14.18,165,278,stop,,,,4509,True
+gpt-oss:120b,low,0.0,0,3,,32768,Bommarito-2024,dis049.2,dis049,6,discussion,18,Dolan 2005,empirical finding,Fully substantiated,True,False,Dolan-2005-r18,6,83.27,62.28,20.58,234,173,stop,,,,5087,True
+gpt-oss:120b,low,0.0,0,3,,32768,Bommarito-2024,dis049.3,dis049,6,discussion,19,Fagard 2005,empirical finding,Fully substantiated,True,False,Fagard-2005-r19,6,67.85,54.35,12.94,147,237,stop,,,,4469,True
+gpt-oss:120b,low,0.0,0,3,,32768,Bommarito-2024,dis049.4,dis049,6,discussion,20,Sega 2005,empirical finding,Unsubstantiated,True,False,Sega-2005-r20,6,73.65,52.72,20.47,233,266,stop,,,,4352,True
+gpt-oss:120b,low,0.0,0,3,,32768,Bommarito-2024,dis049.5,dis049,6,discussion,21,Staessen 1999,empirical finding,Fully substantiated,True,False,Staessen-1999-r21,6,96.71,82.63,13.53,145,262,stop,,,,6518,True
+gpt-oss:120b,low,0.0,0,3,,32768,Bommarito-2024,dis049.6,dis049,6,discussion,22,Yang 2019,empirical finding,Unsubstantiated,True,False,Yang-2019-r22,6,97.2,75.73,21.03,229,470,stop,,,,6101,True

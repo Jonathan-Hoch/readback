@@ -1,0 +1,35 @@
+{
+ "ok": true,
+ "reachable": true,
+ "host": "127.0.0.1:11436",
+ "api": "ollama",
+ "model": "gpt-oss:120b",
+ "target_tokens": 8000,
+ "needle": "74915",
+ "results": [
+  {
+   "position": 0.1,
+   "prompt_tokens": 7761,
+   "answer": "74915",
+   "finish_reason": "stop",
+   "found": true,
+   "budget_exhausted": false
+  },
+  {
+   "position": 0.5,
+   "prompt_tokens": 7761,
+   "answer": "74915",
+   "finish_reason": "stop",
+   "found": true,
+   "budget_exhausted": false
+  },
+  {
+   "position": 0.9,
+   "prompt_tokens": 7761,
+   "answer": "74915",
+   "finish_reason": "stop",
+   "found": true,
+   "budget_exhausted": false
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+model,think,temperature,seed,replicate,ollama_version,num_ctx,manuscript,pair_id,claim_id,co_cited_n,section,citation,resolved_citation,claim_type,verdict,in_corpus,out_of_scope,matched_source,n_chunks,latency_s,prefill_s,decode_s,gen_tokens,think_chars,think_tokens,thinking_level,done_reason,refusal_category,answered_by,served_by_fallback,prompt_tokens,parsed
+gpt-6-luna,False,,,1,,,Ainslie-2012,met001.1,met001,1,methods,33,Lucas 2011,empirical finding,Fully substantiated,True,False,Lucas-2011-r33,6,2.5,,1.52,114,0,0,none,end_turn,,gpt-6-luna,,5743,True
+gpt-6-luna,False,,,1,,,Ainslie-2012,met002.1,met002,4,methods,12,Fan 2010,empirical finding,Unsubstantiated,True,False,Fan-2010-r12,6,1.1,,1.1,70,0,0,none,end_turn,,gpt-6-luna,,5167,True
+gpt-6-luna,False,,,1,,,Ainslie-2012,met002.4,met002,4,methods,33,Lucas 2011,empirical finding,Unsubstantiated,True,False,Lucas-2011-r33,6,1.28,,1.27,89,0,0,none,end_turn,,gpt-6-luna,,5255,True
+gpt-6-luna,False,,,1,,,Ainslie-2012,met003.1,met003,3,methods,17,Giller 1990,mechanism,Partially substantiated,True,False,Giller-1990-r17,6,1.37,,1.37,116,0,0,none,end_turn,,gpt-6-luna,,4427,True
+gpt-6-luna,False,,,1,,,Ainslie-2012,met003.2,met003,3,methods,51,Zhang 1998,empirical finding,Fully substantiated,True,False,Zhang-1998-r51,6,1.19,,1.19,121,0,0,none,end_turn,,gpt-6-luna,,4806,True
+gpt-6-luna,False,,,1,,,Ainslie-2012,met005.1,met005,2,methods,12,Fan 2010,methods,Fully substantiated,True,False,Fan-2010-r12,6,2.8,,1.97,172,0,0,none,end_turn,,gpt-6-luna,,5758,True
+gpt-6-luna,False,,,1,,,Ainslie-2012,met006.1,met006,2,methods,12,Fan 2010,methods,Fully substantiated,True,False,Fan-2010-r12,6,1.15,,1.14,121,0,0,none,end_turn,,gpt-6-luna,,5978,True
+gpt-6-luna,False,,,1,,,Ainslie-2012,met007.1,met007,1,methods,14,Fan 2011,methods,Unsubstantiated,True,False,Fan-2011-r14,6,1.19,,1.18,114,0,0,none,end_turn,,gpt-6-luna,,4866,True
+gpt-6-luna,False,,,1,,,Ainslie-2012,met008.1,met008,1,methods,48,Xie 2005,methods,Fully substantiated,True,False,Xie-2005-r48,6,1.26,,1.25,92,0,0,none,end_turn,,gpt-6-luna,,4945,True
+gpt-6-luna,False,,,1,,,Ainslie-2012,met010.1,met010,1,methods,2,Ainslie 2008,statistic,Fully substantiated,True,False,Ainslie-2008-r2,6,1.12,,1.11,81,0,0,none,end_turn,,gpt-6-luna,,3801,True
+gpt-6-luna,False,,,1,,,Ainslie-2012,dis012.1,dis012,1,discussion,33,Lucas 2011,empirical finding,Fully substantiated,True,False,Lucas-2011-r33,6,1.09,,1.09,124,0,0,none,end_turn,,gpt-6-luna,,5272,True
+gpt-6-luna,False,,,1,,,Ainslie-2012,dis013.1,dis013,1,discussion,46,Wilson 2011,empirical finding,Fully substantiated,True,False,Wilson-2011-r46,6,1.18,,1.18,108,0,0,none,end_turn,,gpt-6-luna,,5235,True
+gpt-6-luna,False,,,1,,,Ainslie-2012,dis015.1,dis015,2,discussion,10,Cassaglia 2009,mechanism,Fully substantiated,True,False,Cassaglia-2009-r10,6,1.24,,1.23,89,0,0,none,end_turn,,gpt-6-luna,,4397,True
+gpt-6-luna,False,,,1,,,Ainslie-2012,dis015.2,dis015,2,discussion,44,Tzeng 2011,mechanism,Partially substantiated,True,False,Tzeng-2011-r44,6,1.22,,1.22,134,0,0,none,end_turn,,gpt-6-luna,,4253,True
+gpt-6-luna,False,,,1,,,Ainslie-2012,dis016.1,dis016,3,discussion,6,Ainslie,empirical finding,Fully substantiated,True,False,Ainslie-2010-r6,5,1.29,,1.29,122,0,0,none,end_turn,,gpt-6-luna,,3601,True
+gpt-6-luna,False,,,1,,,Ainslie-2012,dis016.2,dis016,3,discussion,10,Cassaglia 2009,empirical finding,Fully substantiated,True,False,Cassaglia-2009-r10,6,1.09,,1.09,118,0,0,none,end_turn,,gpt-6-luna,,4939,True
+gpt-6-luna,False,,,1,,,Ainslie-2012,dis016.3,dis016,3,discussion,44,Tzeng 2011,empirical finding,Unsubstantiated,True,False,Tzeng-2011-r44,6,1.21,,1.21,108,0,0,none,end_turn,,gpt-6-luna,,4593,True
+gpt-6-luna,False,,,1,,,Ainslie-2012,dis017.1,dis017,1,discussion,39,Rudas 1999,empirical finding,Fully substantiated,True,False,Rudas-1999-r39,6,1.13,,1.13,92,0,0,none,end_turn,,gpt-6-luna,,5406,True
+gpt-6-luna,False,,,1,,,Ainslie-2012,dis018.1,dis018,1,discussion,10,Cassaglia 2009,empirical finding,Partially substantiated,True,False,Cassaglia-2009-r10,6,1.22,,1.21,100,0,0,none,end_turn,,gpt-6-luna,,4766,True
+gpt-6-luna,False,,,1,,,Ainslie-2012,dis021.1,dis021,1,discussion,16,Fitch 1975,mechanism,Unsubstantiated,True,False,Fitch-1975-r16,6,1.3,,1.29,119,0,0,none,end_turn,,gpt-6-luna,,4193,True
+gpt-6-luna,False,,,1,,,Ainslie-2012,dis023.1,dis023,1,discussion,33,Lucas 2011,statistic,Fully substantiated,True,False,Lucas-2011-r33,6,1.21,,1.21,91,0,0,none,end_turn,,gpt-6-luna,,4624,True
+gpt-6-luna,False,,,1,,,Ainslie-2012,dis024.1,dis024,1,discussion,19,Hansen 2003,empirical finding,Fully substantiated,True,False,Hansen-2003-r19,6,1.29,,1.29,98,0,0,none,end_turn,,gpt-6-luna,,5443,True
+gpt-6-luna,False,,,1,,,Ainslie-2012,dis025.1,dis025,2,discussion,21,Hartwich 2010,empirical finding,Fully substantiated,True,False,Hartwich-2010-r21,6,1.27,,1.27,122,0,0,none,end_turn,,gpt-6-luna,,4438,True
+gpt-6-luna,False,,,1,,,Ainslie-2012,dis025.2,dis025,2,discussion,35,Ogoh 2008,empirical finding,Fully substantiated,True,False,Ogoh-2008-r35,6,1.01,,1.01,96,0,0,none,end_turn,,gpt-6-luna,,4858,True
+gpt-6-luna,False,,,1,,,Ainslie-2012,dis026.2,dis026,3,discussion,17,Giller 1990,empirical finding,Unsubstantiated,True,False,Giller-1990-r17,6,1.43,,1.43,109,0,0,none,end_turn,,gpt-6-luna,,3926,True
+gpt-6-luna,False,,,1,,,Ainslie-2012,dis026.3,dis026,3,discussion,51,Zhang 1998,empirical finding,Fully substantiated,True,False,Zhang-1998-r51,6,1.23,,1.22,108,0,0,none,end_turn,,gpt-6-luna,,4809,True
+gpt-6-luna,False,,,1,,,Ainslie-2012,dis027.1,dis027,5,discussion,5,Ainslie 2008,empirical finding,Unsubstantiated,True,False,Ainslie-2008-r5,6,1.04,,1.03,97,0,0,none,end_turn,,gpt-6-luna,,6298,True
+gpt-6-luna,False,,,1,,,Ainslie-2012,dis027.2,dis027,5,discussion,8,Bailey 2009,empirical finding,Unsubstantiated,True,False,Bailey-2009-r8,6,1.37,,1.36,130,0,0,none,end_turn,,gpt-6-luna,,5604,True
+gpt-6-luna,False,,,1,,,Ainslie-2012,dis027.3,dis027,5,discussion,25,Iwasaki 2011,empirical finding,Partially substantiated,True,False,Iwasaki-2011-r25,6,1.5,,1.5,120,0,0,none,end_turn,,gpt-6-luna,,4912,True
+gpt-6-luna,False,,,1,,,Ainslie-2012,dis027.5,dis027,5,discussion,42,Subudhi 2010,empirical finding,Fully substantiated,True,False,Subudhi-2010-r42,6,1.12,,1.12,99,0,0,none,end_turn,,gpt-6-luna,,5865,True
+gpt-6-luna,False,,,1,,,Ainslie-2012,dis028.1,dis028,1,discussion,25,Iwasaki 2011,empirical finding,Fully substantiated,True,False,Iwasaki-2011-r25,6,1.21,,1.21,104,0,0,none,end_turn,,gpt-6-luna,,4266,True
+gpt-6-luna,False,,,1,,,Ainslie-2012,dis029.1,dis029,2,discussion,8,Bailey 2009,empirical finding,Unsubstantiated,True,False,Bailey-2009-r8,6,1.29,,1.28,110,0,0,none,end_turn,,gpt-6-luna,,4911,True
+gpt-6-luna,False,,,1,,,Ainslie-2012,dis029.2,dis029,2,discussion,42,Subudhi 2010,empirical finding,Fully substantiated,True,False,Subudhi-2010-r42,6,0.94,,0.94,101,0,0,none,end_turn,,gpt-6-luna,,6041,True
+gpt-6-luna,False,,,1,,,Ainslie-2012,dis031.1,dis031,1,discussion,18,Hamner 0,mechanism,Partially substantiated,True,False,Hamner-2010-r18,6,1.36,,1.36,124,0,0,none,end_turn,,gpt-6-luna,,4433,True
+gpt-6-luna,False,,,1,,,Ainslie-2012,dis032.1,dis032,1,discussion,50,Zhang 2009,mechanism,Partially substantiated,True,False,Zhang-2009-r50,6,1.35,,1.35,124,0,0,none,end_turn,,gpt-6-luna,,5220,True
+gpt-6-luna,False,,,1,,,Ainslie-2012,dis033.1,dis033,1,discussion,50,Zhang 2009,mechanism,Partially substantiated,True,False,Zhang-2009-r50,6,1.71,,1.7,132,0,0,none,end_turn,,gpt-6-luna,,3964,True
+gpt-6-luna,False,,,1,,,Ainslie-2012,dis034.1,dis034,1,discussion,43,Tzeng 2011,mechanism,Unsubstantiated,True,False,Tzeng-2011-r43,6,1.09,,1.09,93,0,0,none,end_turn,,gpt-6-luna,,5037,True
+gpt-6-luna,False,,,1,,,Ainslie-2012,dis036.1,dis036,3,discussion,1,Ainslie 2005,empirical finding,Fully substantiated,True,False,Ainslie-2005-r1,6,1.33,,1.33,114,0,0,none,end_turn,,gpt-6-luna,,4740,True
+gpt-6-luna,False,,,1,,,Ainslie-2012,dis036.2,dis036,3,discussion,29,LeMarbre 2003,empirical finding,Partially substantiated,True,False,LeMarbre-2003-r29,6,1.37,,1.37,109,0,0,none,end_turn,,gpt-6-luna,,4714,True
+gpt-6-luna,False,,,1,,,Ainslie-2012,dis036.3,dis036,3,discussion,49,Zhang 2011,empirical finding,Fully substantiated,True,False,Zhang-2011-r49,6,1.21,,1.21,118,0,0,none,end_turn,,gpt-6-luna,,5106,True
+gpt-6-luna,False,,,1,,,Ainslie-2012,dis039.1,dis039,2,discussion,33,Lucas 2011,empirical finding,Partially substantiated,True,False,Lucas-2011-r33,6,1.5,,1.5,149,0,0,none,end_turn,,gpt-6-luna,,4877,True
+gpt-6-luna,False,,,1,,,Ainslie-2012,dis039.2,dis039,2,discussion,42,Subudhi 2010,empirical finding,Partially substantiated,True,False,Subudhi-2010-r42,6,1.18,,1.18,115,0,0,none,end_turn,,gpt-6-luna,,4730,True
+gpt-6-luna,False,,,1,,,Ainslie-2012,dis040.1,dis040,3,discussion,27,Koehler 1982,mechanism,Partially substantiated,True,False,Koehler-1982-r27,6,1.69,,1.69,154,0,0,none,end_turn,,gpt-6-luna,,4928,True
+gpt-6-luna,False,,,1,,,Ainslie-2012,dis040.2,dis040,3,discussion,28,Kontos 1977,mechanism,Unsubstantiated,True,False,Kontos-1977-r28,6,1.32,,1.31,144,0,0,none,end_turn,,gpt-6-luna,,3012,True
+gpt-6-luna,False,,,1,,,Ainslie-2012,dis040.3,dis040,3,discussion,30,Levasseur 1979,mechanism,Partially substantiated,True,False,Levasseur-1979-r30,6,1.26,,1.25,120,0,0,none,end_turn,,gpt-6-luna,,3448,True
+gpt-6-luna,False,,,1,,,Ainslie-2012,dis041.1,dis041,1,discussion,40,Severinghaus 1966,mechanism,Fully substantiated,True,False,Severinghaus-1966-r40,6,1.67,,1.66,140,0,0,none,end_turn,,gpt-6-luna,,5283,True
+gpt-6-luna,False,,,1,,,Ainslie-2012,dis042.1,dis042,1,discussion,20,Harper 1965,mechanism,Fully substantiated,True,False,Harper-1965-r20,6,1.52,,1.52,150,0,0,none,end_turn,,gpt-6-luna,,4393,True
+gpt-6-luna,False,,,1,,,Ainslie-2012,dis045.1,dis045,1,discussion,32,Liu 2007,mechanism,Fully substantiated,True,False,Liu-2007-r32,6,1.14,,1.14,94,0,0,none,end_turn,,gpt-6-luna,,4902,True

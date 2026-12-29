@@ -1,0 +1,14 @@
+{
+ "provenance": "RECORDED at run time",
+ "cell": "gemini-4-neon__think__zeroshot",
+ "replicate": 1,
+ "api_provider": "gemini",
+ "model_requested": "gemini-4-neon",
+ "model_resolved": "gemini-4-neon",
+ "model_created_at": null,
+ "llm_library": "google-genai-sdk 3.10.0",
+ "sampling": "none sent -- the Gemini API accepts temperature, but the frontier tier runs at vendor defaults. Determinism is measured, not configured.",
+ "snapshot_pin": "model_version as reported by the API (model_resolved above).",
+ "thinking_level": "high",
+ "thinking_note": "Gemini 4 cannot turn thinking off; the nothink cell runs at 'low', the lowest level accepted."
+}

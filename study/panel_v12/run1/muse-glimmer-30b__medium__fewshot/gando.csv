@@ -1,0 +1,8 @@
+model,think,temperature,seed,replicate,ollama_version,num_ctx,manuscript,pair_id,claim_id,co_cited_n,section,citation,resolved_citation,claim_type,verdict,in_corpus,out_of_scope,matched_source,n_chunks,latency_s,prefill_s,decode_s,gen_tokens,think_chars,done_reason,prompt_tokens,parsed
+muse-glimmer:30b,medium,0.0,0,1,,32768,Gando-2018,int005.1,int005,1,introduction,5,Mitsumata 2012,empirical finding,Fully substantiated,True,False,Mitsumata-2012-r5,6,261.02,136.35,124.15,533,1954,stop,4975,True
+muse-glimmer:30b,medium,0.0,0,1,,32768,Gando-2018,int006.1,int006,4,introduction,6,Blair 1984,empirical finding,Fully substantiated,True,False,Blair-1984-r6,6,266.83,148.38,118.08,508,1767,stop,5388,True
+muse-glimmer:30b,medium,0.0,0,1,,32768,Gando-2018,int006.2,int006,4,introduction,7,Sawada 1993,empirical finding,Fully substantiated,True,False,Sawada-1993-r7,6,236.07,140.4,95.3,411,1625,stop,5103,True
+muse-glimmer:30b,medium,0.0,0,1,,32768,Gando-2018,int006.4,int006,4,introduction,9,Carnethon 2003,empirical finding,Fully substantiated,True,False,Carnethon-2003-r9,6,328.93,189.48,139.02,594,2069,stop,6832,True
+muse-glimmer:30b,medium,0.0,0,1,,32768,Gando-2018,dis021.1,dis021,2,discussion,4,Wang 2008,statistic,Unsubstantiated,True,False,Wang-2008-r4,1,163.18,59.93,102.79,450,1712,stop,2222,True
+muse-glimmer:30b,medium,0.0,0,1,,32768,Gando-2018,dis021.2,dis021,2,discussion,24,Kupper 2005,statistic,Fully substantiated,True,False,Kupper-2005-r24,6,453.27,144.11,308.79,1323,4822,stop,5238,True
+muse-glimmer:30b,medium,0.0,0,1,,32768,Gando-2018,dis030.1,dis030,1,discussion,35,Meyer 2017,empirical finding,Fully substantiated,True,False,Meyer-2017-r35,6,449.88,120.62,328.87,1413,6174,stop,4426,True

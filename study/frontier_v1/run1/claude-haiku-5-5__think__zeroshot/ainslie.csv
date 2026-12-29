@@ -1,0 +1,49 @@
+model,think,temperature,seed,replicate,ollama_version,num_ctx,manuscript,pair_id,claim_id,co_cited_n,section,citation,resolved_citation,claim_type,verdict,in_corpus,out_of_scope,matched_source,n_chunks,latency_s,prefill_s,decode_s,gen_tokens,think_chars,done_reason,prompt_tokens,parsed
+claude-haiku-5-5,True,,,1,,,Ainslie-2012,met001.1,met001,1,methods,33,Lucas 2011,methods,Fully substantiated,True,False,Lucas-2011-r33,6,5.51,,3.76,624,291,end_turn,8877,True
+claude-haiku-5-5,True,,,1,,,Ainslie-2012,met002.1,met002,4,methods,12,Fan 2010,empirical finding,Partially substantiated,True,False,Fan-2010-r12,6,4.09,,4.09,687,411,end_turn,8131,True
+claude-haiku-5-5,True,,,1,,,Ainslie-2012,met002.4,met002,4,methods,33,Lucas 2011,empirical finding,Unsubstantiated,True,False,Lucas-2011-r33,6,7.09,,7.08,917,729,end_turn,8379,True
+claude-haiku-5-5,True,,,1,,,Ainslie-2012,met003.1,met003,3,methods,17,Giller 1990,empirical finding,Partially substantiated,True,False,Giller-1990-r17,6,3.12,,3.12,364,273,end_turn,7009,True
+claude-haiku-5-5,True,,,1,,,Ainslie-2012,met003.2,met003,3,methods,51,Zhang 1998,empirical finding,Fully substantiated,True,False,Zhang-1998-r51,6,3.16,,3.15,757,265,end_turn,7790,True
+claude-haiku-5-5,True,,,1,,,Ainslie-2012,met005.1,met005,2,methods,12,Fan 2010,methods,Fully substantiated,True,False,Fan-2010-r12,6,2.82,,2.82,502,238,end_turn,9158,True
+claude-haiku-5-5,True,,,1,,,Ainslie-2012,met006.1,met006,2,methods,12,Fan 2010,methods,Fully substantiated,True,False,Fan-2010-r12,6,3.08,,3.08,402,195,end_turn,9479,True
+claude-haiku-5-5,True,,,1,,,Ainslie-2012,met007.1,met007,1,methods,14,Fan 2011,methods,Fully substantiated,True,False,Fan-2011-r14,6,2.95,,2.94,593,178,end_turn,7704,True
+claude-haiku-5-5,True,,,1,,,Ainslie-2012,met008.1,met008,1,methods,48,Xie 2005,methods,Fully substantiated,True,False,Xie-2005-r48,6,2.33,,2.33,423,194,end_turn,7853,True
+claude-haiku-5-5,True,,,1,,,Ainslie-2012,met010.1,met010,1,methods,2,Ainslie 2008,statistic,Fully substantiated,True,False,Ainslie-2008-r2,6,1.4,,1.4,166,0,end_turn,5975,True
+claude-haiku-5-5,True,,,1,,,Ainslie-2012,dis012.1,dis012,1,discussion,33,Lucas 2011,empirical finding,Fully substantiated,True,False,Lucas-2011-r33,6,3.22,,3.22,431,234,end_turn,8366,True
+claude-haiku-5-5,True,,,1,,,Ainslie-2012,dis013.1,dis013,1,discussion,46,Wilson 2011,empirical finding,Fully substantiated,True,False,Wilson-2011-r46,6,2.52,,2.51,467,281,end_turn,7633,True
+claude-haiku-5-5,True,,,1,,,Ainslie-2012,dis015.1,dis015,2,discussion,10,Cassaglia 2009,mechanism,Partially substantiated,True,False,Cassaglia-2009-r10,6,3.89,,3.89,720,310,end_turn,7033,True
+claude-haiku-5-5,True,,,1,,,Ainslie-2012,dis015.2,dis015,2,discussion,44,Tzeng 2011,mechanism,Fully substantiated,True,False,Tzeng-2011-r44,6,3.16,,3.16,582,189,end_turn,6993,True
+claude-haiku-5-5,True,,,1,,,Ainslie-2012,dis016.1,dis016,3,discussion,6,Ainslie,empirical finding,Fully substantiated,True,False,Ainslie-2010-r6,5,4.04,,4.04,790,591,end_turn,5856,True
+claude-haiku-5-5,True,,,1,,,Ainslie-2012,dis016.2,dis016,3,discussion,10,Cassaglia 2009,empirical finding,Fully substantiated,True,False,Cassaglia-2009-r10,6,2.8,,2.79,553,270,end_turn,7919,True
+claude-haiku-5-5,True,,,1,,,Ainslie-2012,dis016.3,dis016,3,discussion,44,Tzeng 2011,empirical finding,Unsubstantiated,True,False,Tzeng-2011-r44,6,4.28,,4.28,478,323,end_turn,7313,True
+claude-haiku-5-5,True,,,1,,,Ainslie-2012,dis017.1,dis017,1,discussion,39,Rudas 1999,empirical finding,Fully substantiated,True,False,Rudas-1999-r39,6,3.09,,3.09,590,249,end_turn,8569,True
+claude-haiku-5-5,True,,,1,,,Ainslie-2012,dis018.1,dis018,1,discussion,10,Cassaglia 2009,empirical finding,Partially substantiated,True,False,Cassaglia-2009-r10,6,2.98,,2.98,496,315,end_turn,7386,True
+claude-haiku-5-5,True,,,1,,,Ainslie-2012,dis021.1,dis021,1,discussion,16,Fitch 1975,empirical finding,Partially substantiated,True,False,Fitch-1975-r16,6,3.16,,3.16,627,390,end_turn,6783,True
+claude-haiku-5-5,True,,,1,,,Ainslie-2012,dis023.1,dis023,1,discussion,33,Lucas 2011,empirical finding,Fully substantiated,True,False,Lucas-2011-r33,6,2.55,,2.55,314,291,end_turn,7328,True
+claude-haiku-5-5,True,,,1,,,Ainslie-2012,dis024.1,dis024,1,discussion,19,Hansen 2003,empirical finding,Fully substantiated,True,False,Hansen-2003-r19,6,2.95,,2.95,407,331,end_turn,8612,True
+claude-haiku-5-5,True,,,1,,,Ainslie-2012,dis025.1,dis025,2,discussion,21,Hartwich 2010,empirical finding,Fully substantiated,True,False,Hartwich-2010-r21,6,3.82,,3.82,656,458,end_turn,7077,True
+claude-haiku-5-5,True,,,1,,,Ainslie-2012,dis025.2,dis025,2,discussion,35,Ogoh 2008,empirical finding,Fully substantiated,True,False,Ogoh-2008-r35,6,2.77,,2.77,403,252,end_turn,7873,True
+claude-haiku-5-5,True,,,1,,,Ainslie-2012,dis026.2,dis026,3,discussion,17,Giller 1990,empirical finding,Partially substantiated,True,False,Giller-1990-r17,6,4.0,,4.0,452,338,end_turn,6197,True
+claude-haiku-5-5,True,,,1,,,Ainslie-2012,dis026.3,dis026,3,discussion,51,Zhang 1998,empirical finding,Fully substantiated,True,False,Zhang-1998-r51,6,3.88,,3.88,704,467,end_turn,7792,True
+claude-haiku-5-5,True,,,1,,,Ainslie-2012,dis027.1,dis027,5,discussion,5,Ainslie 2008,empirical finding,Partially substantiated,True,False,Ainslie-2008-r5,6,3.53,,3.53,709,432,end_turn,8817,True
+claude-haiku-5-5,True,,,1,,,Ainslie-2012,dis027.2,dis027,5,discussion,8,Bailey 2009,empirical finding,Partially substantiated,True,False,Bailey-2009-r8,6,3.71,,3.71,686,446,end_turn,8963,True
+claude-haiku-5-5,True,,,1,,,Ainslie-2012,dis027.3,dis027,5,discussion,25,Iwasaki 2011,empirical finding,Partially substantiated,True,False,Iwasaki-2011-r25,6,4.77,,4.77,750,641,end_turn,8092,True
+claude-haiku-5-5,True,,,1,,,Ainslie-2012,dis027.5,dis027,5,discussion,42,Subudhi 2010,empirical finding,Fully substantiated,True,False,Subudhi-2010-r42,6,3.49,,3.49,742,256,end_turn,8217,True
+claude-haiku-5-5,True,,,1,,,Ainslie-2012,dis028.1,dis028,1,discussion,25,Iwasaki 2011,empirical finding,Fully substantiated,True,False,Iwasaki-2011-r25,6,2.8,,2.8,384,263,end_turn,7070,True
+claude-haiku-5-5,True,,,1,,,Ainslie-2012,dis029.1,dis029,2,discussion,8,Bailey 2009,empirical finding,Unsubstantiated,True,False,Bailey-2009-r8,6,6.28,,6.28,1033,627,end_turn,7909,True
+claude-haiku-5-5,True,,,1,,,Ainslie-2012,dis029.2,dis029,2,discussion,42,Subudhi 2010,empirical finding,Fully substantiated,True,False,Subudhi-2010-r42,6,2.25,,2.25,365,248,end_turn,8477,True
+claude-haiku-5-5,True,,,1,,,Ainslie-2012,dis031.1,dis031,1,discussion,18,Hamner 0,mechanism,Partially substantiated,True,False,Hamner-2010-r18,6,2.67,,2.66,488,267,end_turn,7438,True
+claude-haiku-5-5,True,,,1,,,Ainslie-2012,dis032.1,dis032,1,discussion,50,Zhang 2009,mechanism,Partially substantiated,True,False,Zhang-2009-r50,6,4.36,,4.36,493,548,end_turn,8478,True
+claude-haiku-5-5,True,,,1,,,Ainslie-2012,dis033.1,dis033,1,discussion,50,Zhang 2009,mechanism,Unsubstantiated,True,False,Zhang-2009-r50,6,4.49,,4.49,731,864,end_turn,6534,True
+claude-haiku-5-5,True,,,1,,,Ainslie-2012,dis034.1,dis034,1,discussion,43,Tzeng 2011,empirical finding,Unsubstantiated,True,False,Tzeng-2011-r43,6,3.61,,3.61,610,234,end_turn,8047,True
+claude-haiku-5-5,True,,,1,,,Ainslie-2012,dis036.1,dis036,3,discussion,1,Ainslie 2005,empirical finding,Partially substantiated,True,False,Ainslie-2005-r1,6,4.43,,4.43,920,662,end_turn,7629,True
+claude-haiku-5-5,True,,,1,,,Ainslie-2012,dis036.2,dis036,3,discussion,29,LeMarbre 2003,empirical finding,Fully substantiated,True,False,LeMarbre-2003-r29,6,3.51,,3.51,473,234,end_turn,7622,True
+claude-haiku-5-5,True,,,1,,,Ainslie-2012,dis036.3,dis036,3,discussion,49,Zhang 2011,empirical finding,Fully substantiated,True,False,Zhang-2011-r49,6,3.21,,3.2,485,228,end_turn,7993,True
+claude-haiku-5-5,True,,,1,,,Ainslie-2012,dis039.1,dis039,2,discussion,33,Lucas 2011,empirical finding,Partially substantiated,True,False,Lucas-2011-r33,6,4.72,,4.71,848,336,end_turn,7713,True
+claude-haiku-5-5,True,,,1,,,Ainslie-2012,dis039.2,dis039,2,discussion,42,Subudhi 2010,empirical finding,Partially substantiated,True,False,Subudhi-2010-r42,6,10.27,,10.27,600,534,end_turn,7088,True
+claude-haiku-5-5,True,,,1,,,Ainslie-2012,dis040.1,dis040,3,discussion,27,Koehler 1982,empirical finding,Fully substantiated,True,False,Koehler-1982-r27,6,3.47,,3.47,794,304,end_turn,7265,True
+claude-haiku-5-5,True,,,1,,,Ainslie-2012,dis040.2,dis040,3,discussion,28,Kontos 1977,mechanism,Partially substantiated,True,False,Kontos-1977-r28,6,3.93,,3.93,775,325,end_turn,4789,True
+claude-haiku-5-5,True,,,1,,,Ainslie-2012,dis040.3,dis040,3,discussion,30,Levasseur 1979,empirical finding,Partially substantiated,True,False,Levasseur-1979-r30,6,6.55,,6.55,1008,586,end_turn,5372,True
+claude-haiku-5-5,True,,,1,,,Ainslie-2012,dis041.1,dis041,1,discussion,40,Severinghaus 1966,mechanism,Fully substantiated,True,False,Severinghaus-1966-r40,6,3.17,,3.17,617,501,end_turn,8015,True
+claude-haiku-5-5,True,,,1,,,Ainslie-2012,dis042.1,dis042,1,discussion,20,Harper 1965,empirical finding,Fully substantiated,True,False,Harper-1965-r20,6,3.56,,3.56,614,293,end_turn,6866,True
+claude-haiku-5-5,True,,,1,,,Ainslie-2012,dis045.1,dis045,1,discussion,32,Liu 2007,empirical finding,Fully substantiated,True,False,Liu-2007-r32,6,1.16,,1.16,197,0,end_turn,7728,True

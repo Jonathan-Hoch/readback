@@ -1,0 +1,14 @@
+# Running the verification pipeline itself on new manuscripts (needs a local Ollama server)
+-r requirements.txt
+chromadb==1.5.9
+ollama==0.6.2
+pymupdf==1.27.2.3
+fastembed==0.8.0
+requests==2.34.2
+# Commercial tier, only for study/run_frontier.py
+anthropic==2.3.0
+openai==3.71.0
+google-genai==3.10.0
+# NLI and reranker baselines, only for baselines.py
+torch==2.13.0
+transformers==5.14.1

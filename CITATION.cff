@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite the associated manuscript."
+title: "readback: read-back verification for citations"
+type: software
+authors:
+  - family-names: Hoch
+    given-names: "Jonathan W."
+    orcid: "https://orcid.org/0000-0002-4992-1199"
+    affiliation: "Hoch Consulting LLC; Florida State University"
+repository-code: "https://github.com/Jonathan-Hoch/readback"
+url: "https://github.com/Jonathan-Hoch/readback"
+license: MIT
+abstract: >-
+  Code and data for an evaluation of automated citation checking. For each
+  claim-citation pair in seven published physiology manuscripts, a language
+  model reads the cited source and returns a verdict (fully, partially or not
+  substantiated). The repository holds the pipeline, the verdicts of 23 models
+  in 100 configurations on 117 sampled pairs, two experts' ratings, and the
+  scripts that reproduce every number and figure in the paper.
+keywords:
+  - citation accuracy
+  - large language models
+  - evaluation
+  - physiology
+preferred-citation:
+  type: article
+  title: >-
+    An evaluation design for checking citations with large language models, with an
+    expert-adjudicated case study in physiology
+  authors:
+    - family-names: Hoch
+      given-names: "Jonathan W."
+      orcid: "https://orcid.org/0000-0002-4992-1199"
+    - family-names: He
+      given-names: Zhe
+      orcid: "https://orcid.org/0000-0003-3608-0244"
+    - family-names: Watso
+      given-names: "Joseph C."
+      orcid: "https://orcid.org/0000-0001-7840-0643"
+    - family-names: Robinson
+      given-names: "Austin T."
+      orcid: "https://orcid.org/0000-0001-8250-3952"
+  journal: "Journal of the American Medical Informatics Association"
+  notes: "Manuscript under review."

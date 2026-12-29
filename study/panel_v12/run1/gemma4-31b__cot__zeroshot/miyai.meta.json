@@ -1,0 +1,36 @@
+{
+  "run_id": "miyai.meta",
+  "timestamp_utc": "2026-09-19T17:17:55+00:00",
+  "git_commit": "1031e54",
+  "ollama_version": "ollama version is 0.32.12",
+  "llm_library": "default",
+  "model": "gemma4:31b",
+  "embed_model": "nomic-embed-text",
+  "think": false,
+  "replicate": 1,
+  "scheme": "lancet3",
+  "prompt_version": "lancet3-cot-v0.2",
+  "temperature": 0.0,
+  "seed": 0,
+  "num_ctx": 32768,
+  "num_predict": 8192,
+  "request_timeout_s": 2400,
+  "ctx_observed_max_prompt_tokens": 5081,
+  "reranker": "BAAI/bge-reranker-base",
+  "claims": 3,
+  "citations": 3,
+  "checked": 3,
+  "not_in_corpus": 0,
+  "verdict_counts": {
+    "Partially substantiated": 1,
+    "Fully substantiated": 2
+  },
+  "wall_seconds": 747.8,
+  "resumed_pairs": 0,
+  "mean_latency_s": 246.92,
+  "total_gen_tokens": 707,
+  "retrieval": {
+    "verify_n_results": 20,
+    "verify_mmr_k": 6
+  }
+}

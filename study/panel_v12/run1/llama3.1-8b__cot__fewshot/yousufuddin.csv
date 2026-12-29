@@ -1,0 +1,15 @@
+model,think,temperature,seed,replicate,ollama_version,num_ctx,manuscript,pair_id,claim_id,co_cited_n,section,citation,resolved_citation,claim_type,verdict,in_corpus,out_of_scope,matched_source,n_chunks,latency_s,prefill_s,decode_s,gen_tokens,think_chars,done_reason,prompt_tokens,parsed
+llama3.1:8b,False,0.0,0,1,,32768,Yousufuddin-2023,met004.1,met004,1,methods,16,Adams 1993,empirical finding,Unsubstantiated,True,False,Adams-1993-r16,6,118.13,55.52,62.09,661,0,stop,5709,True
+llama3.1:8b,False,0.0,0,1,,32768,Yousufuddin-2023,met006.1,met006,1,methods,18,Pickering 2005,methods,Unsubstantiated,True,False,Pickering-2005-r18,6,80.98,51.03,29.61,310,0,stop,5295,True
+llama3.1:8b,False,0.0,0,1,,32768,Yousufuddin-2023,res020.2,res020,2,results,9,Stevens 2016,empirical finding,Fully substantiated,True,False,Stevens-2016-r9,6,106.42,44.94,61.13,662,0,stop,4762,True
+llama3.1:8b,False,0.0,0,1,,32768,Yousufuddin-2023,res022.1,res022,2,results,11,Manning 2015,empirical finding,Fully substantiated,True,False,Manning-2015-r11,6,119.68,53.85,65.54,675,0,stop,5484,True
+llama3.1:8b,False,0.0,0,1,,32768,Yousufuddin-2023,dis027.2,dis027,12,discussion,9,Stevens 2016,,Unparsed,True,False,Stevens-2016-r9,6,3050.98,65.94,2984.56,16384,0,length,6523,False
+llama3.1:8b,False,0.0,0,1,,32768,Yousufuddin-2023,dis027.3,dis027,12,discussion,28,Weder 2011,empirical finding,Unsubstantiated,True,False,Weder-2011-r28,6,127.05,59.07,67.02,651,0,stop,5868,True
+llama3.1:8b,False,0.0,0,1,,32768,Yousufuddin-2023,dis027.4,dis027,12,discussion,37,Ohkuma 2017,empirical finding,Unsubstantiated,True,False,Ohkuma-2017-r37,6,129.07,68.78,59.98,552,0,stop,6607,True
+llama3.1:8b,False,0.0,0,1,,32768,Yousufuddin-2023,dis027.5,dis027,12,discussion,11,Manning 2015,empirical finding,Unsubstantiated,True,False,Manning-2015-r11,6,113.17,64.92,47.87,454,0,stop,6334,True
+llama3.1:8b,False,0.0,0,1,,32768,Yousufuddin-2023,dis027.6,dis027,12,discussion,38,Gao 2014,empirical finding,Partially substantiated,True,False,Gao-2014-r38,6,127.35,51.08,75.91,763,0,stop,5175,True
+llama3.1:8b,False,0.0,0,1,,32768,Yousufuddin-2023,dis027.8,dis027,12,discussion,40,Mancia 2012,,Unparsed,True,False,Mancia-2012-r40,6,2811.05,49.97,2760.72,16384,0,length,5072,False
+llama3.1:8b,False,0.0,0,1,,32768,Yousufuddin-2023,dis027.9,dis027,12,discussion,41,Arashi 2015,empirical finding,Fully substantiated,True,False,Arashi-2015-r41,6,85.86,56.55,28.53,305,0,stop,5674,True
+llama3.1:8b,False,0.0,0,1,,32768,Yousufuddin-2023,dis027.10,dis027,12,discussion,42,Schutte 2012,empirical finding,Partially substantiated,True,False,Schutte-2012-r42,6,126.29,56.75,69.25,752,0,stop,5709,True
+llama3.1:8b,False,0.0,0,1,,32768,Yousufuddin-2023,dis027.11,dis027,12,discussion,43,Pierdomenico 2006,empirical finding,Unsubstantiated,True,False,Pierdomenico-2006-r43,6,82.85,60.14,22.4,230,0,stop,6190,True
+llama3.1:8b,False,0.0,0,1,,32768,Yousufuddin-2023,dis027.12,dis027,12,discussion,44,Hansen 2010,empirical finding,Unsubstantiated,True,False,Hansen-2010-r44,6,151.59,63.22,88.02,884,0,stop,6185,True

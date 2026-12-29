@@ -1,0 +1,15 @@
+model,think,temperature,seed,replicate,ollama_version,num_ctx,manuscript,pair_id,claim_id,co_cited_n,section,citation,resolved_citation,claim_type,verdict,in_corpus,out_of_scope,matched_source,n_chunks,latency_s,prefill_s,decode_s,gen_tokens,think_chars,done_reason,prompt_tokens,parsed
+gpt-oss:20b,high,0.0,0,1,,32768,Yousufuddin-2023,met004.1,met004,1,methods,16,Adams 1993,methods,Fully substantiated,True,False,Adams-1993-r16,6,132.2,47.05,84.55,1228,5069,stop,5570,True
+gpt-oss:20b,high,0.0,0,1,,32768,Yousufuddin-2023,met006.1,met006,1,methods,18,Pickering 2005,,Unparsed,True,False,Pickering-2005-r18,6,1415.19,43.68,1370.98,16384,94349,length,5203,False
+gpt-oss:20b,high,0.0,0,1,,32768,Yousufuddin-2023,res020.2,res020,2,results,9,Stevens 2016,,Unparsed,True,False,Stevens-2016-r9,6,1387.38,39.35,1347.53,16384,73363,length,4688,False
+gpt-oss:20b,high,0.0,0,1,,32768,Yousufuddin-2023,res022.1,res022,2,results,11,Manning 2015,empirical finding,Fully substantiated,True,False,Manning-2015-r11,6,670.64,45.99,624.13,8267,34117,stop,5396,True
+gpt-oss:20b,high,0.0,0,1,,32768,Yousufuddin-2023,dis027.2,dis027,12,discussion,9,Stevens 2016,,Unparsed,True,False,Stevens-2016-r9,6,1461.61,55.13,1406.0,16384,91156,length,6415,False
+gpt-oss:20b,high,0.0,0,1,,32768,Yousufuddin-2023,dis027.3,dis027,12,discussion,28,Weder 2011,empirical finding,Unsubstantiated,True,False,Weder-2011-r28,6,104.04,49.27,54.17,788,3617,stop,5737,True
+gpt-oss:20b,high,0.0,0,1,,32768,Yousufuddin-2023,dis027.4,dis027,12,discussion,37,Ohkuma 2017,,Unparsed,True,False,Ohkuma-2017-r37,6,1465.92,55.85,1409.59,16384,83353,length,6522,False
+gpt-oss:20b,high,0.0,0,1,,32768,Yousufuddin-2023,dis027.5,dis027,12,discussion,11,Manning 2015,empirical finding,Unsubstantiated,True,False,Manning-2015-r11,6,146.05,53.02,92.52,1323,6343,stop,6258,True
+gpt-oss:20b,high,0.0,0,1,,32768,Yousufuddin-2023,dis027.6,dis027,12,discussion,38,Gao 2014,empirical finding,Fully substantiated,True,False,Gao-2014-r38,6,220.04,42.28,177.36,2567,13701,stop,5095,True
+gpt-oss:20b,high,0.0,0,1,,32768,Yousufuddin-2023,dis027.8,dis027,12,discussion,40,Mancia 2012,,Unparsed,True,False,Mancia-2012-r40,6,1396.28,41.0,1354.85,16384,83055,length,4950,False
+gpt-oss:20b,high,0.0,0,1,,32768,Yousufuddin-2023,dis027.9,dis027,12,discussion,41,Arashi 2015,empirical finding,Fully substantiated,True,False,Arashi-2015-r41,6,131.17,46.53,84.12,1223,5998,stop,5563,True
+gpt-oss:20b,high,0.0,0,1,,32768,Yousufuddin-2023,dis027.10,dis027,12,discussion,42,Schutte 2012,empirical finding,Fully substantiated,True,False,Schutte-2012-r42,6,201.24,46.25,154.54,2219,11391,stop,5559,True
+gpt-oss:20b,high,0.0,0,1,,32768,Yousufuddin-2023,dis027.11,dis027,12,discussion,43,Pierdomenico 2006,,Unparsed,True,False,Pierdomenico-2006-r43,6,1441.95,51.02,1390.48,16384,84849,length,6070,False
+gpt-oss:20b,high,0.0,0,1,,32768,Yousufuddin-2023,dis027.12,dis027,12,discussion,44,Hansen 2010,,Unparsed,True,False,Hansen-2010-r44,6,1441.88,50.98,1390.26,16384,97038,length,6058,False

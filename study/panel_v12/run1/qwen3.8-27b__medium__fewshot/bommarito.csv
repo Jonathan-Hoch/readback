@@ -1,0 +1,10 @@
+model,think,temperature,seed,replicate,ollama_version,num_ctx,manuscript,pair_id,claim_id,co_cited_n,section,citation,resolved_citation,claim_type,verdict,in_corpus,out_of_scope,matched_source,n_chunks,latency_s,prefill_s,decode_s,gen_tokens,think_chars,done_reason,prompt_tokens,parsed
+qwen3.8:27b,medium,0.0,0,1,,32768,Bommarito-2024,int014.1,int014,1,introduction,27,Fullick 2009,statistic,Partially substantiated,True,False,Fullick-2009-r27,6,419.88,167.48,251.2,2063,6949,stop,5184,True
+qwen3.8:27b,medium,0.0,0,1,,32768,Bommarito-2024,met020.1,met020,1,methods,31,Buysse 1989,methods,Fully substantiated,True,False,Buysse-1989-r31,6,343.7,195.22,147.55,1178,4634,stop,5780,True
+qwen3.8:27b,medium,0.0,0,1,,32768,Bommarito-2024,dis045.1,dis045,1,discussion,53,Smolensky 2017,empirical finding,Partially substantiated,True,False,Smolensky-2017-r53,6,476.79,221.69,254.41,1949,7978,stop,6575,True
+qwen3.8:27b,medium,0.0,0,1,,32768,Bommarito-2024,dis049.1,dis049,6,discussion,17,Ben-Dov 2007,empirical finding,Fully substantiated,True,False,Ben-Dov-2007-r17,6,275.4,189.39,85.04,715,2962,stop,5778,True
+qwen3.8:27b,medium,0.0,0,1,,32768,Bommarito-2024,dis049.2,dis049,6,discussion,18,Dolan 2005,empirical finding,Fully substantiated,True,False,Dolan-2005-r18,6,371.61,214.9,156.13,1234,5090,stop,6597,True
+qwen3.8:27b,medium,0.0,0,1,,32768,Bommarito-2024,dis049.3,dis049,6,discussion,19,Fagard 2005,empirical finding,Partially substantiated,True,False,Fagard-2005-r19,6,308.76,188.29,119.91,1026,4299,stop,5808,True
+qwen3.8:27b,medium,0.0,0,1,,32768,Bommarito-2024,dis049.4,dis049,6,discussion,20,Sega 2005,empirical finding,Unsubstantiated,True,False,Sega-2005-r20,6,281.55,178.48,102.46,918,3640,stop,5536,True
+qwen3.8:27b,medium,0.0,0,1,,32768,Bommarito-2024,dis049.5,dis049,6,discussion,21,Staessen 1999,empirical finding,Fully substantiated,True,False,Staessen-1999-r21,6,414.1,270.69,142.81,1134,4069,stop,8184,True
+qwen3.8:27b,medium,0.0,0,1,,32768,Bommarito-2024,dis049.6,dis049,6,discussion,22,Yang 2019,empirical finding,Fully substantiated,True,False,Yang-2019-r22,6,430.0,257.55,171.41,1318,5474,stop,7660,True

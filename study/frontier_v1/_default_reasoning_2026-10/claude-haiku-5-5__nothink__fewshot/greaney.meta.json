@@ -1,0 +1,39 @@
+{
+  "run_id": "greaney.meta",
+  "timestamp_utc": "2026-10-26T19:19:43+00:00",
+  "git_commit": "9293eec",
+  "ollama_version": "",
+  "llm_library": "anthropic-sdk 2.3.0",
+  "api_provider": "anthropic",
+  "api_model_resolved": "claude-haiku-5-5",
+  "model": "claude-haiku-5-5",
+  "embed_model": "nomic-embed-text",
+  "think": false,
+  "replicate": 1,
+  "scheme": "lancet3",
+  "prompt_version": "lancet3-fewshot-v0.2",
+  "temperature": null,
+  "seed": null,
+  "num_ctx": null,
+  "num_predict": 16384,
+  "request_timeout_s": 5400,
+  "ctx_observed_max_prompt_tokens": 10606,
+  "reranker": "BAAI/bge-reranker-base",
+  "claims": 15,
+  "citations": 28,
+  "checked": 28,
+  "not_in_corpus": 0,
+  "verdict_counts": {
+    "Fully substantiated": 8,
+    "Partially substantiated": 14,
+    "Unsubstantiated": 6
+  },
+  "wall_seconds": 133.0,
+  "resumed_pairs": 0,
+  "mean_latency_s": 3.22,
+  "total_gen_tokens": 16563,
+  "retrieval": {
+    "verify_n_results": 20,
+    "verify_mmr_k": 6
+  }
+}

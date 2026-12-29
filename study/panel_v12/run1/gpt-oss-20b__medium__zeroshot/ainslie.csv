@@ -1,0 +1,49 @@
+model,think,temperature,seed,replicate,ollama_version,num_ctx,manuscript,pair_id,claim_id,co_cited_n,section,citation,resolved_citation,claim_type,verdict,in_corpus,out_of_scope,matched_source,n_chunks,latency_s,prefill_s,decode_s,gen_tokens,think_chars,done_reason,prompt_tokens,parsed
+gpt-oss:20b,medium,0.0,0,1,,32768,Ainslie-2012,met001.1,met001,1,methods,33,Lucas 2011,methods,Fully substantiated,True,False,Lucas-2011-r33,6,76.24,44.91,30.7,455,1317,stop,5804,True
+gpt-oss:20b,medium,0.0,0,1,,32768,Ainslie-2012,met002.1,met002,4,methods,12,Fan 2010,methods,Unsubstantiated,True,False,Fan-2010-r12,6,243.46,40.13,202.96,2965,16167,stop,5228,True
+gpt-oss:20b,medium,0.0,0,1,,32768,Ainslie-2012,met002.4,met002,4,methods,33,Lucas 2011,empirical finding,Unsubstantiated,True,False,Lucas-2011-r33,6,238.0,41.02,196.61,2855,15448,stop,5316,True
+gpt-oss:20b,medium,0.0,0,1,,32768,Ainslie-2012,met003.1,met003,3,methods,17,Giller 1990,mechanism,Partially substantiated,True,False,Giller-1990-r17,6,62.94,34.14,28.44,436,1684,stop,4488,True
+gpt-oss:20b,medium,0.0,0,1,,32768,Ainslie-2012,met003.2,met003,3,methods,51,Zhang 1998,mechanism,Fully substantiated,True,False,Zhang-1998-r51,6,85.26,37.35,47.55,720,2863,stop,4867,True
+gpt-oss:20b,medium,0.0,0,1,,32768,Ainslie-2012,met005.1,met005,2,methods,12,Fan 2010,methods,Fully substantiated,True,False,Fan-2010-r12,6,85.81,45.16,40.26,593,1638,stop,5819,True
+gpt-oss:20b,medium,0.0,0,1,,32768,Ainslie-2012,met006.1,met006,2,methods,12,Fan 2010,methods,Fully substantiated,True,False,Fan-2010-r12,6,82.36,47.11,34.83,514,1814,stop,6039,True
+gpt-oss:20b,medium,0.0,0,1,,32768,Ainslie-2012,met007.1,met007,1,methods,14,Fan 2011,methods,Partially substantiated,True,False,Fan-2011-r14,6,93.19,37.63,55.19,836,3224,stop,4927,True
+gpt-oss:20b,medium,0.0,0,1,,32768,Ainslie-2012,met008.1,met008,1,methods,48,Xie 2005,methods,Fully substantiated,True,False,Xie-2005-r48,6,71.56,38.22,32.96,498,1622,stop,5006,True
+gpt-oss:20b,medium,0.0,0,1,,32768,Ainslie-2012,met010.1,met010,1,methods,2,Ainslie 2008,statistic,Fully substantiated,True,False,Ainslie-2008-r2,6,48.65,28.89,19.39,304,771,stop,3862,True
+gpt-oss:20b,medium,0.0,0,1,,32768,Ainslie-2012,dis012.1,dis012,1,discussion,33,Lucas 2011,empirical finding,Fully substantiated,True,False,Lucas-2011-r33,6,71.12,41.02,29.72,446,1459,stop,5333,True
+gpt-oss:20b,medium,0.0,0,1,,32768,Ainslie-2012,dis013.1,dis013,1,discussion,46,Wilson 2011,empirical finding,Fully substantiated,True,False,Wilson-2011-r46,6,74.74,40.69,33.71,508,1367,stop,5296,True
+gpt-oss:20b,medium,0.0,0,1,,32768,Ainslie-2012,dis015.1,dis015,2,discussion,10,Cassaglia 2009,mechanism,Fully substantiated,True,False,Cassaglia-2009-r10,6,64.36,33.65,30.31,466,1622,stop,4458,True
+gpt-oss:20b,medium,0.0,0,1,,32768,Ainslie-2012,dis015.2,dis015,2,discussion,44,Tzeng 2011,mechanism,Fully substantiated,True,False,Tzeng-2011-r44,6,76.48,32.45,43.61,671,2879,stop,4314,True
+gpt-oss:20b,medium,0.0,0,1,,32768,Ainslie-2012,dis016.1,dis016,3,discussion,6,Ainslie,mechanism,Fully substantiated,True,False,Ainslie-2010-r6,5,70.36,27.12,42.93,667,2838,stop,3662,True
+gpt-oss:20b,medium,0.0,0,1,,32768,Ainslie-2012,dis016.2,dis016,3,discussion,10,Cassaglia 2009,mechanism,Fully substantiated,True,False,Cassaglia-2009-r10,6,72.19,38.3,33.5,507,1935,stop,5000,True
+gpt-oss:20b,medium,0.0,0,1,,32768,Ainslie-2012,dis016.3,dis016,3,discussion,44,Tzeng 2011,empirical finding,Unsubstantiated,True,False,Tzeng-2011-r44,6,50.93,35.24,15.29,234,831,stop,4654,True
+gpt-oss:20b,medium,0.0,0,1,,32768,Ainslie-2012,dis017.1,dis017,1,discussion,39,Rudas 1999,empirical finding,Unsubstantiated,True,False,Rudas-1999-r39,6,75.55,42.05,33.13,497,1915,stop,5467,True
+gpt-oss:20b,medium,0.0,0,1,,32768,Ainslie-2012,dis018.1,dis018,1,discussion,10,Cassaglia 2009,empirical finding,Fully substantiated,True,False,Cassaglia-2009-r10,6,69.34,36.67,32.32,490,1589,stop,4827,True
+gpt-oss:20b,medium,0.0,0,1,,32768,Ainslie-2012,dis021.1,dis021,1,discussion,16,Fitch 1975,mechanism,Unsubstantiated,True,False,Fitch-1975-r16,6,84.95,31.97,52.59,807,3019,stop,4254,True
+gpt-oss:20b,medium,0.0,0,1,,32768,Ainslie-2012,dis023.1,dis023,1,discussion,33,Lucas 2011,empirical finding,Fully substantiated,True,False,Lucas-2011-r33,6,60.48,35.65,24.47,375,1226,stop,4685,True
+gpt-oss:20b,medium,0.0,0,1,,32768,Ainslie-2012,dis024.1,dis024,1,discussion,19,Hansen 2003,empirical finding,Fully substantiated,True,False,Hansen-2003-r19,6,64.8,42.45,21.96,330,1203,stop,5504,True
+gpt-oss:20b,medium,0.0,0,1,,32768,Ainslie-2012,dis025.1,dis025,2,discussion,21,Hartwich 2010,empirical finding,Fully substantiated,True,False,Hartwich-2010-r21,6,64.98,34.04,30.55,467,1737,stop,4499,True
+gpt-oss:20b,medium,0.0,0,1,,32768,Ainslie-2012,dis025.2,dis025,2,discussion,35,Ogoh 2008,empirical finding,Fully substantiated,True,False,Ogoh-2008-r35,6,73.16,37.53,35.26,535,2171,stop,4919,True
+gpt-oss:20b,medium,0.0,0,1,,32768,Ainslie-2012,dis026.2,dis026,3,discussion,17,Giller 1990,empirical finding,Partially substantiated,True,False,Giller-1990-r17,6,67.59,30.08,37.15,574,2419,stop,3987,True
+gpt-oss:20b,medium,0.0,0,1,,32768,Ainslie-2012,dis026.3,dis026,3,discussion,51,Zhang 1998,empirical finding,Fully substantiated,True,False,Zhang-1998-r51,6,70.04,37.35,32.3,490,1696,stop,4870,True
+gpt-oss:20b,medium,0.0,0,1,,32768,Ainslie-2012,dis027.1,dis027,5,discussion,5,Ainslie 2008,empirical finding,Partially substantiated,True,False,Ainslie-2008-r5,6,99.73,50.15,49.19,716,2905,stop,6359,True
+gpt-oss:20b,medium,0.0,0,1,,32768,Ainslie-2012,dis027.2,dis027,5,discussion,8,Bailey 2009,empirical finding,Unsubstantiated,True,False,Bailey-2009-r8,6,81.35,43.95,36.97,549,2081,stop,5665,True
+gpt-oss:20b,medium,0.0,0,1,,32768,Ainslie-2012,dis027.3,dis027,5,discussion,25,Iwasaki 2011,empirical finding,Fully substantiated,True,False,Iwasaki-2011-r25,6,105.67,38.01,67.27,1010,3792,stop,4973,True
+gpt-oss:20b,medium,0.0,0,1,,32768,Ainslie-2012,dis027.5,dis027,5,discussion,42,Subudhi 2010,empirical finding,Unsubstantiated,True,False,Subudhi-2010-r42,6,86.63,46.1,40.05,597,2277,stop,5926,True
+gpt-oss:20b,medium,0.0,0,1,,32768,Ainslie-2012,dis028.1,dis028,1,discussion,25,Iwasaki 2011,empirical finding,Fully substantiated,True,False,Iwasaki-2011-r25,6,70.27,32.69,37.16,572,2525,stop,4327,True
+gpt-oss:20b,medium,0.0,0,1,,32768,Ainslie-2012,dis029.1,dis029,2,discussion,8,Bailey 2009,mechanism,Unsubstantiated,True,False,Bailey-2009-r8,6,76.64,37.9,38.37,579,1986,stop,4972,True
+gpt-oss:20b,medium,0.0,0,1,,32768,Ainslie-2012,dis029.2,dis029,2,discussion,42,Subudhi 2010,empirical finding,Fully substantiated,True,False,Subudhi-2010-r42,6,79.35,47.72,31.23,461,1618,stop,6102,True
+gpt-oss:20b,medium,0.0,0,1,,32768,Ainslie-2012,dis031.1,dis031,1,discussion,18,Hamner 0,mechanism,Partially substantiated,True,False,Hamner-2010-r18,6,72.76,34.06,38.3,585,2638,stop,4494,True
+gpt-oss:20b,medium,0.0,0,1,,32768,Ainslie-2012,dis032.1,dis032,1,discussion,50,Zhang 2009,mechanism,Fully substantiated,True,False,Zhang-2009-r50,6,90.89,40.57,49.96,745,3592,stop,5281,True
+gpt-oss:20b,medium,0.0,0,1,,32768,Ainslie-2012,dis033.1,dis033,1,discussion,50,Zhang 2009,mechanism,Unsubstantiated,True,False,Zhang-2009-r50,6,92.54,30.09,62.09,952,4014,stop,4025,True
+gpt-oss:20b,medium,0.0,0,1,,32768,Ainslie-2012,dis034.1,dis034,1,discussion,43,Tzeng 2011,empirical finding,Unsubstantiated,True,False,Tzeng-2011-r43,6,56.89,39.1,17.4,264,865,stop,5098,True
+gpt-oss:20b,medium,0.0,0,1,,32768,Ainslie-2012,dis036.1,dis036,3,discussion,1,Ainslie 2005,empirical finding,Fully substantiated,True,False,Ainslie-2005-r1,6,123.14,36.52,86.19,1296,5785,stop,4801,True
+gpt-oss:20b,medium,0.0,0,1,,32768,Ainslie-2012,dis036.2,dis036,3,discussion,29,LeMarbre 2003,empirical finding,Fully substantiated,True,False,LeMarbre-2003-r29,6,79.52,36.22,42.88,649,1916,stop,4775,True
+gpt-oss:20b,medium,0.0,0,1,,32768,Ainslie-2012,dis036.3,dis036,3,discussion,49,Zhang 2011,empirical finding,Fully substantiated,True,False,Zhang-2011-r49,6,89.56,39.59,49.56,743,3406,stop,5167,True
+gpt-oss:20b,medium,0.0,0,1,,32768,Ainslie-2012,dis039.1,dis039,2,discussion,33,Lucas 2011,empirical finding,Unsubstantiated,True,False,Lucas-2011-r33,6,76.55,37.94,38.22,579,2207,stop,4938,True
+gpt-oss:20b,medium,0.0,0,1,,32768,Ainslie-2012,dis039.2,dis039,2,discussion,42,Subudhi 2010,empirical finding,Partially substantiated,True,False,Subudhi-2010-r42,6,86.74,36.49,49.87,751,2585,stop,4791,True
+gpt-oss:20b,medium,0.0,0,1,,32768,Ainslie-2012,dis040.1,dis040,3,discussion,27,Koehler 1982,mechanism,Fully substantiated,True,False,Koehler-1982-r27,6,85.55,37.92,47.26,711,2180,stop,4989,True
+gpt-oss:20b,medium,0.0,0,1,,32768,Ainslie-2012,dis040.2,dis040,3,discussion,28,Kontos 1977,mechanism,Unsubstantiated,True,False,Kontos-1977-r28,6,59.7,22.61,36.72,581,2177,stop,3073,True
+gpt-oss:20b,medium,0.0,0,1,,32768,Ainslie-2012,dis040.3,dis040,3,discussion,30,Levasseur 1979,empirical finding,Unsubstantiated,True,False,Levasseur-1979-r30,6,86.5,25.96,60.18,940,3858,stop,3509,True
+gpt-oss:20b,medium,0.0,0,1,,32768,Ainslie-2012,dis041.1,dis041,1,discussion,40,Severinghaus 1966,mechanism,Fully substantiated,True,False,Severinghaus-1966-r40,6,110.8,41.01,69.42,1033,3537,stop,5344,True
+gpt-oss:20b,medium,0.0,0,1,,32768,Ainslie-2012,dis042.1,dis042,1,discussion,20,Harper 1965,mechanism,Unsubstantiated,True,False,Harper-1965-r20,6,80.1,33.57,46.18,707,2762,stop,4454,True
+gpt-oss:20b,medium,0.0,0,1,,32768,Ainslie-2012,dis045.1,dis045,1,discussion,32,Liu 2007,empirical finding,Fully substantiated,True,False,Liu-2007-r32,6,62.46,38.0,24.07,367,1229,stop,4963,True

@@ -1,0 +1,36 @@
+{
+  "run_id": "gando.meta",
+  "timestamp_utc": "2026-09-02T13:46:55+00:00",
+  "git_commit": "1031e54",
+  "ollama_version": "ollama version is 0.32.12",
+  "llm_library": "default",
+  "model": "muse-glimmer:30b",
+  "embed_model": "nomic-embed-text",
+  "think": false,
+  "replicate": 1,
+  "scheme": "lancet3",
+  "prompt_version": "lancet3-fewshot-v0.2",
+  "temperature": 0.0,
+  "seed": 0,
+  "num_ctx": 32768,
+  "num_predict": 8192,
+  "request_timeout_s": 900,
+  "ctx_observed_max_prompt_tokens": 6832,
+  "reranker": "BAAI/bge-reranker-base",
+  "claims": 4,
+  "citations": 7,
+  "checked": 7,
+  "not_in_corpus": 0,
+  "verdict_counts": {
+    "Fully substantiated": 6,
+    "Unsubstantiated": 1
+  },
+  "wall_seconds": 1519.8,
+  "resumed_pairs": 0,
+  "mean_latency_s": 215.62,
+  "total_gen_tokens": 2396,
+  "retrieval": {
+    "verify_n_results": 20,
+    "verify_mmr_k": 6
+  }
+}

@@ -1,0 +1,118 @@
+manuscript,claim_id,pair_id,phase,tercile,min_cosine,pi,weight,overlap,section,citation,resolved_citation,matched_source,co_cited_n,scout_verdict,cosine
+Ainslie-2012,dis012,dis012.1,D,depth,0.793602,1.0,1.0,False,discussion,33,Lucas 2011,Lucas-2011-r33,1,Supports,0.793602
+Ainslie-2012,dis013,dis013.1,D,depth,0.677191,1.0,1.0,False,discussion,46,Wilson 2011,Wilson-2011-r46,1,Partially supports,0.677191
+Ainslie-2012,dis015,dis015.1,D,depth,0.776794,1.0,1.0,False,discussion,10,Cassaglia 2009,Cassaglia-2009-r10,2,Partially supports,0.818819
+Ainslie-2012,dis015,dis015.2,D,depth,0.776794,1.0,1.0,False,discussion,44,Tzeng 2011,Tzeng-2011-r44,2,Supports,0.776794
+Ainslie-2012,dis016,dis016.1,D,depth,0.510926,1.0,1.0,True,discussion,6,Ainslie,Ainslie-2010-r6,3,Partially supports,0.510926
+Ainslie-2012,dis016,dis016.2,D,depth,0.510926,1.0,1.0,False,discussion,10,Cassaglia 2009,Cassaglia-2009-r10,3,Supports,0.600872
+Ainslie-2012,dis016,dis016.3,D,depth,0.510926,1.0,1.0,False,discussion,44,Tzeng 2011,Tzeng-2011-r44,3,Partially supports,0.543638
+Ainslie-2012,dis017,dis017.1,D,depth,0.705008,1.0,1.0,False,discussion,39,Rudas 1999,Rudas-1999-r39,1,Partially supports,0.705008
+Ainslie-2012,dis018,dis018.1,D,depth,0.77172,1.0,1.0,True,discussion,10,Cassaglia 2009,Cassaglia-2009-r10,1,Partially supports,0.77172
+Ainslie-2012,dis021,dis021.1,D,depth,0.766565,1.0,1.0,False,discussion,16,Fitch 1975,Fitch-1975-r16,1,Partially supports,0.766565
+Ainslie-2012,dis023,dis023.1,D,depth,0.873363,1.0,1.0,True,discussion,33,Lucas 2011,Lucas-2011-r33,1,Supports,0.873363
+Ainslie-2012,dis024,dis024.1,D,depth,0.795107,1.0,1.0,False,discussion,19,Hansen 2003,Hansen-2003-r19,1,Supports,0.795107
+Ainslie-2012,dis025,dis025.1,D,depth,0.509448,1.0,1.0,False,discussion,21,Hartwich 2010,Hartwich-2010-r21,2,Supports,0.509448
+Ainslie-2012,dis025,dis025.2,D,depth,0.509448,1.0,1.0,True,discussion,35,Ogoh 2008,Ogoh-2008-r35,2,Supports,0.618786
+Ainslie-2012,dis026,dis026.2,D,depth,0.752047,1.0,1.0,True,discussion,17,Giller 1990,Giller-1990-r17,3,Supports,0.752047
+Ainslie-2012,dis026,dis026.3,D,depth,0.752047,1.0,1.0,False,discussion,51,Zhang 1998,Zhang-1998-r51,3,Supports,0.776817
+Ainslie-2012,dis027,dis027.1,D,depth,0.65994,1.0,1.0,False,discussion,5,Ainslie 2008,Ainslie-2008-r5,5,Contradicts,0.789199
+Ainslie-2012,dis027,dis027.2,D,depth,0.65994,1.0,1.0,False,discussion,8,Bailey 2009,Bailey-2009-r8,5,Partially supports,0.65994
+Ainslie-2012,dis027,dis027.3,D,depth,0.65994,1.0,1.0,False,discussion,25,Iwasaki 2011,Iwasaki-2011-r25,5,Partially supports,0.7505
+Ainslie-2012,dis027,dis027.5,D,depth,0.65994,1.0,1.0,False,discussion,42,Subudhi 2010,Subudhi-2010-r42,5,Supports,0.712148
+Ainslie-2012,dis028,dis028.1,D,depth,0.776511,1.0,1.0,False,discussion,25,Iwasaki 2011,Iwasaki-2011-r25,1,Supports,0.776511
+Ainslie-2012,dis029,dis029.1,D,depth,0.801995,1.0,1.0,False,discussion,8,Bailey 2009,Bailey-2009-r8,2,Contradicts,0.801995
+Ainslie-2012,dis029,dis029.2,D,depth,0.801995,1.0,1.0,True,discussion,42,Subudhi 2010,Subudhi-2010-r42,2,Supports,0.838787
+Ainslie-2012,dis031,dis031.1,D,depth,0.859904,1.0,1.0,False,discussion,18,Hamner 0,Hamner-2010-r18,1,Partially supports,0.859904
+Ainslie-2012,dis032,dis032.1,D,depth,0.79781,1.0,1.0,False,discussion,50,Zhang 2009,Zhang-2009-r50,1,Supports,0.79781
+Ainslie-2012,dis033,dis033.1,D,depth,0.837216,1.0,1.0,False,discussion,50,Zhang 2009,Zhang-2009-r50,1,Supports,0.837216
+Ainslie-2012,dis034,dis034.1,D,depth,0.713459,1.0,1.0,False,discussion,43,Tzeng 2011,Tzeng-2011-r43,1,Insufficient evidence,0.713459
+Ainslie-2012,dis036,dis036.1,D,depth,0.801578,1.0,1.0,False,discussion,1,Ainslie 2005,Ainslie-2005-r1,3,Partially supports,0.801578
+Ainslie-2012,dis036,dis036.2,D,depth,0.801578,1.0,1.0,False,discussion,29,LeMarbre 2003,LeMarbre-2003-r29,3,Contradicts,0.830392
+Ainslie-2012,dis036,dis036.3,D,depth,0.801578,1.0,1.0,False,discussion,49,Zhang 2011,Zhang-2011-r49,3,Supports,0.813509
+Ainslie-2012,dis039,dis039.1,D,depth,0.662992,1.0,1.0,False,discussion,33,Lucas 2011,Lucas-2011-r33,2,Partially supports,0.771882
+Ainslie-2012,dis039,dis039.2,D,depth,0.662992,1.0,1.0,False,discussion,42,Subudhi 2010,Subudhi-2010-r42,2,Partially supports,0.662992
+Ainslie-2012,dis040,dis040.1,D,depth,0.770666,1.0,1.0,False,discussion,27,Koehler 1982,Koehler-1982-r27,3,Partially supports,0.783038
+Ainslie-2012,dis040,dis040.2,D,depth,0.770666,1.0,1.0,False,discussion,28,Kontos 1977,Kontos-1977-r28,3,Partially supports,0.795443
+Ainslie-2012,dis040,dis040.3,D,depth,0.770666,1.0,1.0,False,discussion,30,Levasseur 1979,Levasseur-1979-r30,3,Partially supports,0.770666
+Ainslie-2012,dis041,dis041.1,D,depth,0.825269,1.0,1.0,False,discussion,40,Severinghaus 1966,Severinghaus-1966-r40,1,Partially supports,0.825269
+Ainslie-2012,dis042,dis042.1,D,depth,0.856203,1.0,1.0,False,discussion,20,Harper 1965,Harper-1965-r20,1,Supports,0.856203
+Ainslie-2012,dis045,dis045.1,D,depth,0.860788,1.0,1.0,False,discussion,32,Liu 2007,Liu-2007-r32,1,Supports,0.860788
+Ainslie-2012,met001,met001.1,D,depth,0.653402,1.0,1.0,False,methods,33,Lucas 2011,Lucas-2011-r33,1,Insufficient evidence,0.653402
+Ainslie-2012,met002,met002.1,D,depth,0.65482,1.0,1.0,False,methods,12,Fan 2010,Fan-2010-r12,4,Insufficient evidence,0.65482
+Ainslie-2012,met002,met002.4,D,depth,0.65482,1.0,1.0,True,methods,33,Lucas 2011,Lucas-2011-r33,4,Insufficient evidence,0.680703
+Ainslie-2012,met003,met003.1,D,depth,0.769534,1.0,1.0,True,methods,17,Giller 1990,Giller-1990-r17,3,Partially supports,0.769534
+Ainslie-2012,met003,met003.2,D,depth,0.769534,1.0,1.0,False,methods,51,Zhang 1998,Zhang-1998-r51,3,Supports,0.781962
+Ainslie-2012,met005,met005.1,D,depth,0.717781,1.0,1.0,False,methods,12,Fan 2010,Fan-2010-r12,2,Supports,0.717781
+Ainslie-2012,met006,met006.1,D,depth,0.686965,1.0,1.0,False,methods,12,Fan 2010,Fan-2010-r12,2,Supports,0.686965
+Ainslie-2012,met007,met007.1,D,depth,0.720946,1.0,1.0,False,methods,14,Fan 2011,Fan-2011-r14,1,Partially supports,0.720946
+Ainslie-2012,met008,met008.1,D,depth,0.783465,1.0,1.0,True,methods,48,Xie 2005,Xie-2005-r48,1,Supports,0.783465
+Ainslie-2012,met010,met010.1,D,depth,0.79754,1.0,1.0,True,methods,2,Ainslie 2008,Ainslie-2008-r2,1,Supports,0.79754
+Babcock-2024,int008,int008.1,A,T3,0.802634,0.120139,8.323699,False,introduction,8,Dawson 2018,Dawson-2018-r8,1,Partially supports,0.802634
+Babcock-2024,int009,int009.1,B,T1,0.735782,0.209341,4.776886,False,introduction,8,Dawson 2018,Dawson-2018-r8,3,Partially supports,0.833188
+Babcock-2024,int009,int009.2,B,T1,0.735782,0.209341,4.776886,False,introduction,9,Wegmann 2018,Wegmann-2018-r9,3,Partially supports,0.746705
+Babcock-2024,int009,int009.3,B,T1,0.735782,0.209341,4.776886,False,introduction,10,Luttrell 2015,Luttrell-2015-r10,3,Partially supports,0.735782
+Babcock-2024,met017,met017.1,A,T1,0.558789,0.209341,4.776886,False,methods,23,Grosicki 2023,Grosicki-2023-r23,1,Supports,0.558789
+Babcock-2024,met019,met019.1,B,T2,0.746047,0.217073,4.606751,True,methods,25,Sharman 2006,Sharman-2006-r25,3,Supports,0.787207
+Babcock-2024,met019,met019.2,B,T2,0.746047,0.217073,4.606751,False,methods,26,Pauca 2001,Pauca-2001-r26,3,Partially supports,0.823074
+Babcock-2024,met019,met019.3,B,T2,0.746047,0.217073,4.606751,True,methods,27,Holland 2008,Holland-2008-r27,3,Partially supports,0.746047
+Bommarito-2024,dis045,dis045.1,A,T1,0.670457,0.209341,4.776886,False,discussion,53,Smolensky 2017,Smolensky-2017-r53,1,Partially supports,0.670457
+Bommarito-2024,dis049,dis049.1,B,T3,0.804665,0.120139,8.323699,False,discussion,17,Ben-Dov 2007,Ben-Dov-2007-r17,6,Supports,0.823691
+Bommarito-2024,dis049,dis049.2,B,T3,0.804665,0.120139,8.323699,False,discussion,18,Dolan 2005,Dolan-2005-r18,6,Partially supports,0.851285
+Bommarito-2024,dis049,dis049.3,B,T3,0.804665,0.120139,8.323699,True,discussion,19,Fagard 2005,Fagard-2005-r19,6,Partially supports,0.804665
+Bommarito-2024,dis049,dis049.4,B,T3,0.804665,0.120139,8.323699,False,discussion,20,Sega 2005,Sega-2005-r20,6,Contradicts,0.853871
+Bommarito-2024,dis049,dis049.5,B,T3,0.804665,0.120139,8.323699,False,discussion,21,Staessen 1999,Staessen-1999-r21,6,Partially supports,0.818719
+Bommarito-2024,dis049,dis049.6,B,T3,0.804665,0.120139,8.323699,True,discussion,22,Yang 2019,Yang-2019-r22,6,Partially supports,0.817973
+Bommarito-2024,int014,int014.1,B,T2,0.738531,0.217073,4.606751,False,introduction,27,Fullick 2009,Fullick-2009-r27,1,Partially supports,0.738531
+Bommarito-2024,met020,met020.1,B,T3,0.863323,0.120139,8.323699,True,methods,31,Buysse 1989,Buysse-1989-r31,1,Supports,0.863323
+Gando-2018,dis021,dis021.1,B,T1,0.583636,0.209341,4.776886,False,discussion,4,Wang 2008,Wang-2008-r4,2,Insufficient evidence,0.583636
+Gando-2018,dis021,dis021.2,B,T1,0.583636,0.209341,4.776886,False,discussion,24,Kupper 2005,Kupper-2005-r24,2,Partially supports,0.794208
+Gando-2018,dis030,dis030.1,B,T1,0.521391,0.209341,4.776886,True,discussion,35,Meyer 2017,Meyer-2017-r35,1,Partially supports,0.521391
+Gando-2018,int005,int005.1,A,T2,0.789228,0.217073,4.606751,False,introduction,5,Mitsumata 2012,Mitsumata-2012-r5,1,Supports,0.789228
+Gando-2018,int006,int006.1,A,T2,0.761051,0.217073,4.606751,True,introduction,6,Blair 1984,Blair-1984-r6,4,Supports,0.830641
+Gando-2018,int006,int006.2,A,T2,0.761051,0.217073,4.606751,False,introduction,7,Sawada 1993,Sawada-1993-r7,4,Supports,0.799449
+Gando-2018,int006,int006.4,A,T2,0.761051,0.217073,4.606751,False,introduction,9,Carnethon 2003,Carnethon-2003-r9,4,Supports,0.761051
+Greaney-2019,dis050,dis050.1,B,T1,0.729539,0.209341,4.776886,False,discussion,17,Brooks 2018,Brooks-2018-r17,5,Partially supports,0.78167
+Greaney-2019,dis050,dis050.2,B,T1,0.729539,0.209341,4.776886,True,discussion,18,d’Audiffret 2010,dAudiffret-2010-r18,5,Contradicts,0.80609
+Greaney-2019,dis050,dis050.3,B,T1,0.729539,0.209341,4.776886,False,discussion,19,Stanley 2014,Stanley-2014-r19,5,Partially supports,0.795189
+Greaney-2019,dis050,dis050.4,B,T1,0.729539,0.209341,4.776886,True,discussion,45,Brooks 2018,Brooks-2018-r45,5,Partially supports,0.729539
+Greaney-2019,dis050,dis050.5,B,T1,0.729539,0.209341,4.776886,True,discussion,46,Matchkov 2015,Matchkov-2015-r46,5,Partially supports,0.827235
+Greaney-2019,dis051,dis051.1,A,T2,0.7449,0.217073,4.606751,False,discussion,17,Brooks 2018,Brooks-2018-r17,3,Insufficient evidence,0.795079
+Greaney-2019,dis051,dis051.2,A,T2,0.7449,0.217073,4.606751,False,discussion,19,Stanley 2014,Stanley-2014-r19,3,Partially supports,0.761903
+Greaney-2019,dis051,dis051.3,A,T2,0.7449,0.217073,4.606751,False,discussion,45,Brooks 2018,Brooks-2018-r45,3,Partially supports,0.7449
+Greaney-2019,dis054,dis054.1,B,T2,0.777782,0.217073,4.606751,False,discussion,47,Green 2014,Green-2014-r47,1,Partially supports,0.777782
+Greaney-2019,dis057,dis057.1,A,T2,0.742491,0.217073,4.606751,True,discussion,18,d’Audiffret 2010,dAudiffret-2010-r18,1,Supports,0.742491
+Greaney-2019,dis062,dis062.1,B,T3,0.808166,0.120139,8.323699,True,discussion,53,Parthasarathy 2010,Parthasarathy-2010-r53,1,Partially supports,0.808166
+Greaney-2019,dis065,dis065.1,B,T2,0.780167,0.217073,4.606751,True,discussion,54,Oelze 2000,Oelze-2000-r54,1,Partially supports,0.780167
+Greaney-2019,dis067,dis067.1,B,T1,0.717226,0.209341,4.776886,False,discussion,56,Wright 2011,Wright-2011-r56,1,Supports,0.717226
+Greaney-2019,dis076,dis076.1,A,T3,0.857534,0.120139,8.323699,False,discussion,17,Brooks 2018,Brooks-2018-r17,3,Supports,0.867078
+Greaney-2019,dis076,dis076.2,A,T3,0.857534,0.120139,8.323699,False,discussion,19,Stanley 2014,Stanley-2014-r19,3,Supports,0.890938
+Greaney-2019,dis076,dis076.3,A,T3,0.857534,0.120139,8.323699,True,discussion,45,Brooks 2018,Brooks-2018-r45,3,Partially supports,0.857534
+Greaney-2019,dis083,dis083.1,B,T2,0.742425,0.217073,4.606751,True,discussion,31,Chrapko 2006,Chrapko-2006-r31,4,Partially supports,0.793422
+Greaney-2019,dis083,dis083.3,B,T2,0.742425,0.217073,4.606751,True,discussion,33,Pizzi 2009,Pizzi-2009-r33,4,Partially supports,0.742425
+Greaney-2019,dis083,dis083.4,B,T2,0.742425,0.217073,4.606751,True,discussion,46,Matchkov 2015,Matchkov-2015-r46,4,Contradicts,0.797658
+Greaney-2019,dis084,dis084.1,B,T2,0.79266,0.217073,4.606751,False,discussion,6,Musselman 1998,Musselman-1998-r6,1,Partially supports,0.79266
+Greaney-2019,int003,int003.1,B,T2,0.76758,0.217073,4.606751,False,introduction,3,Mathers 2006,Mathers-2006-r3,1,Partially supports,0.76758
+Greaney-2019,int015,int015.1,A,T3,0.819313,0.120139,8.323699,False,introduction,17,Brooks 2018,Brooks-2018-r17,3,Partially supports,0.819313
+Greaney-2019,int015,int015.2,A,T3,0.819313,0.120139,8.323699,False,introduction,19,Stanley 2014,Stanley-2014-r19,3,Partially supports,0.840028
+Greaney-2019,int017,int017.1,A,T2,0.741099,0.217073,4.606751,True,introduction,31,Chrapko 2006,Chrapko-2006-r31,3,Partially supports,0.741099
+Greaney-2019,int017,int017.3,A,T2,0.741099,0.217073,4.606751,True,introduction,33,Pizzi 2009,Pizzi-2009-r33,3,Partially supports,0.80332
+Greaney-2019,met018,met018.1,B,T1,0.665884,0.209341,4.776886,False,methods,34,Greaney 2017,Greaney-2017-r34,1,Supports,0.665884
+Greaney-2019,met020,met020.1,B,T1,0.60946,0.209341,4.776886,False,methods,34,Greaney 2017,Greaney-2017-r34,2,Supports,0.61466
+Greaney-2019,met020,met020.2,B,T1,0.60946,0.209341,4.776886,False,methods,39,Johnson 1986,Johnson-1986-r39,2,Partially supports,0.60946
+Miyai-2002,dis017,dis017.1,A,T3,0.821335,0.120139,8.323699,True,discussion,20,Julius 1994,Julius-1994-r20,1,Partially supports,0.821335
+Miyai-2002,dis030,dis030.1,B,T3,0.810045,0.120139,8.323699,True,discussion,30,Devereux 1999,Devereux-1999-r30,1,Supports,0.810045
+Miyai-2002,met013,met013.1,B,T2,0.792669,0.217073,4.606751,True,methods,18,Devereux 1977,Devereux-1977-r18,1,Partially supports,0.792669
+Yousufuddin-2023,dis027,dis027.10,B,T1,0.707105,0.209341,4.776886,False,discussion,42,Schutte 2012,Schutte-2012-r42,12,Supports,0.871579
+Yousufuddin-2023,dis027,dis027.11,B,T1,0.707105,0.209341,4.776886,True,discussion,43,Pierdomenico 2006,Pierdomenico-2006-r43,12,Partially supports,0.856045
+Yousufuddin-2023,dis027,dis027.12,B,T1,0.707105,0.209341,4.776886,False,discussion,44,Hansen 2010,Hansen-2010-r44,12,Supports,0.860457
+Yousufuddin-2023,dis027,dis027.2,B,T1,0.707105,0.209341,4.776886,False,discussion,9,Stevens 2016,Stevens-2016-r9,12,Contradicts,0.859907
+Yousufuddin-2023,dis027,dis027.3,B,T1,0.707105,0.209341,4.776886,True,discussion,28,Weder 2011,Weder-2011-r28,12,Insufficient evidence,0.707105
+Yousufuddin-2023,dis027,dis027.4,B,T1,0.707105,0.209341,4.776886,False,discussion,37,Ohkuma 2017,Ohkuma-2017-r37,12,Partially supports,0.792893
+Yousufuddin-2023,dis027,dis027.5,B,T1,0.707105,0.209341,4.776886,False,discussion,11,Manning 2015,Manning-2015-r11,12,Partially supports,0.738546
+Yousufuddin-2023,dis027,dis027.6,B,T1,0.707105,0.209341,4.776886,True,discussion,38,Gao 2014,Gao-2014-r38,12,Supports,0.82403
+Yousufuddin-2023,dis027,dis027.8,B,T1,0.707105,0.209341,4.776886,True,discussion,40,Mancia 2012,Mancia-2012-r40,12,Partially supports,0.839599
+Yousufuddin-2023,dis027,dis027.9,B,T1,0.707105,0.209341,4.776886,True,discussion,41,Arashi 2015,Arashi-2015-r41,12,Partially supports,0.800597
+Yousufuddin-2023,met004,met004.1,B,T2,0.758559,0.217073,4.606751,True,methods,16,Adams 1993,Adams-1993-r16,1,Supports,0.758559
+Yousufuddin-2023,met006,met006.1,B,T2,0.756559,0.217073,4.606751,True,methods,18,Pickering 2005,Pickering-2005-r18,1,Partially supports,0.756559
+Yousufuddin-2023,res020,res020.2,B,T1,0.671112,0.209341,4.776886,True,results,9,Stevens 2016,Stevens-2016-r9,2,Partially supports,0.671112
+Yousufuddin-2023,res022,res022.1,B,T1,0.701186,0.209341,4.776886,False,results,11,Manning 2015,Manning-2015-r11,2,Supports,0.701186

@@ -1,0 +1,36 @@
+{
+  "run_id": "bommarito.meta",
+  "timestamp_utc": "2026-12-24T18:38:10+00:00",
+  "git_commit": "179bd0a",
+  "ollama_version": "ollama version is 0.40.21",
+  "llm_library": "default",
+  "model": "qwen3-next:80b-a3b-instruct-q4_K_M",
+  "embed_model": "nomic-embed-text",
+  "think": false,
+  "replicate": 1,
+  "scheme": "lancet3",
+  "prompt_version": "lancet3-zeroshot-v0.2",
+  "temperature": 0.0,
+  "seed": 0,
+  "num_ctx": 32768,
+  "num_predict": 16384,
+  "request_timeout_s": 5400,
+  "ctx_observed_max_prompt_tokens": 7143,
+  "reranker": "BAAI/bge-reranker-base",
+  "claims": 4,
+  "citations": 9,
+  "checked": 9,
+  "not_in_corpus": 0,
+  "verdict_counts": {
+    "Partially substantiated": 3,
+    "Fully substantiated": 6
+  },
+  "wall_seconds": 132.8,
+  "resumed_pairs": 0,
+  "mean_latency_s": 12.92,
+  "total_gen_tokens": 1342,
+  "retrieval": {
+    "verify_n_results": 20,
+    "verify_mmr_k": 6
+  }
+}

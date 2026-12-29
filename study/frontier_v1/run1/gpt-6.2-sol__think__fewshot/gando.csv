@@ -1,0 +1,8 @@
+model,think,temperature,seed,replicate,ollama_version,num_ctx,manuscript,pair_id,claim_id,co_cited_n,section,citation,resolved_citation,claim_type,verdict,in_corpus,out_of_scope,matched_source,n_chunks,latency_s,prefill_s,decode_s,gen_tokens,think_chars,think_tokens,thinking_level,done_reason,refusal_category,answered_by,served_by_fallback,prompt_tokens,parsed
+gpt-6.2-sol,True,,,1,,,Gando-2018,int005.1,int005,1,introduction,5,Mitsumata 2012,empirical finding,Fully substantiated,True,False,Mitsumata-2012-r5,6,7.92,,7.08,358,0,255,high,end_turn,,gpt-6.2-sol,,4957,True
+gpt-6.2-sol,True,,,1,,,Gando-2018,int006.1,int006,4,introduction,6,Blair 1984,empirical finding,Fully substantiated,True,False,Blair-1984-r6,6,2.86,,2.86,142,0,0,high,end_turn,,gpt-6.2-sol,,5354,True
+gpt-6.2-sol,True,,,1,,,Gando-2018,int006.2,int006,4,introduction,7,Sawada 1993,empirical finding,Fully substantiated,True,False,Sawada-1993-r7,6,3.65,,3.65,214,0,103,high,end_turn,,gpt-6.2-sol,,5051,True
+gpt-6.2-sol,True,,,1,,,Gando-2018,int006.4,int006,4,introduction,9,Carnethon 2003,empirical finding,Fully substantiated,True,False,Carnethon-2003-r9,6,3.29,,3.29,204,0,75,high,end_turn,,gpt-6.2-sol,,6866,True
+gpt-6.2-sol,True,,,1,,,Gando-2018,dis021.1,dis021,2,discussion,4,Wang 2008,statistic,Unsubstantiated,True,False,Wang-2008-r4,1,8.16,,8.16,340,226,263,high,end_turn,,gpt-6.2-sol,,2157,True
+gpt-6.2-sol,True,,,1,,,Gando-2018,dis021.2,dis021,2,discussion,24,Kupper 2005,statistic,Partially substantiated,True,False,Kupper-2005-r24,6,3.88,,3.87,199,0,97,high,end_turn,,gpt-6.2-sol,,5220,True
+gpt-6.2-sol,True,,,1,,,Gando-2018,dis030.1,dis030,1,discussion,35,Meyer 2017,empirical finding,Unsubstantiated,True,False,Meyer-2017-r35,6,8.08,,8.07,369,0,269,high,end_turn,,gpt-6.2-sol,,4429,True

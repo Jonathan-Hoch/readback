@@ -1,0 +1,39 @@
+{
+  "run_id": "ainslie.meta",
+  "timestamp_utc": "2026-12-29T18:41:00+00:00",
+  "git_commit": "598347b",
+  "ollama_version": "",
+  "llm_library": "anthropic-sdk 2.3.0",
+  "api_provider": "anthropic",
+  "api_model_resolved": "claude-haiku-5-5",
+  "model": "claude-haiku-5-5",
+  "embed_model": "nomic-embed-text",
+  "think": false,
+  "replicate": 1,
+  "scheme": "lancet3",
+  "prompt_version": "lancet3-zeroshot-v0.2",
+  "temperature": null,
+  "seed": null,
+  "num_ctx": null,
+  "num_predict": 16384,
+  "request_timeout_s": 5400,
+  "ctx_observed_max_prompt_tokens": 9477,
+  "reranker": "BAAI/bge-reranker-base",
+  "claims": 32,
+  "citations": 48,
+  "checked": 48,
+  "not_in_corpus": 0,
+  "verdict_counts": {
+    "Fully substantiated": 22,
+    "Unsubstantiated": 8,
+    "Partially substantiated": 18
+  },
+  "wall_seconds": 257.0,
+  "resumed_pairs": 0,
+  "mean_latency_s": 1.79,
+  "total_gen_tokens": 12449,
+  "retrieval": {
+    "verify_n_results": 20,
+    "verify_mmr_k": 6
+  }
+}

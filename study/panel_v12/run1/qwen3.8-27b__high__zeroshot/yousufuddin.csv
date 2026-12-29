@@ -1,0 +1,15 @@
+model,think,temperature,seed,replicate,ollama_version,num_ctx,manuscript,pair_id,claim_id,co_cited_n,section,citation,resolved_citation,claim_type,verdict,in_corpus,out_of_scope,matched_source,n_chunks,latency_s,prefill_s,decode_s,gen_tokens,think_chars,done_reason,prompt_tokens,parsed
+qwen3.8:27b,high,0.0,0,1,,32768,Yousufuddin-2023,met004.1,met004,1,methods,16,Adams 1993,methods,Fully substantiated,True,False,Adams-1993-r16,6,321.62,153.13,167.19,1189,4914,stop,4765,True
+qwen3.8:27b,high,0.0,0,1,,32768,Yousufuddin-2023,met006.1,met006,1,methods,18,Pickering 2005,methods,Fully substantiated,True,False,Pickering-2005-r18,6,513.79,140.69,372.28,2536,12512,stop,4404,True
+qwen3.8:27b,high,0.0,0,1,,32768,Yousufuddin-2023,res020.2,res020,2,results,9,Stevens 2016,empirical finding,Partially substantiated,True,False,Stevens-2016-r9,6,421.02,123.91,296.4,1979,8814,stop,3891,True
+qwen3.8:27b,high,0.0,0,1,,32768,Yousufuddin-2023,res022.1,res022,2,results,11,Manning 2015,empirical finding,Fully substantiated,True,False,Manning-2015-r11,6,483.91,147.97,335.25,2589,11080,stop,4634,True
+qwen3.8:27b,high,0.0,0,1,,32768,Yousufuddin-2023,dis027.2,dis027,12,discussion,9,Stevens 2016,,Unparsed,True,False,Stevens-2016-r9,6,1557.91,191.46,1365.85,8192,43036,length,5941,False
+qwen3.8:27b,high,0.0,0,1,,32768,Yousufuddin-2023,dis027.3,dis027,12,discussion,28,Weder 2011,empirical finding,Unsubstantiated,True,False,Weder-2011-r28,6,240.93,164.75,75.12,521,2323,stop,5104,True
+qwen3.8:27b,high,0.0,0,1,,32768,Yousufuddin-2023,dis027.4,dis027,12,discussion,37,Ohkuma 2017,empirical finding,Unsubstantiated,True,False,Ohkuma-2017-r37,6,388.92,194.31,194.03,1250,5782,stop,6027,True
+qwen3.8:27b,high,0.0,0,1,,32768,Yousufuddin-2023,dis027.5,dis027,12,discussion,11,Manning 2015,empirical finding,Partially substantiated,True,False,Manning-2015-r11,6,816.24,184.71,630.85,4263,20361,stop,5728,True
+qwen3.8:27b,high,0.0,0,1,,32768,Yousufuddin-2023,dis027.6,dis027,12,discussion,38,Gao 2014,empirical finding,Partially substantiated,True,False,Gao-2014-r38,6,520.09,142.76,376.67,2705,13146,stop,4430,True
+qwen3.8:27b,high,0.0,0,1,,32768,Yousufuddin-2023,dis027.8,dis027,12,discussion,40,Mancia 2012,empirical finding,Partially substantiated,True,False,Mancia-2012-r40,6,687.6,131.77,555.19,3846,18833,stop,4137,True
+qwen3.8:27b,high,0.0,0,1,,32768,Yousufuddin-2023,dis027.9,dis027,12,discussion,41,Arashi 2015,empirical finding,Partially substantiated,True,False,Arashi-2015-r41,6,369.5,164.11,204.37,1472,6855,stop,5006,True
+qwen3.8:27b,high,0.0,0,1,,32768,Yousufuddin-2023,dis027.10,dis027,12,discussion,42,Schutte 2012,empirical finding,Fully substantiated,True,False,Schutte-2012-r42,6,294.46,158.25,135.51,1006,4501,stop,4918,True
+qwen3.8:27b,high,0.0,0,1,,32768,Yousufuddin-2023,dis027.11,dis027,12,discussion,43,Pierdomenico 2006,empirical finding,Fully substantiated,True,False,Pierdomenico-2006-r43,6,500.83,177.24,322.99,2153,10374,stop,5500,True
+qwen3.8:27b,high,0.0,0,1,,32768,Yousufuddin-2023,dis027.12,dis027,12,discussion,44,Hansen 2010,empirical finding,Fully substantiated,True,False,Hansen-2010-r44,6,332.24,178.89,152.62,1053,5340,stop,5516,True

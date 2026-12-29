@@ -1,0 +1,29 @@
+model,think,temperature,seed,replicate,ollama_version,num_ctx,manuscript,pair_id,claim_id,co_cited_n,section,citation,resolved_citation,claim_type,verdict,in_corpus,out_of_scope,matched_source,n_chunks,latency_s,prefill_s,decode_s,gen_tokens,think_chars,done_reason,prompt_tokens,parsed
+gpt-oss:20b,high,0.0,0,1,,32768,Greaney-2019,int003.1,int003,1,introduction,3,Mathers 2006,,Unparsed,True,False,Mathers-2006-r3,6,1305.27,45.2,1259.29,16384,79642,length,5406,False
+gpt-oss:20b,high,0.0,0,1,,32768,Greaney-2019,int015.1,int015,3,introduction,17,Brooks 2018,mechanism,Fully substantiated,True,False,Brooks-2018-r17,6,213.44,48.99,163.39,2527,11887,stop,5849,True
+gpt-oss:20b,high,0.0,0,1,,32768,Greaney-2019,int015.2,int015,3,introduction,19,Stanley 2014,empirical finding,Fully substantiated,True,False,Stanley-2014-r19,6,184.37,46.74,137.05,2095,10403,stop,5617,True
+gpt-oss:20b,high,0.0,0,1,,32768,Greaney-2019,int017.1,int017,3,introduction,31,Chrapko 2006,mechanism,Fully substantiated,True,False,Chrapko-2006-r31,6,133.23,48.96,83.77,1248,5188,stop,5778,True
+gpt-oss:20b,high,0.0,0,1,,32768,Greaney-2019,int017.3,int017,3,introduction,33,Pizzi 2009,empirical finding,Fully substantiated,True,False,Pizzi-2009-r33,6,106.67,43.84,62.31,937,3946,stop,5234,True
+gpt-oss:20b,high,0.0,0,1,,32768,Greaney-2019,met018.1,met018,1,methods,34,Greaney 2017,methods,Fully substantiated,True,False,Greaney-2017-r34,6,199.99,48.85,150.66,2200,8256,stop,5762,True
+gpt-oss:20b,high,0.0,0,1,,32768,Greaney-2019,met020.1,met020,2,methods,34,Greaney 2017,empirical finding,Fully substantiated,True,False,Greaney-2017-r34,6,519.03,47.8,470.77,6483,28671,stop,5671,True
+gpt-oss:20b,high,0.0,0,1,,32768,Greaney-2019,met020.2,met020,2,methods,39,Johnson 1986,empirical finding,Unsubstantiated,True,False,Johnson-1986-r39,6,196.66,48.28,147.85,2144,9843,stop,5695,True
+gpt-oss:20b,high,0.0,0,1,,32768,Greaney-2019,dis050.1,dis050,5,discussion,17,Brooks 2018,mechanism,Fully substantiated,True,False,Brooks-2018-r17,6,177.53,50.87,126.23,1846,8717,stop,5983,True
+gpt-oss:20b,high,0.0,0,1,,32768,Greaney-2019,dis050.2,dis050,5,discussion,18,d’Audiffret 2010,mechanism,Unsubstantiated,True,False,dAudiffret-2010-r18,6,214.94,45.85,168.61,2476,10685,stop,5449,True
+gpt-oss:20b,high,0.0,0,1,,32768,Greaney-2019,dis050.3,dis050,5,discussion,19,Stanley 2014,mechanism,Unsubstantiated,True,False,Stanley-2014-r19,6,331.45,48.64,282.37,3797,17217,stop,5754,True
+gpt-oss:20b,high,0.0,0,1,,32768,Greaney-2019,dis050.4,dis050,5,discussion,45,Brooks 2018,mechanism,Unsubstantiated,True,False,Brooks-2018-r45,6,176.12,50.02,125.47,1874,9075,stop,5645,True
+gpt-oss:20b,high,0.0,0,1,,32768,Greaney-2019,dis050.5,dis050,5,discussion,46,Matchkov 2015,mechanism,Unsubstantiated,True,False,Matchkov-2015-r46,6,213.77,48.49,164.78,2420,11492,stop,5681,True
+gpt-oss:20b,high,0.0,0,1,,32768,Greaney-2019,dis051.1,dis051,3,discussion,17,Brooks 2018,empirical finding,Unsubstantiated,True,False,Brooks-2018-r17,6,128.82,42.69,85.72,1294,5810,stop,5074,True
+gpt-oss:20b,high,0.0,0,1,,32768,Greaney-2019,dis051.2,dis051,3,discussion,19,Stanley 2014,empirical finding,Fully substantiated,True,False,Stanley-2014-r19,6,277.7,53.52,223.75,3171,14719,stop,6207,True
+gpt-oss:20b,high,0.0,0,1,,32768,Greaney-2019,dis051.3,dis051,3,discussion,45,Brooks 2018,empirical finding,Unsubstantiated,True,False,Brooks-2018-r45,6,128.54,48.71,79.39,1175,5149,stop,5708,True
+gpt-oss:20b,high,0.0,0,1,,32768,Greaney-2019,dis054.1,dis054,1,discussion,47,Green 2014,,Unparsed,True,False,Green-2014-r47,6,1404.54,48.26,1355.83,16384,70230,length,5680,False
+gpt-oss:20b,high,0.0,0,1,,32768,Greaney-2019,dis057.1,dis057,1,discussion,18,d’Audiffret 2010,empirical finding,Fully substantiated,True,False,dAudiffret-2010-r18,6,129.63,49.82,79.29,1179,4841,stop,5828,True
+gpt-oss:20b,high,0.0,0,1,,32768,Greaney-2019,dis062.1,dis062,1,discussion,53,Parthasarathy 2010,empirical finding,Unsubstantiated,True,False,Parthasarathy-2010-r53,5,186.9,34.39,152.0,2342,11891,stop,4167,True
+gpt-oss:20b,high,0.0,0,1,,32768,Greaney-2019,dis065.1,dis065,1,discussion,54,Oelze 2000,mechanism,Fully substantiated,True,False,Oelze-2000-r54,6,217.2,54.88,161.82,2343,9752,stop,6396,True
+gpt-oss:20b,high,0.0,0,1,,32768,Greaney-2019,dis067.1,dis067,1,discussion,56,Wright 2011,,Unparsed,True,False,Wright-2011-r56,6,1419.69,52.75,1366.43,16384,83733,length,6156,False
+gpt-oss:20b,high,0.0,0,1,,32768,Greaney-2019,dis076.1,dis076,3,discussion,17,Brooks 2018,empirical finding,Fully substantiated,True,False,Brooks-2018-r17,6,103.55,49.14,53.87,803,3750,stop,5710,True
+gpt-oss:20b,high,0.0,0,1,,32768,Greaney-2019,dis076.2,dis076,3,discussion,19,Stanley 2014,empirical finding,Fully substantiated,True,False,Stanley-2014-r19,6,143.35,42.78,100.16,1498,7164,stop,5093,True
+gpt-oss:20b,high,0.0,0,1,,32768,Greaney-2019,dis076.3,dis076,3,discussion,45,Brooks 2018,empirical finding,Partially substantiated,True,False,Brooks-2018-r45,6,331.4,48.02,282.94,3959,20280,stop,5660,True
+gpt-oss:20b,high,0.0,0,1,,32768,Greaney-2019,dis083.1,dis083,4,discussion,31,Chrapko 2006,empirical finding,Unsubstantiated,True,False,Chrapko-2006-r31,6,289.44,50.21,238.8,3333,16701,stop,5934,True
+gpt-oss:20b,high,0.0,0,1,,32768,Greaney-2019,dis083.3,dis083,4,discussion,33,Pizzi 2009,empirical finding,Fully substantiated,True,False,Pizzi-2009-r33,6,135.57,49.56,85.55,1229,5224,stop,5846,True
+gpt-oss:20b,high,0.0,0,1,,32768,Greaney-2019,dis083.4,dis083,4,discussion,46,Matchkov 2015,empirical finding,Unsubstantiated,True,False,Matchkov-2015-r46,6,125.48,47.69,77.37,1127,5040,stop,5650,True
+gpt-oss:20b,high,0.0,0,1,,32768,Greaney-2019,dis084.1,dis084,1,discussion,6,Musselman 1998,,Unparsed,True,False,Musselman-1998-r6,6,1473.46,56.96,1416.04,16384,76960,length,6631,False

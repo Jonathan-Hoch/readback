@@ -1,0 +1,9 @@
+model,think,temperature,seed,replicate,ollama_version,num_ctx,manuscript,pair_id,claim_id,co_cited_n,section,citation,resolved_citation,claim_type,verdict,in_corpus,out_of_scope,matched_source,n_chunks,latency_s,prefill_s,decode_s,gen_tokens,think_chars,done_reason,prompt_tokens,parsed
+gemma4:31b,False,0.0,0,1,,32768,Babcock-2024,int008.1,int008,1,introduction,8,Dawson 2018,,Fully substantiated,True,False,Dawson-2018-r8,6,219.18,144.81,73.44,244,0,stop,4221,True
+gemma4:31b,False,0.0,0,1,,32768,Babcock-2024,int009.1,int009,3,introduction,8,Dawson 2018,,Fully substantiated,True,False,Dawson-2018-r8,6,212.91,146.78,65.13,216,0,stop,4265,True
+gemma4:31b,False,0.0,0,1,,32768,Babcock-2024,int009.2,int009,3,introduction,9,Wegmann 2018,,Fully substantiated,True,False,Wegmann-2018-r9,6,226.94,165.57,60.58,199,0,stop,4784,True
+gemma4:31b,False,0.0,0,1,,32768,Babcock-2024,int009.3,int009,3,introduction,10,Luttrell 2015,,Fully substantiated,True,False,Luttrell-2015-r10,6,254.99,179.31,74.64,241,0,stop,5143,True
+gemma4:31b,False,0.0,0,1,,32768,Babcock-2024,met017.1,met017,1,methods,23,Grosicki 2023,,Fully substantiated,True,False,Grosicki-2023-r23,6,296.72,220.37,75.57,240,0,stop,6251,True
+gemma4:31b,False,0.0,0,1,,32768,Babcock-2024,met019.1,met019,3,methods,25,Sharman 2006,,Fully substantiated,True,False,Sharman-2006-r25,6,251.7,160.98,89.74,294,0,stop,4654,True
+gemma4:31b,False,0.0,0,1,,32768,Babcock-2024,met019.2,met019,3,methods,26,Pauca 2001,,Fully substantiated,True,False,Pauca-2001-r26,6,255.9,175.77,79.32,259,0,stop,5041,True
+gemma4:31b,False,0.0,0,1,,32768,Babcock-2024,met019.3,met019,3,methods,27,Holland 2008,,Fully substantiated,True,False,Holland-2008-r27,6,220.68,128.02,91.73,306,0,stop,3721,True

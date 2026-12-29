@@ -1,0 +1,20 @@
+{
+ "host": "127.0.0.1:11436",
+ "env": {},
+ "rocm_libs_system_install": {
+  "%USERPROFILE%\\AppData\\Local\\Programs\\Ollama\\lib\\ollama": [
+   "rocm_v7_1"
+  ]
+ },
+ "ollama_version": "0.40.21",
+ "backend": "gpu",
+ "gpu_offload_fraction": 1.0,
+ "size_bytes": 18437143263,
+ "size_vram_bytes": 18437143263,
+ "model": "qwen3.6:27b",
+ "model_digest": "a50eda8ed977ab48a12431878896b27ffd5cef552c17af3317d9623b939a7f1e",
+ "quantization_level": "Q4_K_M",
+ "parameter_size": "27.8B",
+ "context_length": 32768,
+ "cell": "qwen3.6-27b__nothink__zeroshot"
+}

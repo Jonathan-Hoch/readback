@@ -1,0 +1,158 @@
+manuscript,pair_id,claim_id,citation,matched_source,overlap,weight,rater_key,item,verdict,sub_label,confidence,minutes,timer_minutes,timer_minutes_first,manual_minutes,time_source,time_flagged,n_sessions,submitted
+Gando-2018,dis030.1,dis030,35,Meyer-2017-r35,True,4.776886,rater1,1,Unsubstantiated,missing,5,3.43,3.43,3.43,,timer,False,1,True
+Gando-2018,int006.1,int006,6,Blair-1984-r6,True,4.606751,rater1,2,Fully substantiated,,5,1.19,1.19,1.19,,timer,False,1,True
+Yousufuddin-2023,dis027.9,dis027,41,Arashi-2015-r41,True,4.776886,rater1,3,Fully substantiated,,5,1.86,1.86,1.86,,timer,False,1,True
+Yousufuddin-2023,res020.2,res020,9,Stevens-2016-r9,True,4.776886,rater1,4,Unsubstantiated,contradictory,5,2.84,2.84,2.84,,timer,False,1,True
+Yousufuddin-2023,dis027.8,dis027,40,Mancia-2012-r40,True,4.776886,rater1,5,Fully substantiated,,5,0.84,0.84,0.84,,timer,False,1,True
+Yousufuddin-2023,met006.1,met006,18,Pickering-2005-r18,True,4.606751,rater1,6,Fully substantiated,,5,3.99,3.99,3.99,,timer,False,1,True
+Yousufuddin-2023,dis027.11,dis027,43,Pierdomenico-2006-r43,True,4.776886,rater1,7,Fully substantiated,,5,0.28,0.28,0.28,,timer,False,1,True
+Yousufuddin-2023,met004.1,met004,16,Adams-1993-r16,True,4.606751,rater1,8,Fully substantiated,,5,5,9.66,9.66,5,manual,False,1,True
+Yousufuddin-2023,dis027.6,dis027,38,Gao-2014-r38,True,4.776886,rater1,9,Fully substantiated,,5,0.49,0.49,0.49,,timer,False,1,True
+Yousufuddin-2023,dis027.3,dis027,28,Weder-2011-r28,True,4.776886,rater1,10,Unsubstantiated,unrelated,5,1.89,1.89,1.89,,timer,False,1,True
+Ainslie-2012,dis027.5,dis027,42,Subudhi-2010-r42,False,1.0,rater1,11,Fully substantiated,,4,3.86,3.86,3.86,,timer,False,1,True
+Ainslie-2012,dis036.2,dis036,29,LeMarbre-2003-r29,False,1.0,rater1,12,Fully substantiated,,5,1.56,1.56,1.56,,timer,False,1,True
+Ainslie-2012,dis040.1,dis040,27,Koehler-1982-r27,False,1.0,rater1,13,Fully substantiated,,5,4.87,4.87,4.87,,timer,False,1,True
+Ainslie-2012,dis016.1,dis016,6,Ainslie-2010-r6,True,1.0,rater1,14,Unsubstantiated,missing,5,4.55,4.55,4.55,,timer,False,1,True
+Ainslie-2012,dis027.3,dis027,25,Iwasaki-2011-r25,False,1.0,rater1,15,Fully substantiated,,5,1.92,1.92,1.92,,timer,False,1,True
+Ainslie-2012,dis026.3,dis026,51,Zhang-1998-r51,False,1.0,rater1,16,Unsubstantiated,unrelated,2,4.63,4.63,4.63,,timer,False,1,True
+Ainslie-2012,dis015.2,dis015,44,Tzeng-2011-r44,False,1.0,rater1,17,Partially substantiated,,4,4.16,4.16,4.16,,timer,False,1,True
+Ainslie-2012,dis036.3,dis036,49,Zhang-2011-r49,False,1.0,rater1,18,Fully substantiated,,5,1.76,1.76,1.76,,timer,False,1,True
+Ainslie-2012,dis040.3,dis040,30,Levasseur-1979-r30,False,1.0,rater1,19,Partially substantiated,,4,4.37,4.37,4.37,,timer,False,1,True
+Ainslie-2012,met003.2,met003,51,Zhang-1998-r51,False,1.0,rater1,20,Fully substantiated,,5,2.61,2.61,2.61,,timer,False,1,True
+Ainslie-2012,dis039.2,dis039,42,Subudhi-2010-r42,False,1.0,rater1,21,Fully substantiated,,5,1.35,1.35,1.35,,timer,False,1,True
+Ainslie-2012,met002.4,met002,33,Lucas-2011-r33,True,1.0,rater1,22,Fully substantiated,,5,1.94,1.94,1.94,,timer,False,1,True
+Ainslie-2012,dis016.2,dis016,10,Cassaglia-2009-r10,False,1.0,rater1,23,Partially substantiated,,4,4.0,4.0,4.0,,timer,False,1,True
+Ainslie-2012,dis025.1,dis025,21,Hartwich-2010-r21,False,1.0,rater1,24,Unsubstantiated,missing,5,2.09,2.09,2.09,,timer,False,1,True
+Ainslie-2012,dis029.1,dis029,8,Bailey-2009-r8,False,1.0,rater1,25,Unsubstantiated,contradictory,5,3.04,3.04,3.04,,timer,False,1,True
+Ainslie-2012,dis027.1,dis027,5,Ainslie-2008-r5,False,1.0,rater1,26,Partially substantiated,,5,3.01,3.01,3.01,,timer,False,1,True
+Ainslie-2012,dis021.1,dis021,16,Fitch-1975-r16,False,1.0,rater1,27,Unsubstantiated,missing,5,3.9,3.9,3.9,,timer,False,1,True
+Ainslie-2012,dis034.1,dis034,43,Tzeng-2011-r43,False,1.0,rater1,28,Partially substantiated,,3,5.77,5.77,5.77,,timer,False,1,True
+Ainslie-2012,dis031.1,dis031,18,Hamner-2010-r18,False,1.0,rater1,29,Partially substantiated,,4,2.14,2.14,2.14,,timer,False,1,True
+Ainslie-2012,met010.1,met010,2,Ainslie-2008-r2,True,1.0,rater1,30,Fully substantiated,,5,0.65,0.65,0.65,,timer,False,1,True
+Ainslie-2012,dis026.2,dis026,17,Giller-1990-r17,True,1.0,rater1,31,Fully substantiated,,5,3.04,3.04,3.04,,timer,False,1,True
+Ainslie-2012,dis023.1,dis023,33,Lucas-2011-r33,True,1.0,rater1,32,Fully substantiated,,5,1.83,1.83,1.83,,timer,False,1,True
+Ainslie-2012,dis041.1,dis041,40,Severinghaus-1966-r40,False,1.0,rater1,33,Fully substantiated,,4,4.55,4.55,4.55,,timer,False,1,True
+Ainslie-2012,dis015.1,dis015,10,Cassaglia-2009-r10,False,1.0,rater1,34,Fully substantiated,,5,1.45,1.45,1.45,,timer,False,1,True
+Ainslie-2012,met006.1,met006,12,Fan-2010-r12,False,1.0,rater1,35,Fully substantiated,,5,1.5,1.5,1.5,,timer,False,1,True
+Ainslie-2012,dis033.1,dis033,50,Zhang-2009-r50,False,1.0,rater1,36,Fully substantiated,,5,4.26,4.26,4.26,,timer,False,1,True
+Ainslie-2012,dis036.1,dis036,1,Ainslie-2005-r1,False,1.0,rater1,37,Fully substantiated,,5,4.5,4.5,4.5,,timer,False,1,True
+Ainslie-2012,dis045.1,dis045,32,Liu-2007-r32,False,1.0,rater1,38,Fully substantiated,,5,2.46,2.46,2.46,,timer,False,1,True
+Ainslie-2012,met007.1,met007,14,Fan-2011-r14,False,1.0,rater1,39,Fully substantiated,,5,3.32,3.32,3.32,,timer,False,1,True
+Ainslie-2012,dis042.1,dis042,20,Harper-1965-r20,False,1.0,rater1,40,Partially substantiated,,5,2.9,2.9,2.9,,timer,False,1,True
+Ainslie-2012,met001.1,met001,33,Lucas-2011-r33,False,1.0,rater1,41,Fully substantiated,,5,1.17,1.17,1.17,,timer,False,1,True
+Ainslie-2012,dis040.2,dis040,28,Kontos-1977-r28,False,1.0,rater1,42,Partially substantiated,,4,3.55,3.55,3.55,,timer,False,1,True
+Ainslie-2012,met005.1,met005,12,Fan-2010-r12,False,1.0,rater1,43,Fully substantiated,,5,0.46,0.46,0.46,,timer,False,1,True
+Ainslie-2012,dis018.1,dis018,10,Cassaglia-2009-r10,True,1.0,rater1,44,Fully substantiated,,5,0.9,0.9,0.9,,timer,False,1,True
+Ainslie-2012,dis013.1,dis013,46,Wilson-2011-r46,False,1.0,rater1,45,Fully substantiated,,5,1.48,1.48,1.48,,timer,False,1,True
+Ainslie-2012,met003.1,met003,17,Giller-1990-r17,True,1.0,rater1,46,Fully substantiated,,5,3.9,3.9,3.9,,timer,False,1,True
+Ainslie-2012,dis039.1,dis039,33,Lucas-2011-r33,False,1.0,rater1,47,Partially substantiated,,5,2.57,2.57,2.57,,timer,False,1,True
+Ainslie-2012,met002.1,met002,12,Fan-2010-r12,False,1.0,rater1,48,Fully substantiated,,5,0.87,0.87,0.87,,timer,False,1,True
+Ainslie-2012,dis016.3,dis016,44,Tzeng-2011-r44,False,1.0,rater1,49,Fully substantiated,,3,2.08,2.08,2.08,,timer,False,1,True
+Ainslie-2012,dis025.2,dis025,35,Ogoh-2008-r35,True,1.0,rater1,50,Fully substantiated,,5,2.19,2.19,2.19,,timer,False,1,True
+Ainslie-2012,dis029.2,dis029,42,Subudhi-2010-r42,True,1.0,rater1,51,Fully substantiated,,5,1.92,1.92,1.92,,timer,False,1,True
+Ainslie-2012,dis028.1,dis028,25,Iwasaki-2011-r25,False,1.0,rater1,52,Fully substantiated,,5,1.49,1.49,1.49,,timer,False,1,True
+Ainslie-2012,met008.1,met008,48,Xie-2005-r48,True,1.0,rater1,53,Fully substantiated,,5,0.91,0.91,0.91,,timer,False,1,True
+Ainslie-2012,dis027.2,dis027,8,Bailey-2009-r8,False,1.0,rater1,54,Partially substantiated,,5,1.24,1.24,1.24,,timer,False,1,True
+Ainslie-2012,dis012.1,dis012,33,Lucas-2011-r33,False,1.0,rater1,55,Fully substantiated,,5,2.91,2.91,2.91,,timer,False,1,True
+Ainslie-2012,dis024.1,dis024,19,Hansen-2003-r19,False,1.0,rater1,56,Fully substantiated,,4,1.34,1.34,1.34,,timer,False,1,True
+Ainslie-2012,dis032.1,dis032,50,Zhang-2009-r50,False,1.0,rater1,57,Fully substantiated,,5,1.82,1.82,1.82,,timer,False,1,True
+Ainslie-2012,dis017.1,dis017,39,Rudas-1999-r39,False,1.0,rater1,58,Fully substantiated,,5,1.54,1.54,1.54,,timer,False,1,True
+Babcock-2024,met019.3,met019,27,Holland-2008-r27,True,4.606751,rater1,59,Partially substantiated,,4,1.41,1.41,1.41,,timer,False,1,True
+Babcock-2024,met019.1,met019,25,Sharman-2006-r25,True,4.606751,rater1,60,Unsubstantiated,missing,4,3.39,3.39,3.39,,timer,False,1,True
+Bommarito-2024,dis049.3,dis049,19,Fagard-2005-r19,True,8.323699,rater1,61,Fully substantiated,,4,2.98,2.98,2.98,,timer,False,1,True
+Bommarito-2024,met020.1,met020,31,Buysse-1989-r31,True,8.323699,rater1,62,Fully substantiated,,5,0.77,0.77,0.77,,timer,False,1,True
+Bommarito-2024,dis049.6,dis049,22,Yang-2019-r22,True,8.323699,rater1,63,Fully substantiated,,5,1.08,1.08,1.08,,timer,False,1,True
+Miyai-2002,dis017.1,dis017,20,Julius-1994-r20,True,8.323699,rater1,64,Fully substantiated,,4,2.22,2.22,2.22,,timer,False,1,True
+Miyai-2002,met013.1,met013,18,Devereux-1977-r18,True,4.606751,rater1,65,Partially substantiated,,3,2.3,2.3,2.3,,timer,False,1,True
+Miyai-2002,dis030.1,dis030,30,Devereux-1999-r30,True,8.323699,rater1,66,Fully substantiated,,5,1.42,1.42,1.42,,timer,False,1,True
+Greaney-2019,dis050.2,dis050,18,dAudiffret-2010-r18,True,4.776886,rater1,67,Partially substantiated,,4,5.26,5.26,5.26,,timer,False,1,True
+Greaney-2019,dis083.4,dis083,46,Matchkov-2015-r46,True,4.606751,rater1,68,Unsubstantiated,missing,4,4.37,4.37,4.37,,timer,False,1,True
+Greaney-2019,dis050.4,dis050,45,Brooks-2018-r45,True,4.776886,rater1,69,Partially substantiated,,4,7.87,7.87,7.87,,timer,False,1,True
+Greaney-2019,int017.1,int017,31,Chrapko-2006-r31,True,4.606751,rater1,70,Fully substantiated,,5,2.88,2.88,2.88,,timer,False,1,True
+Greaney-2019,dis083.1,dis083,31,Chrapko-2006-r31,True,4.606751,rater1,71,Partially substantiated,,5,1.5,1.5,1.5,,timer,False,1,True
+Greaney-2019,dis050.5,dis050,46,Matchkov-2015-r46,True,4.776886,rater1,72,Unsubstantiated,missing,4,2.35,2.35,2.35,,timer,False,1,True
+Greaney-2019,int017.3,int017,33,Pizzi-2009-r33,True,4.606751,rater1,73,Fully substantiated,,5,0.94,0.94,0.94,,timer,False,1,True
+Greaney-2019,dis065.1,dis065,54,Oelze-2000-r54,True,4.606751,rater1,74,Partially substantiated,,4,3.19,3.19,3.19,,timer,False,1,True
+Greaney-2019,dis076.3,dis076,45,Brooks-2018-r45,True,8.323699,rater1,75,Partially substantiated,,3,3.96,3.96,3.96,,timer,False,1,True
+Greaney-2019,dis057.1,dis057,18,dAudiffret-2010-r18,True,4.606751,rater1,76,Fully substantiated,,5,1.27,1.27,1.27,,timer,False,1,True
+Greaney-2019,dis083.3,dis083,33,Pizzi-2009-r33,True,4.606751,rater1,77,Partially substantiated,,4,1.38,1.38,1.38,,timer,False,1,True
+Greaney-2019,dis062.1,dis062,53,Parthasarathy-2010-r53,True,8.323699,rater1,78,Partially substantiated,,4,1.92,1.92,1.92,,timer,False,1,True
+Yousufuddin-2023,dis027.3,dis027,28,Weder-2011-r28,True,4.776886,rater2,1,Unsubstantiated,unrelated,4,5.51,5.51,5.51,,timer,False,1,True
+Yousufuddin-2023,met006.1,met006,18,Pickering-2005-r18,True,4.606751,rater2,2,Fully substantiated,,4,3.12,3.12,3.12,,timer,False,1,True
+Yousufuddin-2023,dis027.4,dis027,37,Ohkuma-2017-r37,False,4.776886,rater2,3,Partially substantiated,,4,3.1,3.1,3.1,,timer,False,1,True
+Yousufuddin-2023,res020.2,res020,9,Stevens-2016-r9,True,4.776886,rater2,4,Fully substantiated,,4,3.81,3.81,3.81,,timer,False,1,True
+Yousufuddin-2023,dis027.6,dis027,38,Gao-2014-r38,True,4.776886,rater2,5,Fully substantiated,,4,2.41,2.41,2.41,,timer,False,1,True
+Yousufuddin-2023,met004.1,met004,16,Adams-1993-r16,True,4.606751,rater2,6,Fully substantiated,,5,1.58,1.58,1.58,,timer,False,1,True
+Yousufuddin-2023,dis027.5,dis027,11,Manning-2015-r11,False,4.776886,rater2,7,Unsubstantiated,unrelated,4,4,1.44,1.44,4,manual,False,1,True
+Yousufuddin-2023,res022.1,res022,11,Manning-2015-r11,False,4.776886,rater2,8,Fully substantiated,,4,2.54,2.54,2.54,,timer,False,1,True
+Yousufuddin-2023,dis027.12,dis027,44,Hansen-2010-r44,False,4.776886,rater2,9,Unsubstantiated,unrelated,4,3.1,3.1,3.1,,timer,False,1,True
+Yousufuddin-2023,dis027.10,dis027,42,Schutte-2012-r42,False,4.776886,rater2,10,Fully substantiated,,4,2.62,2.62,2.62,,timer,False,1,True
+Yousufuddin-2023,dis027.9,dis027,41,Arashi-2015-r41,True,4.776886,rater2,11,Partially substantiated,,4,3.09,3.09,3.09,,timer,False,1,True
+Yousufuddin-2023,dis027.8,dis027,40,Mancia-2012-r40,True,4.776886,rater2,12,Fully substantiated,,5,0.84,0.84,0.84,,timer,False,1,True
+Yousufuddin-2023,dis027.11,dis027,43,Pierdomenico-2006-r43,True,4.776886,rater2,13,Unsubstantiated,unrelated,3,3.06,3.06,3.06,,timer,False,1,True
+Yousufuddin-2023,dis027.2,dis027,9,Stevens-2016-r9,False,4.776886,rater2,14,Fully substantiated,,4,0.87,0.87,0.87,,timer,False,1,True
+Ainslie-2012,dis016.1,dis016,6,Ainslie-2010-r6,True,1.0,rater2,15,Fully substantiated,,4,2.49,2.49,2.49,,timer,False,1,True
+Ainslie-2012,dis023.1,dis023,33,Lucas-2011-r33,True,1.0,rater2,16,Fully substantiated,,5,1.65,1.65,1.65,,timer,False,1,True
+Ainslie-2012,dis029.2,dis029,42,Subudhi-2010-r42,True,1.0,rater2,17,Fully substantiated,,4,1.16,1.16,1.16,,timer,False,1,True
+Ainslie-2012,met002.4,met002,33,Lucas-2011-r33,True,1.0,rater2,18,Fully substantiated,,5,1.97,1.97,1.97,,timer,False,1,True
+Ainslie-2012,met008.1,met008,48,Xie-2005-r48,True,1.0,rater2,19,Fully substantiated,,4,1.04,1.04,1.04,,timer,False,1,True
+Ainslie-2012,dis018.1,dis018,10,Cassaglia-2009-r10,True,1.0,rater2,20,Partially substantiated,,3,3.85,3.85,3.85,,timer,False,1,True
+Ainslie-2012,met003.1,met003,17,Giller-1990-r17,True,1.0,rater2,21,Fully substantiated,,4,7.87,7.87,7.87,,timer,False,1,True
+Ainslie-2012,met010.1,met010,2,Ainslie-2008-r2,True,1.0,rater2,22,Fully substantiated,,5,2.05,2.05,2.05,,timer,False,1,True
+Ainslie-2012,dis025.2,dis025,35,Ogoh-2008-r35,True,1.0,rater2,23,Fully substantiated,,4,5.34,5.34,5.34,,timer,False,1,True
+Ainslie-2012,dis026.2,dis026,17,Giller-1990-r17,True,1.0,rater2,24,Fully substantiated,,4,1.77,1.77,1.77,,timer,False,1,True
+Gando-2018,int006.4,int006,9,Carnethon-2003-r9,False,4.606751,rater2,25,Fully substantiated,,4,3.91,3.91,3.91,,timer,False,1,True
+Gando-2018,dis021.2,dis021,24,Kupper-2005-r24,False,4.776886,rater2,26,Partially substantiated,,4,2.72,2.72,2.72,,timer,False,1,True
+Gando-2018,int006.2,int006,7,Sawada-1993-r7,False,4.606751,rater2,27,Fully substantiated,,5,0.76,0.76,0.76,,timer,False,1,True
+Gando-2018,dis021.1,dis021,4,Wang-2008-r4,False,4.776886,rater2,28,Partially substantiated,,3,2.32,2.32,2.32,,timer,False,1,True
+Gando-2018,dis030.1,dis030,35,Meyer-2017-r35,True,4.776886,rater2,29,Partially substantiated,,3,1.62,1.62,1.62,,timer,False,1,True
+Gando-2018,int005.1,int005,5,Mitsumata-2012-r5,False,4.606751,rater2,30,Fully substantiated,,4,1.56,1.56,1.56,,timer,False,1,True
+Gando-2018,int006.1,int006,6,Blair-1984-r6,True,4.606751,rater2,31,Fully substantiated,,3,1.7,1.7,1.7,,timer,False,1,True
+Greaney-2019,dis050.1,dis050,17,Brooks-2018-r17,False,4.776886,rater2,32,Fully substantiated,,4,4.88,4.88,4.88,,timer,False,1,True
+Greaney-2019,dis051.3,dis051,45,Brooks-2018-r45,False,4.606751,rater2,33,Partially substantiated,,4,5.23,5.23,5.23,,timer,False,1,True
+Greaney-2019,dis050.2,dis050,18,dAudiffret-2010-r18,True,4.776886,rater2,34,Partially substantiated,,5,3.46,3.46,3.46,,timer,False,1,True
+Greaney-2019,dis076.2,dis076,19,Stanley-2014-r19,False,8.323699,rater2,35,Fully substantiated,,4,1.18,1.18,1.18,,timer,False,1,True
+Greaney-2019,dis050.5,dis050,46,Matchkov-2015-r46,True,4.776886,rater2,36,Unsubstantiated,missing,2,3.98,3.98,3.98,,timer,False,1,True
+Greaney-2019,dis083.3,dis083,33,Pizzi-2009-r33,True,4.606751,rater2,37,Partially substantiated,,5,1.09,1.09,1.09,,timer,False,1,True
+Greaney-2019,dis050.4,dis050,45,Brooks-2018-r45,True,4.776886,rater2,38,Partially substantiated,,5,0.92,0.92,0.92,,timer,False,1,True
+Greaney-2019,int017.1,int017,31,Chrapko-2006-r31,True,4.606751,rater2,39,Unsubstantiated,contradictory,3,2.45,2.45,2.45,,timer,False,1,True
+Greaney-2019,dis051.1,dis051,17,Brooks-2018-r17,False,4.606751,rater2,40,Partially substantiated,,5,0.63,0.63,0.63,,timer,False,1,True
+Greaney-2019,dis076.1,dis076,17,Brooks-2018-r17,False,8.323699,rater2,41,Fully substantiated,,5,0.84,0.84,0.84,,timer,False,1,True
+Greaney-2019,int015.2,int015,19,Stanley-2014-r19,False,8.323699,rater2,42,Partially substantiated,,3,3.07,3.07,3.07,,timer,False,1,True
+Greaney-2019,met020.1,met020,34,Greaney-2017-r34,False,4.776886,rater2,43,Fully substantiated,,5,3.94,3.94,3.94,,timer,False,1,True
+Greaney-2019,dis083.4,dis083,46,Matchkov-2015-r46,True,4.606751,rater2,44,Unsubstantiated,contradictory,3,2.28,2.28,2.28,,timer,False,1,True
+Greaney-2019,dis054.1,dis054,47,Green-2014-r47,False,4.606751,rater2,45,Partially substantiated,,4,4.46,4.46,4.46,,timer,False,1,True
+Greaney-2019,dis057.1,dis057,18,dAudiffret-2010-r18,True,4.606751,rater2,46,Partially substantiated,,4,0.97,0.97,0.97,,timer,False,1,True
+Greaney-2019,dis050.3,dis050,19,Stanley-2014-r19,False,4.776886,rater2,47,Partially substantiated,,4,0.56,0.56,0.56,,timer,False,1,True
+Greaney-2019,int017.3,int017,33,Pizzi-2009-r33,True,4.606751,rater2,48,Fully substantiated,,4,0.69,0.69,0.69,,timer,False,1,True
+Greaney-2019,dis051.2,dis051,19,Stanley-2014-r19,False,4.606751,rater2,49,Fully substantiated,,5,1.12,1.12,1.12,,timer,False,1,True
+Greaney-2019,dis084.1,dis084,6,Musselman-1998-r6,False,4.606751,rater2,50,Partially substantiated,,5,1.35,1.35,1.35,,timer,False,1,True
+Greaney-2019,dis062.1,dis062,53,Parthasarathy-2010-r53,True,8.323699,rater2,51,Fully substantiated,,4,1.23,1.23,1.23,,timer,False,1,True
+Greaney-2019,int003.1,int003,3,Mathers-2006-r3,False,4.606751,rater2,52,Fully substantiated,,3,2.21,2.21,2.21,,timer,False,1,True
+Greaney-2019,met018.1,met018,34,Greaney-2017-r34,False,4.776886,rater2,53,Partially substantiated,,5,2,3.19,3.19,2,manual,False,1,True
+Greaney-2019,dis076.3,dis076,45,Brooks-2018-r45,True,8.323699,rater2,54,Fully substantiated,,5,0.78,0.78,0.78,,timer,False,1,True
+Greaney-2019,dis067.1,dis067,56,Wright-2011-r56,False,4.776886,rater2,55,Fully substantiated,,4,1.32,1.32,1.32,,timer,False,1,True
+Greaney-2019,int015.1,int015,17,Brooks-2018-r17,False,8.323699,rater2,56,Partially substantiated,,5,1.02,1.02,1.02,,timer,False,1,True
+Greaney-2019,met020.2,met020,39,Johnson-1986-r39,False,4.776886,rater2,57,Partially substantiated,,4,1.08,1.08,1.08,,timer,False,1,True
+Greaney-2019,dis083.1,dis083,31,Chrapko-2006-r31,True,4.606751,rater2,58,Unsubstantiated,contradictory,4,0.98,0.98,0.98,,timer,False,1,True
+Greaney-2019,dis065.1,dis065,54,Oelze-2000-r54,True,4.606751,rater2,59,Unsubstantiated,unrelated,3,4.9,4.9,4.9,,timer,False,1,True
+Miyai-2002,dis017.1,dis017,20,Julius-1994-r20,True,8.323699,rater2,60,Partially substantiated,,3,2.26,2.26,2.26,,timer,False,1,True
+Miyai-2002,dis030.1,dis030,30,Devereux-1999-r30,True,8.323699,rater2,61,Fully substantiated,,4,3.36,3.36,3.36,,timer,False,1,True
+Miyai-2002,met013.1,met013,18,Devereux-1977-r18,True,4.606751,rater2,62,Partially substantiated,,4,5.64,5.64,5.64,,timer,False,1,True
+Babcock-2024,met019.1,met019,25,Sharman-2006-r25,True,4.606751,rater2,63,Partially substantiated,,5,2.05,2.05,2.05,,timer,False,1,True
+Babcock-2024,int009.3,int009,10,Luttrell-2015-r10,False,4.776886,rater2,64,Fully substantiated,,5,2.52,2.52,2.52,,timer,False,1,True
+Babcock-2024,met019.2,met019,26,Pauca-2001-r26,False,4.606751,rater2,65,Partially substantiated,,5,0.69,0.69,0.69,,timer,False,1,True
+Babcock-2024,int009.1,int009,8,Dawson-2018-r8,False,4.776886,rater2,66,Partially substantiated,,4,1.01,1.01,1.01,,timer,False,1,True
+Babcock-2024,int008.1,int008,8,Dawson-2018-r8,False,8.323699,rater2,67,Fully substantiated,,5,0.31,0.31,0.31,,timer,False,1,True
+Babcock-2024,met019.3,met019,27,Holland-2008-r27,True,4.606751,rater2,68,Partially substantiated,,4,0.33,0.33,0.33,,timer,False,1,True
+Babcock-2024,met017.1,met017,23,Grosicki-2023-r23,False,4.776886,rater2,69,Fully substantiated,,5,1.87,1.87,1.87,,timer,False,1,True
+Babcock-2024,int009.2,int009,9,Wegmann-2018-r9,False,4.776886,rater2,70,Partially substantiated,,4,2.6,2.6,2.6,,timer,False,1,True
+Bommarito-2024,dis049.1,dis049,17,Ben-Dov-2007-r17,False,8.323699,rater2,71,Partially substantiated,,5,1.15,1.15,1.15,,timer,False,1,True
+Bommarito-2024,dis045.1,dis045,53,Smolensky-2017-r53,False,4.776886,rater2,72,Partially substantiated,,4,3.76,3.76,3.76,,timer,False,1,True
+Bommarito-2024,dis049.2,dis049,18,Dolan-2005-r18,False,8.323699,rater2,73,Fully substantiated,,5,1.59,1.59,1.59,,timer,False,1,True
+Bommarito-2024,int014.1,int014,27,Fullick-2009-r27,False,4.606751,rater2,74,Partially substantiated,,4,5.39,5.39,5.39,,timer,False,1,True
+Bommarito-2024,dis049.4,dis049,20,Sega-2005-r20,False,8.323699,rater2,75,Fully substantiated,,5,1.44,1.44,1.44,,timer,False,1,True
+Bommarito-2024,met020.1,met020,31,Buysse-1989-r31,True,8.323699,rater2,76,Fully substantiated,,5,0.59,0.59,0.59,,timer,False,1,True
+Bommarito-2024,dis049.3,dis049,19,Fagard-2005-r19,True,8.323699,rater2,77,Fully substantiated,,5,2.22,2.22,2.22,,timer,False,1,True
+Bommarito-2024,dis049.6,dis049,22,Yang-2019-r22,True,8.323699,rater2,78,Fully substantiated,,4,1.26,1.26,1.26,,timer,False,1,True
+Bommarito-2024,dis049.5,dis049,21,Staessen-1999-r21,False,8.323699,rater2,79,Partially substantiated,,4,1.89,1.89,1.89,,timer,False,1,True

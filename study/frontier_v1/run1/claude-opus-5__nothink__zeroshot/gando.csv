@@ -1,0 +1,8 @@
+model,think,temperature,seed,replicate,ollama_version,num_ctx,manuscript,pair_id,claim_id,co_cited_n,section,citation,resolved_citation,claim_type,verdict,in_corpus,out_of_scope,matched_source,n_chunks,latency_s,prefill_s,decode_s,gen_tokens,think_chars,think_tokens,thinking_level,done_reason,refusal_category,answered_by,served_by_fallback,prompt_tokens,parsed
+claude-opus-5,False,,,1,,,Gando-2018,int005.1,int005,1,introduction,5,Mitsumata 2012,empirical finding,Fully substantiated,True,False,Mitsumata-2012-r5,6,12.93,,2.92,257,0,0,,end_turn,,claude-opus-5,,6145,True
+claude-opus-5,False,,,1,,,Gando-2018,int006.1,int006,4,introduction,6,Blair 1984,empirical finding,Fully substantiated,True,False,Blair-1984-r6,6,2.54,,2.49,207,0,0,,end_turn,,claude-opus-5,,6915,True
+claude-opus-5,False,,,1,,,Gando-2018,int006.2,int006,4,introduction,7,Sawada 1993,empirical finding,Fully substantiated,True,False,Sawada-1993-r7,6,3.23,,2.5,195,0,0,,end_turn,,claude-opus-5,,6255,True
+claude-opus-5,False,,,1,,,Gando-2018,int006.4,int006,4,introduction,9,Carnethon 2003,empirical finding,Fully substantiated,True,False,Carnethon-2003-r9,6,3.06,,3.06,237,0,0,,end_turn,,claude-opus-5,,9016,True
+claude-opus-5,False,,,1,,,Gando-2018,dis021.1,dis021,2,discussion,4,Wang 2008,statistic,Unsubstantiated,True,False,Wang-2008-r4,1,2.26,,2.21,178,0,0,,end_turn,,claude-opus-5,,1824,True
+claude-opus-5,False,,,1,,,Gando-2018,dis021.2,dis021,2,discussion,24,Kupper 2005,statistic,Partially substantiated,True,False,Kupper-2005-r24,6,4.6,,4.39,306,0,0,,end_turn,,claude-opus-5,,6316,True
+claude-opus-5,False,,,1,,,Gando-2018,dis030.1,dis030,1,discussion,35,Meyer 2017,empirical finding,Fully substantiated,True,False,Meyer-2017-r35,6,2.86,,2.84,214,0,0,,end_turn,,claude-opus-5,,5399,True

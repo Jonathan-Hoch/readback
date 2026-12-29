@@ -1,0 +1,15 @@
+{
+ "provenance": "RECORDED at run time",
+ "cell": "gpt-6.3-astra__nothink__fewshot",
+ "replicate": 1,
+ "api_provider": "openai",
+ "model_requested": "gpt-6.3-astra",
+ "model_resolved": "gpt-6.3-astra",
+ "model_created_at": null,
+ "llm_library": "openai-sdk 3.71.0",
+ "sampling": "none sent -- the Responses API accepts temperature, but the frontier tier runs at vendor defaults. Determinism is measured, not configured.",
+ "snapshot_pin": "the model id the API reports per response (model_resolved above).",
+ "reasoning_effort_sent": "low",
+ "reasoning_effort_reported": "see thinking_level per row",
+ "thinking_note": "no-think = lowest effort the model accepts ('low'); think = reasoning_effort_sent, or the model's default if omitted."
+}

@@ -1,0 +1,29 @@
+model,think,temperature,seed,replicate,ollama_version,num_ctx,manuscript,pair_id,claim_id,co_cited_n,section,citation,resolved_citation,claim_type,verdict,in_corpus,out_of_scope,matched_source,n_chunks,latency_s,prefill_s,decode_s,gen_tokens,think_chars,done_reason,prompt_tokens,parsed
+claude-opus-5-5,True,,,1,,,Greaney-2019,int003.1,int003,1,introduction,3,Mathers 2006,empirical finding,Fully substantiated,True,False,Mathers-2006-r3,6,6.44,,4.74,353,215,end_turn,8646,True
+claude-opus-5-5,True,,,1,,,Greaney-2019,int015.1,int015,3,introduction,17,Brooks 2018,,Unparsed,True,False,Brooks-2018-r17,6,1.75,,1.75,0,0,refusal,9260,False
+claude-opus-5-5,True,,,1,,,Greaney-2019,int015.2,int015,3,introduction,19,Stanley 2014,,Unparsed,True,False,Stanley-2014-r19,6,4.46,,4.46,141,395,refusal,8976,False
+claude-opus-5-5,True,,,1,,,Greaney-2019,int017.1,int017,3,introduction,31,Chrapko 2006,mechanism,Fully substantiated,True,False,Chrapko-2006-r31,6,6.4,,6.4,589,330,end_turn,9124,True
+claude-opus-5-5,True,,,1,,,Greaney-2019,int017.3,int017,3,introduction,33,Pizzi 2009,empirical finding,Fully substantiated,True,False,Pizzi-2009-r33,6,2.93,,2.93,202,0,end_turn,8342,True
+claude-opus-5-5,True,,,1,,,Greaney-2019,met018.1,met018,1,methods,34,Greaney 2017,,Unparsed,True,False,Greaney-2017-r34,6,1.55,,1.55,0,0,refusal,9354,False
+claude-opus-5-5,True,,,1,,,Greaney-2019,met020.1,met020,2,methods,34,Greaney 2017,,Unparsed,True,False,Greaney-2017-r34,6,2.27,,2.27,75,0,refusal,9189,False
+claude-opus-5-5,True,,,1,,,Greaney-2019,met020.2,met020,2,methods,39,Johnson 1986,,Unparsed,True,False,Johnson-1986-r39,6,5.24,,5.23,288,369,refusal,8766,False
+claude-opus-5-5,True,,,1,,,Greaney-2019,dis050.1,dis050,5,discussion,17,Brooks 2018,,Unparsed,True,False,Brooks-2018-r17,6,1.71,,1.71,0,0,refusal,9526,False
+claude-opus-5-5,True,,,1,,,Greaney-2019,dis050.2,dis050,5,discussion,18,d’Audiffret 2010,mechanism,Unsubstantiated,True,False,dAudiffret-2010-r18,6,4.93,,4.92,399,318,end_turn,8787,True
+claude-opus-5-5,True,,,1,,,Greaney-2019,dis050.3,dis050,5,discussion,19,Stanley 2014,,Unparsed,True,False,Stanley-2014-r19,6,3.24,,3.24,0,0,refusal,9048,False
+claude-opus-5-5,True,,,1,,,Greaney-2019,dis050.4,dis050,5,discussion,45,Brooks 2018,mechanism,Unsubstantiated,True,False,Brooks-2018-r45,6,2.86,,2.86,204,0,end_turn,9145,True
+claude-opus-5-5,True,,,1,,,Greaney-2019,dis050.5,dis050,5,discussion,46,Matchkov 2015,,Unparsed,True,False,Matchkov-2015-r46,6,1.78,,1.78,0,0,refusal,9235,False
+claude-opus-5-5,True,,,1,,,Greaney-2019,dis051.1,dis051,3,discussion,17,Brooks 2018,empirical finding,Unsubstantiated,True,False,Brooks-2018-r17,6,3.37,,3.37,234,0,end_turn,7965,True
+claude-opus-5-5,True,,,1,,,Greaney-2019,dis051.2,dis051,3,discussion,19,Stanley 2014,,Unparsed,True,False,Stanley-2014-r19,6,3.75,,3.75,117,223,refusal,9772,False
+claude-opus-5-5,True,,,1,,,Greaney-2019,dis051.3,dis051,3,discussion,45,Brooks 2018,,Unparsed,True,False,Brooks-2018-r45,6,1.44,,1.44,0,0,refusal,8868,False
+claude-opus-5-5,True,,,1,,,Greaney-2019,dis054.1,dis054,1,discussion,47,Green 2014,statistic,Partially substantiated,True,False,Green-2014-r47,6,7.86,,7.85,711,249,end_turn,8960,True
+claude-opus-5-5,True,,,1,,,Greaney-2019,dis057.1,dis057,1,discussion,18,d’Audiffret 2010,empirical finding,Fully substantiated,True,False,dAudiffret-2010-r18,6,3.04,,3.04,164,0,end_turn,9071,True
+claude-opus-5-5,True,,,1,,,Greaney-2019,dis062.1,dis062,1,discussion,53,Parthasarathy 2010,empirical finding,Unsubstantiated,True,False,Parthasarathy-2010-r53,5,4.98,,4.97,478,639,end_turn,6557,True
+claude-opus-5-5,True,,,1,,,Greaney-2019,dis065.1,dis065,1,discussion,54,Oelze 2000,,Unparsed,True,False,Oelze-2000-r54,6,1.99,,1.98,0,0,refusal,10499,False
+claude-opus-5-5,True,,,1,,,Greaney-2019,dis067.1,dis067,1,discussion,56,Wright 2011,empirical finding,Fully substantiated,True,False,Wright-2011-r56,6,7.29,,7.29,588,316,end_turn,9560,True
+claude-opus-5-5,True,,,1,,,Greaney-2019,dis076.1,dis076,3,discussion,17,Brooks 2018,empirical finding,Fully substantiated,True,False,Brooks-2018-r17,6,2.89,,2.89,188,0,end_turn,9093,True
+claude-opus-5-5,True,,,1,,,Greaney-2019,dis076.2,dis076,3,discussion,19,Stanley 2014,empirical finding,Fully substantiated,True,False,Stanley-2014-r19,6,2.42,,2.42,193,0,end_turn,8160,True
+claude-opus-5-5,True,,,1,,,Greaney-2019,dis076.3,dis076,3,discussion,45,Brooks 2018,empirical finding,Partially substantiated,True,False,Brooks-2018-r45,6,5.48,,5.48,432,348,end_turn,8927,True
+claude-opus-5-5,True,,,1,,,Greaney-2019,dis083.1,dis083,4,discussion,31,Chrapko 2006,empirical finding,Unsubstantiated,True,False,Chrapko-2006-r31,6,5.93,,5.92,501,362,end_turn,9380,True
+claude-opus-5-5,True,,,1,,,Greaney-2019,dis083.3,dis083,4,discussion,33,Pizzi 2009,empirical finding,Partially substantiated,True,False,Pizzi-2009-r33,6,5.46,,5.45,489,345,end_turn,9164,True
+claude-opus-5-5,True,,,1,,,Greaney-2019,dis083.4,dis083,4,discussion,46,Matchkov 2015,empirical finding,Unsubstantiated,True,False,Matchkov-2015-r46,6,5.48,,5.47,454,354,end_turn,9077,True
+claude-opus-5-5,True,,,1,,,Greaney-2019,dis084.1,dis084,1,discussion,6,Musselman 1998,empirical finding,Partially substantiated,True,False,Musselman-1998-r6,6,6.89,,6.89,636,803,end_turn,10606,True

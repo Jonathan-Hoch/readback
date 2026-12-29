@@ -1,0 +1,10 @@
+model,think,temperature,seed,replicate,ollama_version,num_ctx,manuscript,pair_id,claim_id,co_cited_n,section,citation,resolved_citation,claim_type,verdict,in_corpus,out_of_scope,matched_source,n_chunks,latency_s,prefill_s,decode_s,gen_tokens,think_chars,done_reason,prompt_tokens,parsed
+llama3.1:8b,False,0.0,0,1,,32768,Bommarito-2024,int014.1,int014,1,introduction,27,Fullick 2009,empirical finding,Partially substantiated,True,False,Fullick-2009-r27,6,42.42,31.88,10.12,121,0,stop,3878,True
+llama3.1:8b,False,0.0,0,1,,32768,Bommarito-2024,met020.1,met020,1,methods,31,Buysse 1989,methods,Fully substantiated,True,False,Buysse-1989-r31,6,50.43,38.27,11.86,138,0,stop,4520,True
+llama3.1:8b,False,0.0,0,1,,32768,Bommarito-2024,dis045.1,dis045,1,discussion,53,Smolensky 2017,empirical finding,Unsubstantiated,True,False,Smolensky-2017-r53,6,53.05,46.08,6.65,76,0,stop,5299,True
+llama3.1:8b,False,0.0,0,1,,32768,Bommarito-2024,dis049.1,dis049,6,discussion,17,Ben-Dov 2007,empirical finding,Partially substantiated,True,False,Ben-Dov-2007-r17,6,47.41,38.02,9.01,104,0,stop,4506,True
+llama3.1:8b,False,0.0,0,1,,32768,Bommarito-2024,dis049.2,dis049,6,discussion,18,Dolan 2005,empirical finding,Fully substantiated,True,False,Dolan-2005-r18,6,56.58,43.53,12.65,143,0,stop,5058,True
+llama3.1:8b,False,0.0,0,1,,32768,Bommarito-2024,dis049.3,dis049,6,discussion,19,Fagard 2005,empirical finding,Fully substantiated,True,False,Fagard-2005-r19,6,50.1,37.49,12.29,143,0,stop,4462,True
+llama3.1:8b,False,0.0,0,1,,32768,Bommarito-2024,dis049.4,dis049,6,discussion,20,Sega 2005,empirical finding,Unsubstantiated,True,False,Sega-2005-r20,6,47.84,36.27,11.27,133,0,stop,4353,True
+llama3.1:8b,False,0.0,0,1,,32768,Bommarito-2024,dis049.5,dis049,6,discussion,21,Staessen 1999,empirical finding,Partially substantiated,True,False,Staessen-1999-r21,6,79.76,59.52,19.85,207,0,stop,6562,True
+llama3.1:8b,False,0.0,0,1,,32768,Bommarito-2024,dis049.6,dis049,6,discussion,22,Yang 2019,empirical finding,Fully substantiated,True,False,Yang-2019-r22,6,63.99,54.54,9.03,98,0,stop,6142,True
