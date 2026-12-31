@@ -135,7 +135,7 @@ def figure2(out):
         if n:
             ax.scatter(j, i, s=900 * n / counts.max(), color=GARNET, lw=0, zorder=2)
         ax.text(j, i, str(n), ha="center", va="center", fontsize=8, zorder=3,
-                color="white" if n >= 4 else NIGHT, fontweight="bold" if i == j else "normal")
+                color="white" if n else NIGHT, fontweight="bold" if i == j else "normal")
     short = ["Fully", "Partially", "Unsub."]
     ax.set_xticks(range(3))
     ax.set_xticklabels(short, fontsize=7.5)
@@ -283,7 +283,8 @@ def figure5(out):
     rows = range(len(repeats))
     unchanged = [100 * n / N_PAIRS for _, n in repeats]
     ax.hlines(rows, 0.85, unchanged, color="#E6E6E6", lw=1)
-    ax.scatter(unchanged, rows, s=30, color=WATER, edgecolor=NIGHT, lw=0.6, marker="s", zorder=3)
+    ax.scatter(unchanged, rows, s=30, color=WATER, edgecolor=NIGHT, lw=0.6, marker="s", zorder=3,
+               clip_on=False)
     category_axis(ax, rows, [name for name, _ in repeats])
     ax.set_xlim(85, 100)
     ax.set_xticks([85, 90, 95, 100])

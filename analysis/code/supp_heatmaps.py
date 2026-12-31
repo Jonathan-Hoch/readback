@@ -1,13 +1,13 @@
-"""Draw Supplementary Figures S1 and S2.
+"""Draw Supplementary Figure S1 and summarize agreement between configurations.
 
     python analysis/code/supp_heatmaps.py --out output
 
-S1 shows, for each settled pair and configuration, whether the configuration matched the reference
-standard, did not match, or gave no answer. S2 shows Cohen's kappa between every two configurations.
-Both are unweighted, on the strict two-level scheme, with configurations grouped commercial then
-open-weight and ordered by weighted kappa.
+The figure shows, for each settled pair and configuration, whether the configuration matched the
+reference standard, did not match, or gave no answer. The summary gives median Cohen's kappa between
+configurations. Both are unweighted, on the strict two-level scheme. Configurations are grouped
+commercial then open-weight and ordered by weighted kappa.
 
-Writes <out>/figures/FigS1_*, FigS2_* and analysis/build/supp_heatmaps.json.
+Writes <out>/figures/FigS1_* and analysis/build/supp_heatmaps.json.
 """
 import argparse
 import json
@@ -15,7 +15,7 @@ from pathlib import Path
 
 import matplotlib.pyplot as plt
 import numpy as np
-from matplotlib.colors import LinearSegmentedColormap, ListedColormap
+from matplotlib.colors import ListedColormap
 from matplotlib.patches import Patch
 
 from common import BUILD, ROOT, SCHEMES, eh, read_csv
@@ -42,7 +42,7 @@ def hide_axes(ax):
     ax.spines[["left", "bottom"]].set_visible(False)
 
 
-def figure_s1(gold, keys, configurations, n_commercial, out):
+def draw_figure(gold, keys, configurations, n_commercial, out):
     outcome = np.array([[NO_ANSWER if k not in c else int(c[k] == gold[k]) for c in configurations]
                         for k in keys])
     n_fully = sum(gold[k] == "S" for k in keys)
@@ -66,24 +66,6 @@ def figure_s1(gold, keys, configurations, n_commercial, out):
     ax.set_ylabel("Settled pairs, ordered within each label by the share of configurations that "
                   "matched", fontsize=7)
     save(fig, out, "FigS1_pair_by_configuration")
-
-
-def figure_s2(agreement, n_commercial, out):
-    fig, ax = plt.subplots(figsize=(6.4, 5.6))
-    colors = LinearSegmentedColormap.from_list("agreement", ["#F4F4F4", BLUE, NIGHT])
-    image = ax.imshow(agreement, cmap=colors, vmin=0, vmax=1, interpolation="nearest")
-    ax.axhline(n_commercial - 0.5, color="white", lw=1.5)
-    ax.axvline(n_commercial - 0.5, color="white", lw=1.5)
-    centers = group_centers(n_commercial, len(agreement))
-    ax.set_xticks(centers)
-    ax.set_xticklabels(["Commercial", "Open-weight"])
-    ax.set_yticks(centers)
-    ax.set_yticklabels(["Commercial", "Open-weight"], rotation=90, va="center")
-    hide_axes(ax)
-    bar = fig.colorbar(image, ax=ax, fraction=0.04, pad=0.02)
-    bar.set_label("Cohen's κ between two configurations", fontsize=7.5)
-    bar.outline.set_visible(False)
-    save(fig, out, "FigS2_configuration_agreement")
 
 
 def pairwise_kappa(keys, configurations):
@@ -111,9 +93,8 @@ def main():
     matched = {k: np.mean([c[k] == gold[k] for c in configurations if k in c]) for k in gold}
     keys = sorted(gold, key=lambda k: (gold[k] != "S", -matched[k]))
 
-    figure_s1(gold, keys, configurations, n_commercial, out)
+    draw_figure(gold, keys, configurations, n_commercial, out)
     agreement = pairwise_kappa(keys, configurations)
-    figure_s2(agreement, n_commercial, out)
 
     off_diagonal = ~np.eye(len(agreement), dtype=bool)
     commercial = np.arange(len(agreement)) < n_commercial

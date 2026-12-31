@@ -6,6 +6,9 @@ Writes intermediate results to analysis/build/ and the tables and figures to out
 10 minutes on a laptop. No model is called and nothing is downloaded. Bootstraps are seeded, so a
 rerun gives the same output.
 
+The registered mixed model needs R with lme4 and is run separately:
+    Rscript analysis/code/registered_mixed_model.R
+
 Two analyses are not rebuilt because they need copyrighted source text: quote_fidelity.py and
 retrieval_check.py in analysis/code/.
 """
@@ -76,6 +79,7 @@ def main():
         run("analysis/code/tier_baseline.py", "--map", scheme, log=f"tier_baseline_{name}.log")
     run("analysis/code/sensitivity_analyses.py", log="sensitivity_analyses.log")
     run("analysis/code/adjudicated_check.py", log="adjudicated_check.log")
+    run("analysis/code/registered_analyses.py", log="registered_analyses.log")
     run("analysis/code/power_analysis.py", log="power_analysis.log")
 
     run("analysis/code/paper_tables.py", "--out", OUT)

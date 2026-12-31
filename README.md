@@ -18,14 +18,15 @@ pytest tests/test_statistics.py tests/test_eval_harness_keys.py
 
 The other test files exercise the pipeline and need `requirements-pipeline.txt`. Tests that need files withheld from this release are skipped.
 
-`reproduce.py` takes about 10 minutes. It writes the tables and figures to `output/` and the intermediate results to `analysis/build/`. Bootstraps are seeded, so the output is the same on every run.
+`reproduce.py` takes about 10 minutes. It writes the tables and figures to `output/` and the intermediate results to `analysis/build/`. Bootstraps are seeded, so the output is the same on every run. The registered mixed-effects model needs R with lme4 and is run separately, after `reproduce.py`: `Rscript analysis/code/registered_mixed_model.R`.
 
 | Script in `analysis/code/` | Produces |
 |---|---|
 | `paper_tables.py` | Tables 1 to 4 |
 | `paper_figures.py` | Figures 1 to 6 |
-| `supp_heatmaps.py` | Figures S1 and S2 |
+| `supp_heatmaps.py` | Figure S1 |
 | `contrasts.py`, `tier_baseline.py` | The pre-registered comparisons (reasoning on and off, commercial and open-weight models, baselines), and few-shot examples, which are descriptive |
+| `registered_analyses.py`, `registered_mixed_model.R` | The same comparisons as the [registration](https://doi.org/10.17605/OSF.IO/X2ZU4) specified them |
 | `human_agreement.py`, `expert_scale.py`, `model_vs_expert.py` | Agreement between the experts, and between each model and each expert |
 | `sensitivity_analyses.py`, `adjudicated_check.py` | Sensitivity analyses, including the adjudicated reference standard |
 | `power_analysis.py` | Precision for the planned sample size |
