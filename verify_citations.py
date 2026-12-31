@@ -190,16 +190,6 @@ FLOOR_DECODE_TOK_S = 5.0
 
 CANON_VERDICTS = ["Supports", "Partially supports", "Contradicts", "Insufficient evidence"]
 
-# Lower is more concerning.
-VERDICT_SEVERITY = {
-    "Contradicts": 0,
-    "Unparsed": 1,
-    "Insufficient evidence": 2,
-    "Partially supports": 3,
-    "Supports": 4,
-}
-
-
 def _grab(text: str, label_pat: str) -> str:
     """Return the value of a labeled field, up to the next label line or the end of the text.
 
@@ -279,27 +269,7 @@ SCHEMES = {
         "badge_sublabel_verdicts": ("Unsubstantiated",),
     },
 }
-SCHEME = "legacy4"  # set from --scheme
-
-STOPWORDS = {
-    "the", "a", "an", "of", "in", "to", "and", "or", "is", "was", "were", "are",
-    "for", "with", "on", "by", "that", "this", "as", "at", "from", "be", "has",
-    "have", "had", "not", "but", "than", "their", "these", "those", "between",
-    "during", "across", "after", "before", "into", "over", "under", "more",
-    "less", "also", "such", "may", "can", "could", "would", "which", "while",
-}
-
-
-def normalize_author_year(text: str) -> tuple[str, str] | None:
-    """Extract (surname_lower, year) from a string like 'Vallbo 1994' or 'Vallbo et al. 1994'."""
-    year_m = re.search(r"(19|20)\d{2}", text)
-    if not year_m:
-        return None
-    name_m = re.match(r"\s*([A-Za-z][A-Za-z\-]+)", text)
-    if not name_m:
-        return None
-    return name_m.group(1).lower(), year_m.group(0)
-
+SCHEME = "lancet3"  # set from --scheme
 
 def resolve_citation(citation: str, reference_map: dict[str, str]) -> str:
     """Resolve a numeric citation such as '12' or '(12)' to 'Author Year', if it is mapped."""
@@ -349,7 +319,7 @@ def _frontier_spec(model=None):
     if _FRONTIER is None:
         import importlib.util
         fp = Path(__file__).parent / "study" / "frontier_client.py"
-        spec = importlib.util.spec_from_file_location("refcheck_frontier_client", fp)
+        spec = importlib.util.spec_from_file_location("readback_frontier_client", fp)
         _FRONTIER = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(_FRONTIER)
     name = model if model is not None else LLM_MODEL
@@ -653,9 +623,8 @@ def _assert_linkage(results: list[dict]) -> None:
             wrong.append(f"{r.get('claim_id', '?')} cites [{cite}] -> {src}")
     if wrong:
         raise RuntimeError(
-            f"REFUSING TO WRITE: {len(wrong)} pair(s) judged against the wrong reference. "
-            f"First few: {wrong[:5]}. This is a linkage bug, not a result -- fix prep_manuscript "
-            "or the matcher and re-run; do not analyse this output.")
+            f"Results not written: {len(wrong)} pair(s) were judged against a reference they do not "
+            f"cite, for example {wrong[:5]}. Check the source file names and the matcher.")
 
 
 def write_results_csv(results: list[dict], path: Path) -> None:
@@ -939,11 +908,11 @@ if __name__ == "__main__":
                              "think=<level> rather than on/off. Mutually exclusive with --think. "
                              "Recorded in the results CSV, the run metadata and the resume "
                              "signature.")
-    parser.add_argument("--scheme", choices=["legacy4", "lancet3"], default="legacy4",
-                        help="Verdict scheme. legacy4 = four verdicts (Supports, Partially supports, "
-                             "Contradicts, Insufficient evidence; default). lancet3 = the study's "
-                             "three-level substantiation scheme, which takes its prompt from "
-                             "prompts.py and ignores --prompt-version.")
+    parser.add_argument("--scheme", choices=["legacy4", "lancet3"], default="lancet3",
+                        help="Verdict scheme. lancet3 = the study's three-level substantiation "
+                             "scheme, which takes its prompt from prompts.py and ignores "
+                             "--prompt-version (default). legacy4 = four verdicts (Supports, "
+                             "Partially supports, Contradicts, Insufficient evidence).")
     parser.add_argument("--prompt-version", type=int, choices=[1, 2], default=2,
                         help="(legacy4 only) 1 = the first prompt, 2 = the prompt with an ordered "
                              "decision procedure (default).")

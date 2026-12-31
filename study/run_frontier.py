@@ -186,7 +186,7 @@ def write_api_provenance(cell, d):
         "model_created_at": spec.get("created_at"),
         "llm_library": m.get("llm_library"),
         "sampling": "none -- the Messages API exposes no temperature, top_p, top_k or seed "
-                    "(verified 2026-10-26). Determinism in this tier is measured, not configured.",
+                    "(checked 2026-10-26), so repeatability was measured instead.",
         "snapshot_pin": ("alias only -- the 5.5 aliases resolve to themselves, so there is no "
                          "dated snapshot id to pin. created_at above is the best available."),
     }

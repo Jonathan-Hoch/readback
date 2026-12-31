@@ -380,7 +380,7 @@ def test_prompt_lengths_are_consistent_across_cells():
         f"cell median prompt length is far below the panel median ({overall}): {off}")
 
 
-def test_truncation_detector_catches_the_2026_08_11_failure():
+def test_truncation_detector_flags_truncated_prompts():
     """Check the truncation detector against measured prompt lengths.
 
     The truncated cases are llama3.1:8b prompts served with a 4,096-token context, paired with the

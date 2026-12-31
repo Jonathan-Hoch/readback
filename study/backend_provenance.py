@@ -2,7 +2,6 @@
 
     python study/backend_provenance.py                          # print the current backend
     python study/backend_provenance.py --attach <cell_dir>      # write <cell_dir>/_backend.json
-    python study/backend_provenance.py --backfill               # add sidecars to existing cells
 
 Input:  the Ollama endpoints /api/version and /api/ps on --host.
 Output: a JSON snapshot with the backend (cpu, gpu or hybrid), offload fraction, Ollama version,
@@ -11,9 +10,6 @@ Output: a JSON snapshot with the backend (cpu, gpu or hybrid), offload fraction,
 The backend is read from size_vram in /api/ps, the bytes of the loaded model held on the GPU: zero
 means a CPU-only load. Ollama decides this per model and lists only loaded models, so capture()
 must be called while the model is resident, for example right after its first request.
-
---backfill covers cells that have no snapshot. It stores only prompt-length and prefill-time
-summaries and labels them as inferred, because the backend cannot be recovered afterwards.
 """
 import argparse
 import csv
@@ -88,20 +84,6 @@ def capture(host, model=None):
     return snap
 
 
-def meta_fields(host, model=None):
-    """Return the snapshot as a flat dict for merging into a run's metadata. Never raises."""
-    try:
-        s = capture(host, model)
-    except Exception as e:  # noqa: BLE001
-        return {"backend_capture_error": f"{type(e).__name__}: {e}"}
-    return {f"backend_{k}" if not k.startswith("backend") else k: v
-            for k, v in s.items() if k not in ("env", "rocm_libs_system_install")} | {
-        "backend_env": s.get("env", {}),
-        "backend_rocm_libs_in_system_install": bool(
-            any(s.get("rocm_libs_system_install", {}).values())),
-    }
-
-
 def per_item_stats(cell):
     """Summarize prompt length and prefill time over the result CSVs in a cell directory."""
     pt, pf = [], []
@@ -131,30 +113,7 @@ def main():
     ap.add_argument("--host", default=os.environ.get("OLLAMA_HOST", "127.0.0.1:11435"))
     ap.add_argument("--model")
     ap.add_argument("--attach", help="cell directory to write _backend.json into")
-    ap.add_argument("--backfill", action="store_true",
-                    help="write a sidecar for every existing cell without one, marked as inferred")
     a = ap.parse_args()
-
-    if a.backfill:
-        n = 0
-        for f in glob.glob("study/**/*.csv", recursive=True):
-            d = os.path.dirname(f)
-            out = os.path.join(d, "_backend.json")
-            if os.path.exists(out):
-                continue
-            stats = per_item_stats(d)
-            if not stats["prompt_tokens"]:
-                continue
-            json.dump({
-                "provenance": "INFERRED -- reconstructed from artifacts, not recorded at run time",
-                "method": "study/provenance_audit.py (verdict signature + prefill corroboration)",
-                "warning": ("prefill tokens/sec does not separate backends ACROSS models; treat "
-                            "backend as unresolved unless provenance_audit gives a verdict"),
-                "per_item": stats,
-            }, open(out, "w", encoding="utf-8"), indent=1)
-            n += 1
-        print(f"wrote {n} inferred sidecars")
-        return 0
 
     snap = capture(a.host, a.model)
     if a.attach:

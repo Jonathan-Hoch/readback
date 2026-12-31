@@ -39,20 +39,21 @@ Two analyses are not rebuilt, because they need the full text of the cited sourc
 |---|---|
 | `ingest.py`, `parse_claims.py`, `verify_citations.py`, `query.py`, `rerank.py`, `prompts.py`, `config.py` | The pipeline: index cited PDFs, extract claims, retrieve passages, ask the model |
 | `eval_harness.py` | Scoring against the reference standard: κ, macro-F1, inverse-probability weights, cluster bootstrap |
-| `baselines.py` | Non-language-model baselines (lexical, cosine, NLI, reranker) |
+| `baselines.py` | Non-language-model baselines (lexical overlap, cosine, NLI, reranker). The paper does not report the cosine baseline |
 | `study/run_panel.py`, `study/run_frontier.py` | Drivers for the open-weight (Ollama) and commercial runs. They document how the runs were made; they need the withheld source index, and the Ollama scripts were written for Windows |
 | `study/corpus_counts.csv` | Claims and claim-citation pairs per manuscript, and how many were sampled |
 | `study/sample_manifest.csv` | The 117 sampled claim-citation pairs with strata and selection probabilities |
 | `study/gold_expert.csv` | The two experts' ratings, one row per rating: verdict, sub-label, confidence, minutes |
 | `study/prior_verdicts.csv` | Every distinct verdict an expert recorded on an item that was changed or re-saved, including the final one; used by the range-agreement check |
 | `study/adjudication_proposals.csv` | Proposed resolutions of the 14 disputed pairs, reviewed by both experts (secondary analysis) |
-| `study/panel_v12/`, `study/frontier_v1/` | Every model run: one CSV per manuscript per configuration, with run metadata |
+| `study/panel_v12/`, `study/frontier_v1/` | The 100 reported configurations and their repeat runs: one CSV per manuscript per configuration, with run metadata. The 22 open-weight runs made before the compute backend was recorded have no `_backend.json` |
 | `study/frontier_v1/_default_reasoning_2026-10/` | First runs of three Claude configurations, which left the reasoning setting at the vendor default (on). They were repeated with reasoning disabled, and `run1/` holds the repeats |
 | `study/opus_resubmission.csv` | Verdicts on 25 pairs submitted to Claude Opus 5.5 a second time |
 | `study/gpu_determinism/`, `study/gpu_rerun/` | Repeat runs on the GPU backend (Figure 5), and the same configurations run on the GPU and CPU |
 | `study/baselines/` | Baseline outputs |
 | `study/newman/` | Each manuscript's reference list as resolved to DOIs by script. A few entries are wrong (truncated DOIs, duplicated numbers, or the manuscript's own DOI); none belongs to a sampled pair |
-| `analysis/code/` | Every script behind a number, table or figure in the paper |
+| `analysis/code/` | The analysis scripts behind the tables, figures and statistics |
+| `docs/fewshot_exemplars.txt` | The worked examples in the few-shot prompt |
 | `tests/` | Unit tests of the statistics against hand calculations and reference libraries |
 
 The experts are identified as `rater1` and `rater2`.
@@ -61,6 +62,8 @@ The experts are identified as `rater1` and `rater2`.
 
 - **Free text.** The run CSVs keep each verdict, its metadata and timing, but not the retrieved source passages, the model's written explanation or reasoning trace, the claim sentences, or the experts' notes. The passages and claim sentences are quoted from copyrighted articles.
 - **The cited PDFs and the vector store** built from them, for the same reason. `study/newman/` lists every DOI, so the corpus can be rebuilt from a library with access.
+
+- **Two small comparisons.** The runs under the other Ollama installations and the five re-submitted refusals (Supplement S5) are reported in the paper but not released.
 
 To run the pipeline on your own manuscript, install `requirements-pipeline.txt` and a local [Ollama](https://ollama.com) server, then see the usage notes at the top of `ingest.py`, `parse_claims.py` and `verify_citations.py`.
 

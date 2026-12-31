@@ -46,7 +46,7 @@ sys.argv = sys.argv_saved
 
 OUT = "study/gpu_rerun"
 GPU_HOST, CPU_HOST = "127.0.0.1:11436", "127.0.0.1:11437"
-OLLAMA_DIR = os.path.join(os.environ["LOCALAPPDATA"], "Programs", "Ollama")
+OLLAMA_DIR = os.path.join(os.environ.get("LOCALAPPDATA", os.path.expanduser("~")), "Programs", "Ollama")
 EXE = os.path.join(OLLAMA_DIR, "ollama.exe")
 NUM_CTX = rp.NUM_CTX
 NEEDLE_TOKENS = 8000

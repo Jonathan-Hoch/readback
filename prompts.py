@@ -91,7 +91,6 @@ EVIDENCE: <a direct quote from the excerpts most relevant to the claim, or "none
 EXPLANATION: <1-2 sentences on why the excerpts do or do not substantiate the claim>"""
 
 CANON_VERDICTS = ["Fully substantiated", "Partially substantiated", "Unsubstantiated"]
-CANON_REASONS = ["contradictory", "unrelated", "missing", "none"]
 
 ZERO_SHOT = "\n".join([_HEADER, _CLAIM_TYPE, _PROCEDURE, _SCHEMA])
 
@@ -157,18 +156,6 @@ def build(condition: str, exemplars: str | None = None) -> tuple[str, str]:
 CONDITIONS = ["zeroshot", "fewshot", "cot", "fewshot-cot"]
 
 
-# Layout of one few-shot example. `context` is a short verbatim excerpt from the source.
-EXEMPLAR_TEMPLATE = """--- Example {n} ---
-CLAIM: "{claim}"
-Cited source: {source}
-EXCERPTS: {context}
-CLAIM_TYPE: {claim_type}
-VERDICT: {verdict}
-REASON: {reason}
-EVIDENCE: {evidence}
-EXPLANATION: {explanation}"""
-
-
 # Prompted chain of thought, for models with no native reasoning setting. The answer format is
 # the same as in the other conditions.
 _COT_ELICITATION = """Work through the decision step by step before you answer. Under a heading "REASONING:", write:
@@ -194,7 +181,3 @@ Answer in 4-6 sentences. Do NOT judge any pair yet — this is only a comprehens
 
 COMPREHENSION_PROBE = "\n".join([_PROBE_INSTRUCTION, "--- TASK AND RUBRIC ---",
                                  _CLAIM_TYPE, _PROCEDURE])
-
-
-def zero_shot(claim: str, source: str, context: str) -> str:
-    return ZERO_SHOT.format(claim=claim, source=source, context=context)

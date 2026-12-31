@@ -141,7 +141,7 @@ def table2(results):
     rows.append({"Model": "Majority class", reference: "0.00",
                  "Macro-F1": fixed(float(majority.group(1))), "_group": group})
     for key, name in (("nli", "Natural-language inference"), ("rerank", "Reranker score"),
-                      ("lexical", "Word overlap")):
+                      ("lexical", "Lexical overlap")):
         auroc = re.search(rf"baseline__{key}\.csv \| \d+ \| \*\*([\d.]+)\*\* "
                           r"\| \[([\d.]+), ([\d.]+)\]", report)
         macro_f1 = re.search(rf"{key}: n \d+, best macro-F1 ([\d.]+)", tier_log)

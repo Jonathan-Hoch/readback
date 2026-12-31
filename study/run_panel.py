@@ -47,7 +47,7 @@ CHROMA = "study/chroma_scout"
 # OLLAMA_HOST and OLLAMA_DIR must refer to the same install: the recorded version comes from the
 # server that the `ollama` on PATH reaches. %TEMP% is a fallback location for the install.
 _PINNED = os.path.join(os.environ.get("LOCALAPPDATA", os.path.expanduser("~")),
-                       "refcheck_runtime", "ollama_0_32_12")
+                       "readback_runtime", "ollama_0_32_12")
 _LEGACY = os.path.join(os.environ.get("TEMP", "/tmp"), "ollama_0_32_12")
 OLLAMA_DIR = _PINNED if os.path.exists(_PINNED) else _LEGACY
 OLLAMA_HOST = "127.0.0.1:11435"
@@ -58,7 +58,7 @@ REQUIRED_VERSION = "0.32.12"
 NUM_CTX = "32768"
 
 # Temperature 0 with a fixed seed does not guarantee identical verdicts from every model, so the
-# panel supports replicates. The count comes from REFCHECK_REPLICATES if set, then from
+# panel supports replicates. The count comes from READBACK_REPLICATES if set, then from
 # n_replicates in the decision file, then from the default of 5.
 DECISION_FILE = os.path.join(OUT_DIR, "..", "panel_v12_N.json")
 
@@ -77,9 +77,9 @@ def _replicates(default=(1, 2, 3, 4, 5)):
         print(f"N={n} replicates (from {src})")
         return list(range(1, n + 1))
 
-    raw = os.environ.get("REFCHECK_REPLICATES", "").strip()
+    raw = os.environ.get("READBACK_REPLICATES", "").strip()
     if raw:
-        got = parse(raw, "REFCHECK_REPLICATES")
+        got = parse(raw, "READBACK_REPLICATES")
         if got:
             return got
     path = os.path.normpath(DECISION_FILE)
@@ -91,7 +91,7 @@ def _replicates(default=(1, 2, 3, 4, 5)):
                 return got
         except (OSError, ValueError) as e:
             print(f"could not read {path}: {e}")
-    print(f"No replicate count found; defaulting to N={len(default)}. Set REFCHECK_REPLICATES or "
+    print(f"No replicate count found; defaulting to N={len(default)}. Set READBACK_REPLICATES or "
           f"provide study/panel_v12_N.json to change it.")
     return list(default)
 

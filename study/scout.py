@@ -73,7 +73,7 @@ for man, resolved_csv in MANS:
 
     src = glob.glob(f"papers/{man}-*.pdf")
     if not src:
-        print(f"  no manuscript PDF in papers/, skipping", flush=True)
+        print("  no manuscript PDF in papers/, skipping", flush=True)
         continue
     if not os.path.exists(resolved_csv):
         print(f"  missing {resolved_csv}, skipping", flush=True)
@@ -99,7 +99,7 @@ for man, resolved_csv in MANS:
         print(f"  archived {moved} file(s) from before {CUTOFF} -> {ARCHIVE}", flush=True)
 
     if os.path.exists(f"study/{short}_report.csv"):
-        print(f"  current report exists, skipping", flush=True)
+        print("  current report exists, skipping", flush=True)
         ingest_dir = f"study/ingest/{man}"
         n_src = len(os.listdir(ingest_dir)) if os.path.isdir(ingest_dir) else 0
         manifest.append({"manuscript": man, "manuscript_pdf": os.path.basename(src[0]),
@@ -112,14 +112,14 @@ for man, resolved_csv in MANS:
     if not os.path.exists(claims):
         sh([sys.executable, "parse_claims.py", src[0], "--output", claims])
     if not os.path.exists(claims):
-        print(f"  parse_claims.py produced nothing, skipping", flush=True)
+        print("  parse_claims.py produced nothing, skipping", flush=True)
         continue
 
     sh([sys.executable, "study/prep_manuscript.py", man, resolved_csv, "--claims", claims])
 
     ingest_dir = f"study/ingest/{man}"
     if not (os.path.isdir(ingest_dir) and os.listdir(ingest_dir)):
-        print(f"  ingest folder empty, skipping", flush=True)
+        print("  ingest folder empty, skipping", flush=True)
         continue
     n_src = len(os.listdir(ingest_dir))
 
@@ -132,7 +132,7 @@ for man, resolved_csv in MANS:
         continue
     rc = sh([sys.executable, "verify_citations.py", claims, "--collection", coll,
              "--chroma-dir", "study/chroma_scout", "--output", f"study/{short}_report.md",
-             "--resume"])
+             "--scheme", "legacy4", "--resume"])
     if rc != 0:
         print(f"[{man}] failed at verify (rc={rc}); no report written", flush=True)
         failures.append((man, "verify", rc))

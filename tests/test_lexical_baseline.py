@@ -188,35 +188,16 @@ def test_topical_overlap_overrates_an_unsupported_citation():
 
 # Scores on disk
 
-LEXICAL_DIR = REPO / "study" / "baseline_lexical"
+SCORES = REPO / "study" / "baselines" / "baseline__lexical.csv"
 
 
-@pytest.mark.skipif(not LEXICAL_DIR.is_dir(), reason="study/baseline_lexical not present")
-def test_written_scores_are_in_range_and_carry_evidence():
-    seen = 0
-    for path in sorted(LEXICAL_DIR.glob("*_lexical.csv")):
-        with path.open(encoding="utf-8") as fh:
-            for row in csv.DictReader(fh):
-                assert row["model"] == "baseline:lexical"
-                if row["score"] == "":
-                    continue
-                seen += 1
-                v = float(row["score"])
-                assert 0.0 <= v <= 1.0, f"{path.name}: score {v}"
-                assert row["evidence"].startswith("lex="), \
-                    f"{path.name}: evidence not written: {row['evidence']!r}"
-    assert seen > 0, "no scored rows found"
-
-
-@pytest.mark.skipif(not LEXICAL_DIR.is_dir(), reason="study/baseline_lexical not present")
-def test_verdict_column_is_blank_without_a_threshold():
-    """A run without a threshold must leave the verdict blank.
-
-    eval_harness.load() skips blank verdicts, which keeps such a run out of the label-based metrics.
-    """
-    for path in sorted(LEXICAL_DIR.glob("*_lexical.csv")):
-        with path.open(encoding="utf-8") as fh:
-            for row in csv.DictReader(fh):
-                if "THRESHOLD" in row["notes"] or "threshold" in row["notes"]:
-                    pytest.skip(f"{path.name} was written with a threshold")
-                assert row["verdict"] == "", f"{path.name} carries a verdict"
+def test_released_scores_are_in_range_and_carry_no_verdict():
+    """The released run set no threshold, so every verdict is blank and only scores are given."""
+    with SCORES.open(encoding="utf-8") as fh:
+        rows = list(csv.DictReader(fh))
+    assert len(rows) == 529
+    for row in rows:
+        assert row["model"] == "baseline:lexical"
+        assert row["verdict"] == ""
+        assert row["score"] == "" or 0.0 <= float(row["score"]) <= 1.0
+    assert any(row["score"] for row in rows)

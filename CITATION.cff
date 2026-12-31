@@ -16,7 +16,7 @@ abstract: >-
   model reads the cited source and returns a verdict (fully, partially or not
   substantiated). The repository holds the pipeline, the verdicts of 23 models
   in 100 configurations on 117 sampled pairs, two experts' ratings, and the
-  scripts that reproduce every number and figure in the paper.
+  scripts that reproduce the tables, figures and main analyses in the paper.
 keywords:
   - citation accuracy
   - large language models

@@ -287,7 +287,7 @@ def ingest_folder(
 
     print(f"Found {len(pdfs)} PDFs\n")
 
-    skipped = 0
+    skipped = failed = 0
     for pdf_path in pdfs:
         source = pdf_path.stem
         print(f"  [{pdfs.index(pdf_path)+1}/{len(pdfs)}] {source[:70]}")
@@ -302,10 +302,12 @@ def ingest_folder(
         except CloudOnlyFileError:
             print("    SKIPPED — OneDrive cloud-only file (not downloaded locally)")
             print(f"    Fix: right-click in File Explorer -> 'Always keep on this device'")
+            failed += 1
             continue
 
         if not pages:
             print("    No extractable text — skipping")
+            failed += 1
             continue
 
         chunks = make_chunks(pages, CHUNK_WORDS, OVERLAP_WORDS)
@@ -327,8 +329,9 @@ def ingest_folder(
         print(f"    {len(chunks)} chunks stored — sections: {', '.join(sections_seen)}")
 
     total = collection.count()
-    new_count = len(pdfs) - skipped
-    print(f"\nDone. Ingested {new_count} new PDF(s), skipped {skipped} already-ingested. "
+    new_count = len(pdfs) - skipped - failed
+    print(f"\nDone. Ingested {new_count} new PDF(s), skipped {skipped} already-ingested, "
+          f"could not read {failed}. "
           f"'{collection_name}' now has {total} chunks total.")
 
 

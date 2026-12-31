@@ -256,11 +256,6 @@ def _stem(word: str) -> str:
     return word
 
 
-def _toks(text: str) -> set[str]:
-    """Return every stemmed word in the text, stopwords included."""
-    return {_stem(w.strip("-")) for w in _WORD.findall(text.lower())}
-
-
 def _content(text: str) -> set[str]:
     out = set()
     for w in _WORD.findall(text.lower()):

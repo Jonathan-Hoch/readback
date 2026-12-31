@@ -24,14 +24,14 @@ import urllib.error
 import urllib.request
 
 NEEDLE_VALUE = "74915"
-NEEDLE = f"The calibration constant for the Hoch-Ainslie protocol is {NEEDLE_VALUE}."
+NEEDLE = f"The calibration constant for this protocol is {NEEDLE_VALUE}."
 FILLER = ("Cerebral blood flow is regulated by arterial blood gases, perfusion pressure, neural "
           "activity and metabolic demand. ")
 FILLER_TOKENS_EST = 22          # approximate tokens per FILLER sentence with llama and qwen
 DEFAULT_TOKENS = 5000
 POSITIONS = (0.1, 0.5, 0.9)
-QUESTION = ("\n</document>\n\nQuestion: What is the calibration constant for the Hoch-Ainslie "
-            "protocol? Reply with the number only.")
+QUESTION = ("\n</document>\n\nQuestion: What is the calibration constant for this protocol? "
+            "Reply with the number only.")
 
 
 def build(position, target_tokens):

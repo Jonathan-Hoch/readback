@@ -92,19 +92,13 @@ def test_resolve_citation_maps_number_to_author_year():
     assert vc.resolve_citation("99", ref_map) == "99"      # unknown numbers pass through
 
 
-def test_normalize_author_year():
-    assert vc.normalize_author_year("Vallbo 1994") == ("vallbo", "1994")
-    assert vc.normalize_author_year("Vallbo et al. 1994") == ("vallbo", "1994")
-    assert vc.normalize_author_year("no year here") is None
-
-
 def test_write_gate_refuses_a_wrong_linkage():
     """Results that link a citation to the wrong source must not be written."""
     good = [{"claim_id": "int001", "citation": "44", "matched_source": "Tzeng-2011-r44"}]
     vc._assert_linkage(good)          # must not raise
 
     bad = [{"claim_id": "int001", "citation": "44", "matched_source": "Tzeng-2011-r43"}]
-    with pytest.raises(RuntimeError, match="REFUSING TO WRITE"):
+    with pytest.raises(RuntimeError, match="Results not written"):
         vc._assert_linkage(bad)
 
 
